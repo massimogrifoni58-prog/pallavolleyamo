@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:19:42.580765+00:00",
+  "generatedAt": "2026-11-28T22:40:14.602052+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -2747,8 +2747,14 @@
         "ora": "21:00",
         "casa": "SCHOOL VOLLEY PERUGIA",
         "ospite": "ELLERA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "22-25",
+          "25-20",
+          "25-23",
+          "15-25",
+          "18-20"
+        ]
       },
       {
         "id": "serie-c-femminile-42",
