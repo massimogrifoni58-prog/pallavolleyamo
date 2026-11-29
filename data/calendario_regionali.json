@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:02:26.257990+00:00",
+  "generatedAt": "2026-11-29T22:24:47.874486+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -801,8 +801,12 @@
         "ora": "19:15",
         "casa": "ITALCHIMICI",
         "ospite": "CITTA' DI CASTELLO PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-15",
+          "25-19",
+          "25-17"
+        ]
       },
       {
         "id": "serie-c-maschile-38",
@@ -844,8 +848,12 @@
         "ora": "17:30",
         "casa": "POLISPORTIVA DELFINO - SAIMA",
         "ospite": "ENERGY PMU MARSCIANO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "10-25",
+          "20-25"
+        ]
       },
       {
         "id": "serie-c-maschile-41",
@@ -855,8 +863,12 @@
         "ora": "17:00",
         "casa": "SIR ITS UMBRIA ACADEMY PERUGIA",
         "ospite": "ROSSI ASCENSORI FOLIGNO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-22",
+          "25-23",
+          "25-17"
+        ]
       },
       {
         "id": "serie-c-maschile-42",
@@ -2706,8 +2718,12 @@
         "ora": "19:00",
         "casa": "SAN MARIANO VOLLEY",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "25-19",
+          "25-3"
+        ]
       },
       {
         "id": "serie-c-femminile-39",
@@ -4525,8 +4541,12 @@
         "ora": "17:00",
         "casa": "NUOVA PALLAVOLO GUALDO",
         "ospite": "EMMEPI  GROUP  PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "19-25",
+          "10-25"
+        ]
       },
       {
         "id": "serie-d-femminile-a-33",
@@ -4536,8 +4556,13 @@
         "ora": "18:30",
         "casa": "PERUGIA VOLLEY TEAM PALL. SAN SISTO GREEN3",
         "ospite": "ASD VOLLEY CASTIGLIONE DEL LAGO GREEN1",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-23",
+          "27-29",
+          "27-25",
+          "25-22"
+        ]
       },
       {
         "id": "serie-d-femminile-a-34",
@@ -4547,8 +4572,14 @@
         "ora": "18:30",
         "casa": "NVBS BLUE PANTHERS",
         "ospite": "SIRIO PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-20",
+          "22-25",
+          "22-25",
+          "26-24",
+          "10-15"
+        ]
       },
       {
         "id": "serie-d-femminile-a-35",
@@ -4558,8 +4589,13 @@
         "ora": "19:00",
         "casa": "MENCHETTI SCHOOL VOLLEY PERUGIA  GREEN1",
         "ospite": "TIBER VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-19",
+          "25-27",
+          "26-24",
+          "25-19"
+        ]
       },
       {
         "id": "serie-d-femminile-a-36",
@@ -6125,8 +6161,13 @@
         "ora": "18:00",
         "casa": "ASD CASCIA PALLAVOLO",
         "ospite": "ED.I.TEC. CANNARA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "16-25",
+          "25-21",
+          "16-25",
+          "15-25"
+        ]
       },
       {
         "id": "serie-d-femminile-b-33",
@@ -6136,8 +6177,12 @@
         "ora": "18:00",
         "casa": "VIANDER ACTON BASTIA",
         "ospite": "ORVIETO VOLLEY ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "29-27",
+          "25-9"
+        ]
       },
       {
         "id": "serie-d-femminile-b-34",
@@ -7877,8 +7922,12 @@
         "ora": "17:30",
         "casa": "A.S.D. SIGILLO VOLLEY",
         "ospite": "STRIKE TEAM MONTELUCE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "23-25",
+          "12-25"
+        ]
       },
       {
         "id": "serie-d-maschile-43",
@@ -7905,8 +7954,13 @@
         "ora": "19:00",
         "casa": "UNILAB  PONTE FELCINO",
         "ospite": "TECNO.MEC. SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-23",
+          "25-20",
+          "21-25",
+          "26-24"
+        ]
       },
       {
         "id": "serie-d-maschile-45",
@@ -7931,8 +7985,12 @@
         "ora": "18:00",
         "casa": "MARCHETTI PRO VITT CHIUSI",
         "ospite": "CLT TERNI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-23",
+          "25-16",
+          "25-16"
+        ]
       },
       {
         "id": "serie-d-maschile-47",
@@ -9728,8 +9786,12 @@
         "ora": "19:00",
         "casa": "NEW VOLLEY BORGO SANSEPOLCRO",
         "ospite": "PALLAVOLO GUBBIO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-11",
+          "25-9"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-a-19",
@@ -10528,8 +10590,13 @@
         "ora": "16:00",
         "casa": "SPELLO VOLLEY",
         "ospite": "FOLIGNO VOLLEY GIALLA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "16-25",
+          "25-7",
+          "25-9",
+          "25-23"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-c-17",
@@ -14572,8 +14639,12 @@
         "ora": "17:00",
         "casa": "COLLELUNA VOLLEY SAN GEMINI",
         "ospite": "FOLIGNO VOLLEY ASD",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-18",
+          "25-13",
+          "25-19"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-b-13",
@@ -15616,8 +15687,12 @@
         "ora": "17:30",
         "casa": "A.S. FOSSATO VOLLEY",
         "ospite": "TRESTINA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "16-25",
+          "13-25",
+          "15-25"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-12",
@@ -15643,8 +15718,13 @@
         "ora": "19:30",
         "casa": "UISP VOLLEY UMBERTIDE",
         "ospite": "SIRIO PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "22-25",
+          "25-19",
+          "25-19",
+          "25-19"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-14",
@@ -15654,8 +15734,13 @@
         "ora": "16:00",
         "casa": "ELLERA VOLLEY",
         "ospite": "TIBER VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "13-25",
+          "25-22",
+          "25-22",
+          "27-25"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-15",
@@ -16989,8 +17074,14 @@
         "ora": "18:00",
         "casa": "US ACLI COLOMBELLA VOLLEY",
         "ospite": "VIANDER ACTON BASTIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "19-25",
+          "25-23",
+          "25-23",
+          "19-25",
+          "9-15"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-a-10",
@@ -17825,8 +17916,12 @@
         "ora": "16:00",
         "casa": "SCHOOL VOLLEY PERUGIA",
         "ospite": "ASD VOLLEY CASTIGLIONE DEL LAGO 2D",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "25-11",
+          "26-24"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-10",
@@ -17852,8 +17947,12 @@
         "ora": "16:00",
         "casa": "STRIKE TEAM MONTELUCE",
         "ospite": "SAN MARIANO VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-9",
+          "25-8",
+          "25-11"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-12",
@@ -18647,8 +18746,14 @@
         "ora": "18:00",
         "casa": "PMU MARSCIANO",
         "ospite": "UISP VOLLEY UMBERTIDE GIALLA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "22-25",
+          "25-18",
+          "17-25",
+          "25-17",
+          "15-7"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-c-9",
@@ -18674,8 +18779,12 @@
         "ora": "19:30",
         "casa": "NUOVA PALLAVOLO GUALDO 2DIV.",
         "ospite": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "20-25",
+          "15-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-c-11",
@@ -25437,8 +25546,12 @@
         "ora": "16:00",
         "casa": "ELLERA VOLLEY BLU",
         "ospite": "PELLICANO VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "23-25",
+          "15-25",
+          "20-25"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-d-10",
