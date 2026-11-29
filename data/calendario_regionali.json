@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:27:57.956895+00:00",
+  "generatedAt": "2026-11-29T14:02:26.257990+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -22090,8 +22090,12 @@
         "ora": "11:00",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
         "ospite": "OMG VOLLEY PONTE VALLECEPPI A.S.D",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "7-25",
+          "11-25",
+          "12-25"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-10",
@@ -22101,8 +22105,13 @@
         "ora": "11:15",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U15 ROSSA",
         "ospite": "VOLLEY PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-21",
+          "25-19",
+          "20-25",
+          "25-17"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-11",
@@ -22468,8 +22477,12 @@
         "ora": "10:15",
         "casa": "ASD PALLAVOLO NORCIA",
         "ospite": "LYNX ACQUASPARTA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-11",
+          "25-14",
+          "25-9"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-d-10",
@@ -26206,8 +26219,12 @@
         "ora": "11:00",
         "casa": "POLISPORTIVA DON BOSCO GUBBIO VERDE",
         "ospite": "TRESTINA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "5-25",
+          "11-25",
+          "21-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-a-11",
@@ -26217,8 +26234,13 @@
         "ora": "10:30",
         "casa": "TIBER VOLLEY",
         "ospite": "PALLAVOLO CITTA' DI CASTELLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "12-25",
+          "25-19",
+          "15-25",
+          "22-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-a-12",
@@ -26988,8 +27010,13 @@
         "ora": "10:45",
         "casa": "VIANDER ACTON BASTIA",
         "ospite": "REBELS ASSISI U14 BLU",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "18-25",
+          "23-25",
+          "25-23",
+          "26-28"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-c-12",

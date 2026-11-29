@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:54:51.931713+00:00",
+  "generatedAt": "2026-11-29T14:02:18.258266+00:00",
   "soggetti": [
     {
       "id": "sir-perugia",
@@ -35,12 +35,42 @@
   "news": {
     "sir-perugia": [
       {
-        "title": "Perugia nuovamente in casa in superlega con Modena - Pianeta Volley",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTdHaWFHWFdJdV9QNEg0ZmVDdnZhSk1rWXdWVUJxZ2l0Z3VWTjRYSEl3MklzSUFKSzhObGNPcnJFbDhCOUtVNmpxMUdZSE82Nnd0YXFGM25reHVtX3FlUjhzemYxbHFvUk1jQzFnSEJRaGxjQjE2a1hBRXNXTkxFX2poaW9pWXJ2cU1kcUl0LTVlaG8?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 06:00:21 GMT",
-        "source": "Pianeta Volley",
-        "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Semeniuk-Kamil-esulta-1.jpg",
+        "title": "Al Volley Modena manca il colpo del ko. Al quinto set la spunta Villa Cortese - Il Resto del Carlino",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTld6VXFGUV9vRkttX04tSjZ3YjJWbXItOEx1Y29ObWtYNk50TUs3RWlkOUI4UzhzUzNfQ1VHOVhyd2c1eFZtSFlNMjJkRTBnZ2dORHhPMzJyeXdDbDY2cV92OVNWTnlnRTdzbVVWdmxzNTdweW9mSlhKbVNKWDlvczdCS3pTZEZXZUE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:28:24 GMT",
+        "source": "Il Resto del Carlino",
+        "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/MjEzMGU5OGMtYzQ1Mi00/0/al-volley-modena-manca-il-colpo-del-ko-al-quinto-set-la-spunta-villa-cortese.jpg?f=16:9&w=1200&h=675",
         "avversaria": "Valsa Group Modena"
+      },
+      {
+        "title": "Valsa Group nella tana della big Perugia. La forza di chi non ha nulla da perdere",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3031d7bb4f0fab657f06bf42223c&url=https%3a%2f%2fwww.ilrestodelcarlino.it%2fmodena%2fcronaca%2fvalsa-group-nella-tana-della-96083d34&c=7598127022335568927&mkt=it-it",
+        "pubDate": "Sun, 29 Nov 2026 00:28:00 GMT",
+        "source": "",
+        "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/OGQxZmE0ZDgtMTZhNS00/0/valsa-group-nella-tana-della-big-perugia-la-forza-di-chi-non-ha-nulla-da-perdere.jpg?f=16:9&w=1200&h=675",
+        "avversaria": "Valsa Group Modena"
+      },
+      {
+        "title": "SuperLega, Verona-Trento in chiaro e Perugia-Modena: orari e dove vedere il volley - DiariodelWeb.it",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZG51LVlNYnJ6M2RuYXljYktOU21nS3BtekRiOWdvT3RjZFBwMWRxQnB2QnQ0RlQ1cEFkOXBtY2g1d18zTkZaazZ3VnBINmtXODlERUs5RDZYZGdkY0sySHA3YlZEdHRNb3ExVFJnVmZOSVF1SEFTQ1BnLXplMElfREtxZG1PTHpIdkFJZWhsSS1uN2o5WmVRLS1zMHctZUJTR3NoOFpEYW1DUG5lTHRQQ0dWSDFLempLcGZnckZB?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 21:03:33 GMT",
+        "source": "DiariodelWeb.it",
+        "image": "https://diariodelweb.it/wp-content/uploads/2026/11/sports-court-1-1.jpg",
+        "avversaria": "Valsa Group Modena"
+      },
+      {
+        "title": "La capolista Sir Perugia all'esame Modena",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c30301bfb4f10ad7be8e12e297258&url=https%3a%2f%2fwww.ilmessaggero.it%2fumbria%2fla_capolista_sir_perugia_esame_modena-9919317.html&c=1559868376306393037&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 16:44:00 GMT",
+        "source": "",
+        "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/11/28/9919317_28213535_sir_benda_261126_212315_mb6_5443_wqxga.jpg"
+      },
+      {
+        "title": "Pallavolo SL – Perugia-Modena la sfida degli ex tra le certezze della capolista e la voglia di stupire dei gialloblù",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c30301bfb4f10ad7be8e12e297258&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f11%2f28%2fpallavolo-sl-perugia-modena-la-sfida-degli-ex-tra-le-certezze-della-capolista-e-la-voglia-di-stupire-dei-gialloblu%2f&c=3254741035270133994&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 08:38:00 GMT",
+        "source": "",
+        "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Giovanni-Sanguinetti.jpg"
       },
       {
         "title": "Volley maschile, Superlega: la Sir Susa Scai Perugia batte la Cucine Lube Civitanova 3-0 al Pala Barton Energy e vola a +4 in vetta alla classifica - sport2u.tv",
@@ -48,22 +78,6 @@
         "pubDate": "Sat, 28 Nov 2026 03:47:54 GMT",
         "source": "sport2u.tv",
         "image": null
-      },
-      {
-        "title": "Valsa, la carica di Porro: \"Siamo in crescita, dimostriamolo con la Sir\"",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0adcff42ce4c3592e57e89735cb60f&url=https%3a%2f%2fwww.ilrestodelcarlino.it%2fmodena%2fcronaca%2fvalsa-la-carica-di-porro-61cebbd7&c=10378117874547631496&mkt=it-it",
-        "pubDate": "Sat, 28 Nov 2026 00:40:00 GMT",
-        "source": "",
-        "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/Y2ZjMjY1NTgtZGFmZC00/0/valsa-la-carica-di-porro-siamo-in-crescita-dimostriamolo-con-la-sir.jpg?f=16:9&w=1200&h=675",
-        "avversaria": "Valsa Group Modena"
-      },
-      {
-        "title": "Volley, Superlega 2026-2027: programma e analisi tattica della settima giornata di domenica 29 novembre tra Sir Susa Scai Perugia – Valsa Group Modena, Cucine Lube Civitanova – Gas Sales Bluenergy Piacenza e il derby Vero Volley Monza – Allianz Mila - sport2u.tv",
-        "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZDRiVHYtUjJnWC1WeWJqV282SjBRZlFpS2hWOWtVdEZfV29OSjVvSzJSNWVvU0ZQUlpGYnFsY3dGeTNvUjFscTNJNFJIUDYtbjBFdzVQMXA0dVQyZ3hWVmVjb2padDZUYktwNWxNWVdqamFseFpyejFXVS1vRmNRcHV3Z0pNa3pNUjNWT3l2ZTNoU1lBMTBiekVxekRXbGZDZlF2NEh4Qm5rYnRxYkVGTjRiUXpuMGMyclE1MzR2Mi00emgwOHNxb3RWRk1oUGtzNk9kRGdWcjY2dThpZWwwQ29OUS1oVVB3cTF2SVU0dy1KekhCZVhISGUyWk1nSTBNNlBKMXdOZU5fb1lWdTdJV2VjNURuYlh0Y2trTFZFM1FuRlZRaDNaNmI0OEwxQUtJQ3lsSEJiWVg?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 22:42:32 GMT",
-        "source": "sport2u.tv",
-        "image": null,
-        "avversaria": "Valsa Group Modena"
       },
       {
         "title": "Dove vedere in tv oggi Perugia-Civitanova, Superlega volley: orario, programma, streaming - OA Sport",
@@ -78,87 +92,102 @@
         "pubDate": "Thu, 26 Nov 2026 22:48:02 GMT",
         "source": "Lega Pallavolo Serie A",
         "image": null
-      },
-      {
-        "title": "Volley. Lube, niente rivincita dopo la Supercoppa: Perugia vince 3-0 - RaiNews",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdkNIMkNjYVFRTWRnbVUxS3RNYnVfTGl3T1kxWWlSQmVkaGJScTcxOXU5X1hxa1BmbGtkWnp5b0pYX044MTJKY1U1YjZBN0NxMGR6VlAzZ3RrSzN2VnBERmVmODQwMUpsTExCN2VDSl9SMnRmMTBUM3lpQXpFZEU1T0dhZENEbFJybkdfdHY5U3dZUE94bnR6NlN2aFJibWpieE8xSi13V1gxYVpWbFk4ZDd3ZWhJYVl5YW1Pd2ZpOU0tZ25lMjQ1Ulo2WGJFUURDU3BwTUh2NXNUQWFSU0HSAd4BQVVfeXFMUHZDSDJDY2FRUU1kZ21VMUt0TWJ1X0xpd09ZMVlpUkJlZGhiUnE3MTl1OV9YcWtQZmxrZFp6eW9KWF9OODEySmNVNWI2QTdDcTBkelZQM2d0a0szdlZwREZlZjg0MDFKbExMQjdlQ0pfUjJ0ZjEwVDN5aUF6RWRFNU9HYWRDRGxScm5HX3R2OVN3WVBPeG50ejZTdmhSYm1qYnhPMUotd1dYMWFaVmxZOGQ3d2VoSWFZeWFtT3dmaTlNLWduZTI0NVJaNlhiRVFEQ1NwcE1IdjVzVEFhUlNB?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 22:42:00 GMT",
-        "source": "RaiNews",
-        "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/11/26/1795733627122_SIRBENDAMBwqxga.jpg"
-      },
-      {
-        "title": "LIVE Perugia-Civitanova 3-0, Superlega volley in DIRETTA: i Block Devils dominano il big match - OA Sport",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBETmR3czRnQS1jc1RCY1VlNzZhLUlucHQwdmFwQTVyUDk4TnptdkhnRG9xNlNWUnh0NV9MN2hSbU1WM1RiYmxRS3lBQ2hnLVZxd2s4VjV0S05idTItOTlPa3RUdl9NN2dIZGxtTEJLdXhkSW5Obi11MElmelVrN1BiWmJtN1VuRmRqbi1tUVppd2N6RkZxWWU1UTZ6MExnbURnbVYzaEdiY0RHVVRRNDBwWVNEQi1VMTlpZdIBwgFBVV95cUxONXV1YjJWZ0pDRWlzVVJrbUNoT0lDTTQ1SEZod3VDbU5jY2x2ZExZbjZQZFpBZVo1R2pUcFdRdG9pZTV1bGNuclZUSk02RFJwYVlIaHVhY1c5alFWalZOSHp6NEdjMHBYUlZfWWFLOWJZOXFDMDc4MUs3dWdxaVJORmgycHpsLWlXdFhNMENBM09raUpsVnNKbE1uTHo4YlZVLUJUWkJnNmFzRjVteXhGaVFYcEhSRW9xeU9PT1RvUDZ4UQ?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 22:21:11 GMT",
-        "source": "OA Sport",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/11/IPA91248612-scaled-e1795654760486.jpg"
       }
     ],
     "bartoccini": [
       {
-        "title": "‘Saturday Night Volley’: al PalaBarton Energy le Black Angels cercano la nona sinfonia contro Melendugno",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add06c3cd4c12b4ea75d2af77447e&url=https%3a%2f%2flnx.tifogrifo.com%2fsaturday-night-volley-al-palabarton-energy-le-black-angels-cercano-la-nona-sinfonia-contro-melendugno%2f257227%2f&c=4914776849167404550&mkt=it-it",
-        "pubDate": "Fri, 27 Nov 2026 07:23:00 GMT",
-        "source": "",
-        "image": "https://lnx.tifogrifo.com/wp-content/uploads/2026/11/Black-Angels-esultanza-1-scaled.jpg"
-      },
-      {
-        "title": "Pallavolo A2F – Perugia vuole suonare la nona, Melendugno prova a cambiare la musica",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add06c3cd4c12b4ea75d2af77447e&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f11%2f27%2fpallavolo-a2f-perugia-vuole-suonare-la-nona-melendugno-prova-a-cambiare-la-musica%2f&c=7964974698651846329&mkt=it-it",
-        "pubDate": "Fri, 27 Nov 2026 00:15:00 GMT",
-        "source": "",
-        "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Black-Angels-esultanza-2.jpg"
-      },
-      {
-        "title": "LVF A2 Fineco – Scontri diretti Trento-Roma e Marsala-Fasano, la capolista Perugia ospita Melendugno",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add0770b246efacbab3c912acc50c&url=https%3a%2f%2fwww.legavolleyfemminile.it%2flvf-a2-fineco-scontri-diretti-trento-roma-e-marsala-fasano-la-capolista-perugia-ospita-melendugno%2f&c=2034709031818853413&mkt=it-it",
-        "pubDate": "Thu, 26 Nov 2026 16:00:00 GMT",
-        "source": "",
-        "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/FNC_2117-1536x1024.jpg",
-        "avversaria": "Narconon Volley Melendugno"
-      },
-      {
-        "title": "Melendugno a Perugia sfida la capolista: in campo anche contro la violenza sulle donne - LeccePrima",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVFRRSEk2QXp2MXYwWjNFbENZY0NOdzlITWpiWnlFOENrNElBM1ZRSXhZSEdTcW1BOHFZMzdaOG5aUDE0cDZhRW1DaUd4UFMyTm9fUkVRcjlDLXlpN2N4RkZuQzhlV3I0NlppNHJZWExCRlgzLWp2cHJReHI1N0Z6ODcxZk9zQWJxV0lySEstRUQ?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 09:37:16 GMT",
-        "source": "LeccePrima",
-        "image": null
-      },
-      {
-        "title": "Narconon Volley Melendugno a Perugia: una sfida alla capolista e un messaggio di rispetto - Lega Volley Femminile",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmVPVm9ZU0lrLXd6aDFqTnlBamRpeFhpekNrSkVkcWhOcXZjcGRXZkxwak5FMENyY2VNdnRrMXJWSG1Lb0ltdWJOQmJkY3pGejlWeDhOdnd4aGtvdFJHa1hkTkJxX3V1UWI2RkhLcWRfdkpQeGxYTlZoaFFoRlZTVHlGNlY5aG9aMFRndDV2WEYzcmJKalAzMzVQdEJMeEN0NVl4ajlCUEhoa3BJVmpJS29RMmtZTnVXMFhsQXRyZ3ZyUQ?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 08:45:31 GMT",
+        "title": "Cosedil F3 Motors Akademia Messina ancora in trasferta: domenica il confronto contro la Nuvolì Altafratte - Lega Volley Femminile",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZlh4dFliTmRVV1hPeXp0OUE0WHRWbllmdzhfQ1NMOU1zUG95TlpTSGFwNmRFN0E0aVBOcWRrYi14ZGZTeUlWOHlTXzQwTWg3bDZYT1FsU3pfQ2pIZmV5N3BscUJEZEVWM0lKUVZJdXcxcTRELXMzQ1hvNlpGNlBuUVNrLTEzc0c5LUdSenNOajVFNjVPcDNjQ2paNEhuWWFiSFU1TmNlemszMW1EVHNqRTV3eTFlc3pGU2ZvT281dEVUbEU2aTJPcUVDVnVxZnJDTk13eF9sTQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 07:09:38 GMT",
         "source": "Lega Volley Femminile",
-        "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/Foto-esultanza-Perfetto-1536x1024.jpg",
-        "avversaria": "Narconon Volley Melendugno"
+        "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/910227785_1855260546046298_2616171236315446726_n-1320x880-1.jpg",
+        "avversaria": "Akademia Sant'Anna Messina"
       },
       {
-        "title": "Volley A2/F, Melendugno nella tana della capolista Nardò",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add0770b246efacbab3c912acc50c&url=https%3a%2f%2fwww.antennasud.com%2fvolley-a2-f-melendugno-nella-tana-della-capolista-nardo%2f&c=1593531451253429326&mkt=it-it",
-        "pubDate": "Thu, 26 Nov 2026 07:52:00 GMT",
+        "title": "Pallavolo A2F – Perugia non conosce ostacoli: nona vittoria consecutiva, ora il big match con Monviso",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c303841a34adaae15965a9ceb7202&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f11%2f29%2fpallavolo-a2f-perugia-non-conosce-ostacoli-nona-vittoria-consecutiva-ora-il-big-match-con-monviso%2f&c=9268383612619767308&mkt=it-it",
+        "pubDate": "Sun, 29 Nov 2026 00:08:00 GMT",
         "source": "",
-        "image": "https://www.antennasud.com/media/2026/11/Foto-esultanza-Perfetto-scaled.jpg",
-        "avversaria": "Narconon Volley Melendugno"
+        "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Fiesoli-muro.jpg"
       },
       {
         "title": "LVF A2, volley femminile 2026/2027: calendario e dove vedere tutte le partite - DAZN",
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd203Rno3Wklmdm43YWU3YVdrSWhDYzRNN1ByQVVFa0NoLU9NWDNscExkM0V4cVItNERYU2t3cVF6enhmWWxUZU1aRVRQaHNjTWU5WGdoS1pIV0ZwVUxFYlBoNVRBNlNCMXhnWDdHT2pKdlp0ZGxtUkN2WHZCaFluTlJSaFVFM0lwZWRkUnJtTHRzZ3VJUXhRUEVJcXF4NEc3OGdtOEk1Z2h5eUdVVlo0?oc=5",
-        "pubDate": "Wed, 25 Nov 2026 20:55:00 GMT",
+        "pubDate": "Sat, 28 Nov 2026 20:55:00 GMT",
         "source": "DAZN",
         "image": null
       },
       {
-        "title": "L’entusiasmo di Recchia contagia le Black Angels: “Vogliamo continuare a vincere”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add06c3cd4c12b4ea75d2af77447e&url=https%3a%2f%2fwww.legavolleyfemminile.it%2flentusiasmo-di-recchia-contagia-le-black-angels-vogliamo-continuare-a-vincere%2f&c=1207712271218704965&mkt=it-it",
-        "pubDate": "Tue, 24 Nov 2026 15:59:00 GMT",
+        "title": "Volley A2 femminile, Bartoccini +energia Perugia ancora implacabile: Melendugno battuta 3-1 e vetta confermata - PerugiaToday",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYk9pR0tYQWtOeVFNdG93SzU3dGlPNFhCLV9qN1RQdFlhOVhiQXFDTEI2Y0pzY3p3ZlRxc09BdXBCRjl2V0NsLVI2YUxub0w2UHNXa19FOUFpSmhtNjVkWlR5aEhNR3Y2QWtGSl9XTU1KZWpaZ0lGZy1vTnNaY2otdUVpbU9qbXdENjduOV9PcURPMUtwbzJibUNNVkxUc3Jwc3liN1BQbWRDSUhnZDhodlRZdFlKYmpkZm1OR0QxbWhndw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 19:41:03 GMT",
+        "source": "PerugiaToday",
+        "image": null
+      },
+      {
+        "title": "Black Angels Perugia: 3-1 a Melendugno e allungo in vetta",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c303841a34adaae15965a9ceb7202&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2fblack-angels-perugia-3-1-a-melendugno-e-allungo-in-vetta%2f&c=13164088555369078082&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 13:36:00 GMT",
         "source": "",
-        "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/Recchia-2-1536x1024.jpg"
+        "image": "https://www.umbriatv.com/wp-content/uploads/2026/11/226271_Black-Angels-Perugia-3-1-a-Melendugno-e-allungo-in-vetta_1795906429.jpg"
+      },
+      {
+        "title": "Nona sinfonia per la Bartoccini +energia Perugia, che vince anche con Melendugno",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c303841a34adaae15965a9ceb7202&url=https%3a%2f%2fwww.sportperugia.it%2fnona-sinfonia-per-la-bartoccini-energia-perugia-che-vince-anche-con-melendugno%2f&c=16793787423408901308&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 13:32:00 GMT",
+        "source": "",
+        "image": "https://www.sportperugia.it/wp-content/uploads/2026/11/Bartoccini-vittoria-su-Melendugno.jpeg"
+      },
+      {
+        "title": "Pallavolo A2F - Monviso Volley vs Akademia Sant'Anna Messina (foto di Giovanni Manavella) - iVolley Magazine",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM0YzSmlkNFkwcGZqUUNEMjhDOVU3dkFnX0hpaUktd0VLRWxIb0ZjTzJDeGF5c2hvaER6NUhYckNpY0d2YzA4NTBBd0lDTlFkcnNTNF8yX1RjcWl1allUTVU2Q2w1bVNwVFgtWjlGVlBaZXRYRk14dGZjS1RFQjJJRmxSM2dwWkdxUUc3Y1hveE9idm93V2dRa3hfR0dIVE94azN3dzJURHU1WnZtcHJVeW5sVmUyOVVyR3hjdk8tbWphVE1XYUE?oc=5",
+        "pubDate": "Tue, 24 Nov 2026 18:24:34 GMT",
+        "source": "iVolley Magazine",
+        "image": null,
+        "avversaria": "Akademia Sant'Anna Messina"
+      },
+      {
+        "title": "Pallavolo A2F – Monviso Volley vs Akademia Sant’Anna Messina (foto di Giovanni Manavella)",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3038bd654ac8ab9d774ce77e8255&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f11%2f24%2fpallavolo-a2f-monviso-volley-vs-akademia-santanna-messina-foto-di-giovanni-manavella%2f&c=3592586396542457329&mkt=it-it",
+        "pubDate": "Tue, 24 Nov 2026 04:59:00 GMT",
+        "source": "",
+        "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Caterina-Peroni-Giovanni-Manavella.jpg",
+        "avversaria": "Akademia Sant'Anna Messina"
       }
     ],
     "tva": [
       {
+        "title": "Volley a3 maschile. Terni Academy contro la capolista",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3041169f4d2c9f4c4a97614a11ba&url=https%3a%2f%2fwww.msn.com%2fit-it%2fnotizie%2fother%2fvolley-a3-maschile-terni-academy-contro-la-capolista%2far-AA2isN7j&c=10151252838097290031&mkt=it-it",
+        "pubDate": "Sun, 29 Nov 2026 00:06:00 GMT",
+        "source": "",
+        "image": null
+      },
+      {
+        "title": "La Terni Volley Academy non si ferma: a Castellana una sconfitta a testa alta",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3041169f4d2c9f4c4a97614a11ba&url=https%3a%2f%2fwww.ternilife.com%2f2026%2f11%2f29%2fla-terni-volley-academy-non-si-ferma-a-castellana-una-sconfitta-a-testa-alta%2f&c=9961528186881237626&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
+        "source": "",
+        "image": "https://www.ternilife.com/wp-content/uploads/2026/11/allenatore-terni-volley-academy-620x330.jpg"
+      },
+      {
+        "title": "Terni Volley Academy, domenica al PalaTerni arriva il Capo de Leuca. Partenio: \"Diamo il 100%, vogliamo il pubblico delle grandi occasioni\"",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3041169f4d2c9f4c4a97614a11ba&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-domenica-palaterni-arriva-capo-de-leuca-partenio-diamo-100-vogliamo-pubblico-gr-121649&c=1936878716456818659&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 08:30:00 GMT",
+        "source": "",
+        "image": "https://net-storage-auto.tcccdn.com/storage/ternananews.it/img_notizie/thumb3/8d/8da8e8a21ed464a296c2c02f76f30a42-44059-oooz0000.jpeg"
+      },
+      {
+        "title": "A3 Credem Banca: Mantova e Capo Di Leuca in trasferta nella 7ª giornata",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3042e702432b9b8960934e29d00d&url=https%3a%2f%2fwww.volleyball.it%2f2026%2f11%2f28%2fnotizie%2fargomenti%2fa3-maschile%2farticolo%2fa3-credem-banca-mantova-e-capo-di-leuca-in-trasferta-nella-7a-giornata.html&c=2637748277514629587&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 07:54:00 GMT",
+        "source": "",
+        "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/11/A3__CREDEM_BANCA.jpg",
+        "avversaria": "Aurispa Dfv Capo Di Leuca"
+      },
+      {
         "title": "Terni cerca il colpaccio contro Capo di Leuca",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add12446047248a68a2170f2f4d91&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fterni-cerca-il-colpaccio-contro-capo-di-leuca%2f&c=18040100923772608719&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3042e702432b9b8960934e29d00d&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fterni-cerca-il-colpaccio-contro-capo-di-leuca%2f&c=18040100923772608719&mkt=it-it",
         "pubDate": "Sat, 28 Nov 2026 02:00:00 GMT",
         "source": "",
         "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Partenio-Pier-Paolo.jpg",
@@ -173,53 +202,24 @@
         "avversaria": "Aurispa Dfv Capo Di Leuca"
       },
       {
-        "title": "Terni Volley Academy, cresce l’attesa per il ritorno al PalaTerni: domenica arriva l’Aurispa DFV Capo de Leuca",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add11548149cd9a9ab73e5891b7d1&url=https%3a%2f%2fwww.ternilife.com%2f2026%2f11%2f27%2fterni-volley-academy-cresce-lattesa-per-il-ritorno-al-palaterni-domenica-arriva-laurispa-dfv-capo-de-leuca%2f&c=9984218588517257928&mkt=it-it",
-        "pubDate": "Thu, 26 Nov 2026 16:00:00 GMT",
-        "source": "",
-        "image": "https://www.ternilife.com/wp-content/uploads/2018/11/volley-620x330.jpg"
-      },
-      {
-        "title": "Terni Volley Academy, iniziativa congiunta con Openspace Dance Studio: “Una serata di sport e divertimento”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add11548149cd9a9ab73e5891b7d1&url=https%3a%2f%2fwww.ternitoday.it%2fsport%2finiziativa-congiunta-serata-sport-divertimento-terni-2026.html&c=7081369704991763967&mkt=it-it",
-        "pubDate": "Tue, 24 Nov 2026 07:51:00 GMT",
+        "title": "Castellana Grotte-Terni Volley Academy 3-1, uno ‘stop’ con onore per i rossoverdi",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3041169f4d2c9f4c4a97614a11ba&url=https%3a%2f%2fwww.ternitoday.it%2fsport%2fcastellana-grotte-terni-volley-academy-sconfitta-terni-2026.html&c=5401384692032514377&mkt=it-it",
+        "pubDate": "Sun, 22 Nov 2026 10:20:00 GMT",
         "source": "",
         "image": null
       },
       {
-        "title": "Terni Volley Academy contro Aurispa Dfv Capo di Leuca al PalaTerni",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add12446047248a68a2170f2f4d91&url=https%3a%2f%2fwww.umbriacronaca.it%2f2026%2f11%2f24%2fterni-volley-academy-contro-aurispa-dfv-capo-di-leuca-al-palaterni%2f&c=12689357667297509265&mkt=it-it",
-        "pubDate": "Tue, 24 Nov 2026 05:39:00 GMT",
-        "source": "",
-        "image": "https://www.umbriacronaca.it/wp-content/uploads/2026/11/1-66-201x300.png",
-        "avversaria": "Aurispa Dfv Capo Di Leuca"
-      },
-      {
         "title": "Terni Volley Academy, rimonta vincente: Modica battuta 3-1",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add11548149cd9a9ab73e5891b7d1&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-modica-3-1-rimonta-121536&c=16586061476252352182&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3041169f4d2c9f4c4a97614a11ba&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-modica-3-1-rimonta-121536&c=16586061476252352182&mkt=it-it",
         "pubDate": "Tue, 17 Nov 2026 04:30:00 GMT",
         "source": "",
         "image": "https://net-storage-auto.tcccdn.com/storage/ternananews.it/img_notizie/thumb3/f5/f59aa757362df869abfa96a55ae8210c-36538-oooz0000.jpeg"
-      },
-      {
-        "title": "La Terni Volley Academy di rimonta su Modica: 3-1",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add11548149cd9a9ab73e5891b7d1&url=https%3a%2f%2fwww.umbria24.it%2fterni%2fl%2f&c=18173896334739373450&mkt=it-it",
-        "pubDate": "Mon, 16 Nov 2026 03:25:00 GMT",
-        "source": "",
-        "image": "https://www.umbria24.it/wp-content/uploads/2026/11/899912048_4615235758720153_7056954771607188891_n.avif-1.jpeg"
-      },
-      {
-        "title": "I Dragons ribaltano l'Avimecc Modica: al Pala Terni finisce 3-1",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add11548149cd9a9ab73e5891b7d1&url=https%3a%2f%2fwww.sporterni.it%2farticolo.php%3fid%3d28175&c=6654515234435431685&mkt=it-it",
-        "pubDate": "Sun, 15 Nov 2026 02:37:00 GMT",
-        "source": "",
-        "image": "https://www.sporterni.it/immagini/articoli/28175.jpg"
       }
     ],
     "altotevere": [
       {
         "title": "San Giustino vuole confermarsi a San Donà di Piave",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1a96d84a699be45ab64eeef6c1&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fsan-giustino-vuole-confermarsi-a-san-dona-di-piave%2f&c=7778625549306635291&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304b2bbd4a9b9bd4b40111ad48da&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fsan-giustino-vuole-confermarsi-a-san-dona-di-piave%2f&c=7778625549306635291&mkt=it-it",
         "pubDate": "Sat, 28 Nov 2026 00:00:00 GMT",
         "source": "",
         "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Quarta-Augusto-1.jpg",
@@ -233,54 +233,68 @@
         "image": null
       },
       {
-        "title": "ErmGroup Altotevere, poker di vittorie - Teletruria",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTFjMElsV2VLMzhWVm55VEpHNEd0b3FuN2JhY0FUSW43OTFkOUEzQTd1YU5WV0J4LTZqUUZCb2w1Q0FETWcwblJaV0hpMk1XUkl4eWNqTGJiQ1M4RmNVbXNfR2R4QVhMYXZMMlF5eWozLUc3MUlNQzhUSjdXd3NwZkpFdkFIWUVpdmotNTFB?oc=5",
-        "pubDate": "Tue, 24 Nov 2026 16:58:04 GMT",
-        "source": "Teletruria",
-        "image": "https://www.teletruria.it/wp-content/uploads/2026/11/175226_ErmGroup-Altotevere-poker-di-vittorie_1795539495.jpg"
-      },
-      {
         "title": "Pallavolo: Altotevere e Trestina vincono ancora, Città di Castello ko",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add199e4e4247a66294be341fca70&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-e-trestina-vincono-ancora-citta-di-castello-ko%2f&c=4937555785694854404&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304a22804ae3839eb74ff07d8563&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-e-trestina-vincono-ancora-citta-di-castello-ko%2f&c=4937555785694854404&mkt=it-it",
         "pubDate": "Mon, 23 Nov 2026 01:57:00 GMT",
         "source": "",
         "image": "https://www.ttv.it/wp-content/uploads/2026/11/altotevere-cus-768x425.jpeg"
       },
       {
-        "title": "Sarroch - San Donà di Piave: risultati e pronostici - Sofascore",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQXzdSWVpuR1pJQU1mTnBFS0pQRGo2NEF5VWxUU2toOVJaNjh5STJDWUJRTGdDcW1vaEpFSUluY201Z2I4bWYyVHhIaHhnY0tXRE9COTc2eVQ2T2VkZ19aYldNTGozRnRxdnNadVlXY3lGcmF3T0N5TktLaVZsMzA1RVVIQ1Q3ZnZOSks3X3hQRnRiTGttOWxYV3NuMlFYQjZOd284Rg?oc=5",
-        "pubDate": "Sat, 21 Nov 2026 08:00:00 GMT",
-        "source": "Sofascore",
-        "image": null,
+        "title": "Volley, A3/M: quanti rimpianti in riva al Piave per Savigliano",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304b2bbd4a9b9bd4b40111ad48da&url=https%3a%2f%2fwww.cuneodice.it%2fsport%2fsaviglianese%2fvolley-a3m-quanti-rimpianti-in-riva-al-piave-per-savigliano_130387.html&c=4209530390413933967&mkt=it-it",
+        "pubDate": "Sun, 15 Nov 2026 23:39:00 GMT",
+        "source": "",
+        "image": "https://static.cuneodice.it/cuneo/foto/130387/163964.jpg",
         "avversaria": "Personal Time San Donà Di Piave"
       },
       {
-        "title": "Pallavolo Mercato – Savigliano, due metri in più al centro. E’ arrivato Flavio Procelli",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add199e4e4247a66294be341fca70&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f11%2f17%2fpallavolo-mercato-savigliano-due-metri-in-piu-al-centro-e-arrivato-flavio-procelli%2f&c=4925884809916482237&mkt=it-it",
-        "pubDate": "Tue, 17 Nov 2026 06:12:00 GMT",
+        "title": "VOLLEY A3 / Volley Savigliano in trasferta a San Donà di Piave dopo il punto ottenuto a San Giustino",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304b2bbd4a9b9bd4b40111ad48da&url=https%3a%2f%2fwww.targatocn.it%2f2026%2f11%2f13%2fsommario%2fsport%2fleggi-notizia%2fargomenti%2fvolley-maschile%2farticolo%2fvolley-a3-volley-savigliano-in-trasferta-a-san-dona-di-piave-dopo-il-punto-ottenuto-a-san-giustin.html&c=2368452964711969224&mkt=it-it",
+        "pubDate": "Fri, 13 Nov 2026 11:12:00 GMT",
         "source": "",
-        "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Procelli_Flavio_Savigliano.jpeg"
-      },
-      {
-        "title": "Personal Time San Donà, Lazzarini: “Vittoria preziosa con Savigliano” - Lega Pallavolo Serie A",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRVdZV3VsVGtzcGZubzRvME51MHZ1SllCRmUwRE5HWFhZSTQtM1hFNTNvb0lKRDRrSnl0cnZuNkxfbV9HZEEwcjRKcFlhRExDVzFpQXhfRjhSLTM0aHZhWUVzOFVlS1RleU10SHJsSG9nUWNQTEpJTVRFcjVMWHNnUzEyU1lNbmk2ZVFtOVl0X1hzVTBibVNwSWJ5RzBJUQ?oc=5",
-        "pubDate": "Mon, 16 Nov 2026 18:51:04 GMT",
-        "source": "Lega Pallavolo Serie A",
-        "image": null,
+        "image": "https://www.targatocn.it/fileadmin/archivio/targatocn/2026/11/Volley_Savigliano_Foto_Silvano_Carta.jpg",
         "avversaria": "Personal Time San Donà Di Piave"
       },
       {
         "title": "Pallavolo: vincono Altotevere e Trestina, terzo ko per il Città di Castello maschile",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add199e4e4247a66294be341fca70&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-vincono-altotevere-e-trestina-terzo-ko-per-il-citta-di-castello-maschile%2f&c=13432491046803074873&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304a22804ae3839eb74ff07d8563&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-vincono-altotevere-e-trestina-terzo-ko-per-il-citta-di-castello-maschile%2f&c=13432491046803074873&mkt=it-it",
         "pubDate": "Mon, 09 Nov 2026 06:36:00 GMT",
         "source": "",
         "image": "https://www.ttv.it/wp-content/uploads/2026/11/altotevere-volley.jpg"
+      },
+      {
+        "title": "Altotevere ci mette la tigna e ribalta Savigliano (3-2)",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c304a22804ae3839eb74ff07d8563&url=https%3a%2f%2fwww1.saturnonotizie.it%2fnews%2fread%2f210852%2fpallavolo-san-giustino.html&c=13156282132448129107&mkt=it-it",
+        "pubDate": "Sun, 08 Nov 2026 22:49:00 GMT",
+        "source": "",
+        "image": "https://www1.saturnonotizie.it/uploads/news/posts/2026/11/210852/fe899574a921395f1cc1b4b6f7f050eff0cd5df6_full.jpeg"
+      },
+      {
+        "title": "Volley, A3: Ermgroup Altotevere - Acqui Terme 3-1 - TRG Media",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmJicHNfakprWkVIQXJlN3VCVmY3VTN1TWJDeUNHdTA0MHNJT0NwYkZZX0c1WGItOWFNdjRvVXRPRjlaQmhGMEM2dkV6ckxmUmRoSnZ3eGVuZ3lNYlBEdlIzNTZQbjQ4TkVDVTRQdnBvZW5PTE5zS2IyZEFOXzJUUUZmV29sZHBIaVVNOEN2SQ?oc=5",
+        "pubDate": "Thu, 22 Oct 2026 07:48:53 GMT",
+        "source": "TRG Media",
+        "image": null
       }
     ],
     "citta-castello": [
       {
+        "title": "Città di Castello, gli uomini sbancano Rovereta - Pianeta Volley",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVU5OdXMtSzFqRTRFaGt1TFVSb0pCQjZhSU93VTJocWxRdWhOeGN2NzFXbWZrR3lWcUJNd08ycHB0WnhJRUNhVEJZTzkwWU83WFoxS0VHem9EZDFUdy1QbDNQaGt1UTduQUpJdkdpTEpRRFY1UEd2cW5aaW4tdVM4VUxyNm5kNHpGZjVTaTNn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 00:00:07 GMT",
+        "source": "Pianeta Volley",
+        "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Citta-di-Castello-Pallavolo-festa.jpg"
+      },
+      {
+        "title": "Città di Castello, gli uomini sbancano Rovereta",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c305338e54532984c74f4d8dae178&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fcitta-di-castello-gli-uomini-sbancano-rovereta%2f&c=4956450313543024842&mkt=it-it",
+        "pubDate": "Sat, 28 Nov 2026 16:00:00 GMT",
+        "source": "",
+        "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Citta-di-Castello-Pallavolo-festa.jpg"
+      },
+      {
         "title": "Il Rubicone In Volley cerca la sesta sinfonia: \"Ora serve coraggio\"",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1ed8f94fb5a002898fe8064024&url=https%3a%2f%2fwww.ilrestodelcarlino.it%2fcesena%2fcronaca%2fil-rubicone-in-volley-0a4e5d07&c=4157510366952263514&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3054d21e40ca91587cd22335f2aa&url=https%3a%2f%2fwww.ilrestodelcarlino.it%2fcesena%2fcronaca%2fil-rubicone-in-volley-0a4e5d07&c=4157510366952263514&mkt=it-it",
         "pubDate": "Sat, 28 Nov 2026 00:11:00 GMT",
         "source": "",
         "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/OTcyYTM1NDUtNTM4MS00/0/il-rubicone-in-volley-cerca-la-sesta-sinfonia-ora-serve-coraggio.jpg?f=16:9&w=1200&h=675",
@@ -303,48 +317,49 @@
       },
       {
         "title": "Città di Castello, uomini alla corte di Rovereta",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1da80948eebdef70fe4522a99e&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fcitta-di-castello-uomini-alla-corte-di-rovereta%2f&c=5551617886703258750&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c305338e54532984c74f4d8dae178&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f11%2fcitta-di-castello-uomini-alla-corte-di-rovereta%2f&c=5551617886703258750&mkt=it-it",
         "pubDate": "Fri, 27 Nov 2026 04:01:00 GMT",
         "source": "",
         "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Cesari-Leonardo.jpg"
       },
       {
         "title": "Sios Novavetro – Rubicone In Volley | Il prepartita di coach Mascetti",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1ed8f94fb5a002898fe8064024&url=https%3a%2f%2fwww.emiliaromagnanews24.it%2fsios-novavetro-rubicone-in-volley-il-prepartita-di-coach-mascetti-406898.html&c=13988891086088527070&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c3054d21e40ca91587cd22335f2aa&url=https%3a%2f%2fwww.emiliaromagnanews24.it%2fsios-novavetro-rubicone-in-volley-il-prepartita-di-coach-mascetti-406898.html&c=13988891086088527070&mkt=it-it",
         "pubDate": "Fri, 27 Nov 2026 00:20:00 GMT",
         "source": "",
         "image": "https://www.emiliaromagnanews24.it/wp-content/uploads/2016/10/Emilia-Romagna-News-24.jpg",
         "avversaria": "Sios Novavetro"
       },
       {
-        "title": "La Re Salmone Volley Libertas Osimo espugna anche Città di Castello",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1da80948eebdef70fe4522a99e&url=https%3a%2f%2fwww.marchesport.info%2fnews%2fla-re-salmone-volley-libertas-osimo-espugna-anche-citta-di-castello&c=7904055822342892155&mkt=it-it",
-        "pubDate": "Tue, 24 Nov 2026 15:59:00 GMT",
+        "title": "Volley, B maschile. Cuore biancorosso contro la capolista Osimo. Poi passano i marchigiani: esordio per Panizzi",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c305338e54532984c74f4d8dae178&url=https%3a%2f%2fwww.msn.com%2fit-it%2fsport%2fpallavolo%2fvolley-b-maschile-cuore-biancorosso-contro-la-capolista-osimo-poi-passano-i-marchigiani-esordio-per-panizzi%2far-AA2ibvc2&c=7766552842878045659&mkt=it-it",
+        "pubDate": "Tue, 24 Nov 2026 23:11:47 GMT",
         "source": "",
         "image": null
-      },
-      {
-        "title": "Pallavolo: Altotevere e Trestina vincono ancora, Città di Castello ko",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0add1da80948eebdef70fe4522a99e&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-e-trestina-vincono-ancora-citta-di-castello-ko%2f&c=4937555785694854404&mkt=it-it",
-        "pubDate": "Mon, 23 Nov 2026 01:57:00 GMT",
-        "source": "",
-        "image": "https://www.ttv.it/wp-content/uploads/2026/11/altotevere-cus-768x425.jpeg"
-      },
-      {
-        "title": "Città di Castello lotta ma Osimo è troppo forte - Pianeta Volley",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU08wQTYwcVFhWUloUllXeDBQdVFocTZNR1JmVkczakNHSERCbUlqdUNBb0ZkRjNISW1RR1JVTnc5YmZxbk12a0gxQldRQ3RZN1o4UUNQWDhSV1V1MU91RXIwZmtKSndObDh3dFgxSERuMWlRMGUwSHBPYmJOQ3BVVkRpQ1cxTE0tRGJVRnA0Yw?oc=5",
-        "pubDate": "Sun, 22 Nov 2026 00:00:11 GMT",
-        "source": "Pianeta Volley",
-        "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Castello-Osimo-azione.jpg"
       }
     ],
     "marsciano": [
+      {
+        "title": "Porcari Volley insiste in B2 ed ingrana la sesta…vittoria",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c305e039c413989eba6d0ef333040&url=https%3a%2f%2fwww.noitv.it%2f2026%2f11%2fporcari-volley-insiste-in-b2-ed-ingrana-la-sesta-vittoria-798753%2f&c=15034759418395784351&mkt=it-it",
+        "pubDate": "Mon, 23 Nov 2026 01:01:00 GMT",
+        "source": "",
+        "image": "https://www.noitv.it/wp-content/uploads/2026/11/foto-PORCARI-VOLLEY-1-e1795366925187.jpg",
+        "avversaria": "A.Cop.Lat. Porcari Volley"
+      },
       {
         "title": "Bastia Umbra schiacciasassi, Marsciano si piega - Pianeta Volley",
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTU9Cb3pUa2ZZZDlRTHBQWGxSVFpQbnItNHhjTnVzd0RuWDkxRG9vMzc0S0lhMUs3c0RaQVRLS1Qyd3pXeTNpODh4eng3ZGtRRjFtcTU1YVp6STREa0o3ZmMyX3NhdjR0Zkd6WC1MaTU4eGdza24tNk9CQmxNT2UxRkJ6OVBkbVdiS3I0QnJR?oc=5",
         "pubDate": "Sun, 22 Nov 2026 23:00:30 GMT",
         "source": "Pianeta Volley",
         "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Viander-Acton-Bastia-festeggiamenti.jpg"
+      },
+      {
+        "title": "Serie C, la Viander Acton Bastia volley supera Marsciano in tre set - Bastia Oggi",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQnJwUnhNXzdCZEg3ZzJSa0RVVk16NE5zRmlra2w5WTctOXhhUVVJbGFOYnkxZ3J3dFFwZ3VtaXRVcVNOUmctQkFGTjFnRElCeVNSd2diMS1ZNTFLYjdYVlFEUG16ZEt6TEViVFFXb2NRdUI1MzFoQUpweUdfc1o4SEdtNXNSbUdmR3dhTEY3bElPRVBKZjRSMmp2a0F5TU9ndDRGTFlybDR4dw?oc=5",
+        "pubDate": "Sun, 22 Nov 2026 16:11:14 GMT",
+        "source": "Bastia Oggi",
+        "image": "https://www.bastiaoggi.it/wp-content/uploads/2026/11/Viander-Actono-Bastia-6.jpg"
       },
       {
         "title": "Le ragazze della Peri pronte per archiviare l’inciampo di Marsciano - QS Quotidiano Sportivo",
@@ -354,19 +369,20 @@
         "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/NjMxMmJmYmUtZmU5ZC00/0/le-ragazze-della-peri-pronte-per-archiviare-linciampo-di-marsciano.webp?f=16%3A9&q=0.75&w=1200"
       },
       {
-        "title": "Castello sfida la big. Marsciano a Firenze, il Trestina in casa - QS Quotidiano Sportivo",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkRCaHdrUmp2RVB3UTd0LVhTdER0dXBJZkRXY01KVUEwUTlYQUpMaE5ncExGVDNLRDVueHZKRkxsc28yQnZic09jYm5SZXctLWhZcmh5anlhOXlhb0tEWHlwSEJSczhCR29hQms5ZnAyeUthR0JtU19TRTZhaDhnY2xaUE5EN2F2VXV3?oc=5",
-        "pubDate": "Sat, 21 Nov 2026 07:21:39 GMT",
-        "source": "QS Quotidiano Sportivo",
-        "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/ZDNlMDZkMGUtNThkZi00/0/castello-sfida-la-big-marsciano-a-firenze-il-trestina-in-casa.webp?f=16%3A9&q=0.75&w=1200"
+        "title": "ACoPlat Porcari Volley è la matricola terribile della B2 - NoiTV",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjRWQnJWWEJYMkRoTnQzSWY4VjhfZGFYNnNrMmQwb2lqV19HN3AyQlNxdGdrZGw5Sk9fd2ZVbFdzU3pRUkJ6VXJQaC1pRGxqRFYzWFZYLU1rMm1xQTMxTzMyNWVoWXpMTngxRlNwV1RSU0huR2hsM3hqdEhoRDhDWVBXd1JPTjhFWFhQOVRoVXVyZzZKN0FfUQ?oc=5",
+        "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+        "source": "NoiTV",
+        "image": "https://www.noitv.it/wp-content/uploads/2026/11/foto-PORCARI-volley-e1794992327870.jpg",
+        "avversaria": "A.Cop.Lat. Porcari Volley"
       },
       {
-        "title": "A Chiusi arriva la prima vittoria della Vbc Belloverde Viterbo (3-0) - Tusciaweb.eu",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlhBd1RaRUUtVlRSRDFJQnp2Vkl1blFPMVNpRFVoa1Z3aUhiOGtjcUZFMW50Z255UzI5ajJIdUtkQkEtNkVrYmgxMkx1X3lkVjh6Ym1jLTRpb1FpQ1l2YTR4N1hlcHVxaHlkcm0yWld3cnhMTHduTk51RlpjSndvRVpDcUxfMi1wZzhzTFhmSVc3Sm1EcXNn?oc=5",
-        "pubDate": "Mon, 16 Nov 2026 18:49:24 GMT",
-        "source": "Tusciaweb.eu",
-        "image": "https://www.tusciaweb.eu/wp-content/uploads/2026/11/La-Vbc-Viterbo-2026-2027.jpg",
-        "avversaria": "Belloverde V.B.C. Viterbo"
+        "title": "L’Ariete perde il big match della quinta giornata contro Porcari - Sport di Prato",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEZUa0FlU2xBZWtJN1RmUDBaaTVjM3pGanpuZVZHYkp5SG1wdTBxS3VRR1R5MHM5cVZ3WnQzT2h5LUlia1pwTENLNTJ6VkgzYTkzVkxoa3NjZVpkMDBZLWp2eUVyU1Q4NFZueUZZUGF0UXFyQ25ENzZtWkhlNEM1Y1FFeGhFODlvOTA3MXlDc25NaU80azlQanUxSG04MzRzMnJObTlCVE5ER0wtaXU2NzBYRQ?oc=5",
+        "pubDate": "Sun, 15 Nov 2026 10:13:55 GMT",
+        "source": "Sport di Prato",
+        "image": "https://www.sportdiprato.it/wp-content/uploads/2026/10/ariete-prato-26-27.jpg",
+        "avversaria": "A.Cop.Lat. Porcari Volley"
       },
       {
         "title": "Serie B2 Femminile: Giorgio Peri, che peccato! Marsciano passa nei finali e lascia Grosseto a mani vuote - Grosseto Sport",
@@ -376,27 +392,11 @@
         "image": null
       },
       {
-        "title": "Serie B2 Femminile: Quinto turno a Marsciano con la Giorgio Peri Grosseto a caccia di punti pesanti - Grosseto Sport",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjYxM19GNHlxLXF3X1JNY21LN3pfcmk0Q1JoM0tFUEpSNEdTanMtb3BSazRxbXJSRXJtMDYwVUd0TGR1MDZfNDBSWlZqY3dUc053R3JoODF3ZVdBMElvVXZWSWtkdjg5X2Z5TUNKRVNFeHhiRWhQSk5aZHF3VW43VVpJRWVFNHE4QkFRMnhRUTZZc24xTkEzT3dvU1VpUzl3a2xaOEVJbTVGOHVsX18wUUtFZFVOWUNWNnI3NHJVaWJ2cWk2cXFZWE9aTWxlTXA2cXQyNVRtbw?oc=5",
-        "pubDate": "Fri, 13 Nov 2026 10:00:00 GMT",
-        "source": "Grosseto Sport",
-        "image": null
-      },
-      {
-        "title": "Belloverde Vbc Viterbo, altra sconfitta con la Porcari Lucca - Tusciaweb.eu",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeTdWTkpXUjlUVm9CRjlXYXY4MHU5TTUzMGMyUkRFZHhnU2dkNS1NLVpTSGY5eWZHUUtLNzJzY1lsRUNOdUJCQ2JOVDRVR3RGR0RqTk9XQUU2M3ZyQTZJYnZBU0VSZlFlMTE5Qk5ROTBUdTc2N2h1UjFDM2VRTk1DQ1d3cWhrU3lzTk5uM3JHZ2FDNzh1clZMeg?oc=5",
-        "pubDate": "Wed, 11 Nov 2026 12:36:49 GMT",
-        "source": "Tusciaweb.eu",
-        "image": "https://www.tusciaweb.eu/wp-content/uploads/2026/11/La-Belloverde-Vbc-in-azione.jpg",
-        "avversaria": "Belloverde V.B.C. Viterbo"
-      },
-      {
-        "title": "Belloverde Vbc Viterbo, netto ko per 3-0 contro l’Ariete Prato - Tusciaweb.eu",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcEFPeU9YWkV6Qm5qcTYwb0dpOHpXcEl3ZnpvQ1B1eFVDM2lZa0NRejlmVEQ4c3RmTlltWFhWQ00zUl9fRmlDUWx2TFBXTHdfRFBuZWhEeTZxVFVuVHBYSGdxSFpDRnA3dFAtSG1zcWpPcjNtMDFIRmdqOS1DZjhvbExKbjNGTlBhLUpz?oc=5",
-        "pubDate": "Wed, 04 Nov 2026 12:48:38 GMT",
-        "source": "Tusciaweb.eu",
-        "image": "https://www.tusciaweb.eu/wp-content/uploads/2026/11/La-Belloverde-Vbc-in-azione.jpg",
-        "avversaria": "Belloverde V.B.C. Viterbo"
+        "title": "La School Volley Perugia cala il tris con Marsciano - Pianeta Volley",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTlUZ3c2dnJ2cVEtY0t1SVdEWnMzMG50X193ZjJ0MExHTTdtdjB3eDFtQVhLaHNaMFBpM1g4WEdjdXZhSlJidWNQdjl1SmllbkI5LU5FRW5IaXBockxCQVd6clBFc0dFWXEwVC1TZUZDQmZCNFpZcU4yVzk1alM0c3dPSG80ei00WUlyMkVtWUNyT0VD?oc=5",
+        "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+        "source": "Pianeta Volley",
+        "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Bartoccini-Perugia-vincente.jpg"
       }
     ]
   }
