@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:40:14.602052+00:00",
+  "generatedAt": "2026-11-29T01:27:57.956895+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -4492,8 +4492,14 @@
         "ora": "21:00",
         "casa": "PALLAVOLO GUBBIO",
         "ospite": "OMG VOLLEY PONTE VALLECEPPI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-18",
+          "26-24",
+          "23-25",
+          "15-25",
+          "13-15"
+        ]
       },
       {
         "id": "serie-d-femminile-a-31",
