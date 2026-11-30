@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-11-29T13:56:41.489158+00:00",
+  "generatedAt": "2026-11-30T16:30:43.738993+00:00",
   "posts": [
     {
       "id": "news-1",
-      "title": "Narconon Volley Melendugno a Perugia: una sfida alla capolista e un messaggio di rispetto",
-      "excerpt": "Fonte: legavolleyfemminile.it",
-      "createdTime": "Wed, 25 Nov 2026 16:00:00 GMT",
-      "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/Foto-esultanza-Perfetto-1536x1024.jpg",
-      "permalink": "https://www.legavolleyfemminile.it/narconon-volley-melendugno-a-perugia-una-sfida-alla-capolista-e-un-messaggio-di-rispetto/"
-    },
-    {
-      "id": "news-3",
       "title": "Volley. L'ex azzurro Biribanti: «In quattro anni Terni può tornare in serie A»",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Wed, 14 Aug 2024 13:08:00 GMT",
@@ -19,6 +11,22 @@
     },
     {
       "id": "news-6",
+      "title": "Volley, Fipav Umbria: c’è un corso gratuito per diventare arbitri",
+      "excerpt": "Fonte: umbria24.it",
+      "createdTime": "Wed, 02 Oct 2024 07:49:00 GMT",
+      "image": "https://www.umbria24.it/wp-content/uploads/2024/10/arbitro-pallavolo-fipav.png",
+      "permalink": "https://www.umbria24.it/attualita/volley-fipav-umbria-ce-un-corso-gratuito-per-diventare-arbitri/"
+    },
+    {
+      "id": "news-3",
+      "title": "Ecco gli Europei di volley, un punto per il turismo e PalaBarton tirato a lucido",
+      "excerpt": "Fonte: ilmessaggero.it",
+      "createdTime": "Tue, 29 Aug 2023 09:14:00 GMT",
+      "image": "https://statics.cedscdn.it/photos/MED_HIGH/90/40/7599040_29161352_110737485.jpg",
+      "permalink": "https://www.ilmessaggero.it/umbria/ecco_europei_di_volley_un_punto_turismo_palabarton_tirato_lucido-7599040.html"
+    },
+    {
+      "id": "news-7",
       "title": "Nova Volley cade in casa: Sir Umbria Academy Assisi vince 3-1",
       "excerpt": "Fonte: ilrestodelcarlino.it",
       "createdTime": "Tue, 29 Apr 2025 23:12:00 GMT",
@@ -26,15 +34,7 @@
       "permalink": "https://www.ilrestodelcarlino.it/ancona/sport/nova-volley-cade-in-casa-f142f098"
     },
     {
-      "id": "news-4",
-      "title": "Terni Volley Academy, iniziativa congiunta con Openspace Dance Studio: “Una serata di sport e divertimento”",
-      "excerpt": "Fonte: ternitoday.it",
-      "createdTime": "Tue, 24 Nov 2026 07:51:00 GMT",
-      "image": null,
-      "permalink": "https://www.ternitoday.it/sport/iniziativa-congiunta-serata-sport-divertimento-terni-2026.html"
-    },
-    {
-      "id": "news-4",
+      "id": "news-3",
       "title": "Festa per gli ottant’anni di Fipav. Anche i videomessaggi dei ct",
       "excerpt": "Fonte: sport.quotidiano.net",
       "createdTime": "Tue, 24 Nov 2026 00:24:00 GMT",
@@ -42,7 +42,7 @@
       "permalink": "https://sport.quotidiano.net/locale/volley/festa-per-gli-ottantanni-di-b20fbbbc"
     },
     {
-      "id": "news-5",
+      "id": "news-6",
       "title": "ITS Next Gen Volley Cup, studenti in campo con la Sir",
       "excerpt": "Fonte: umbriatv.com",
       "createdTime": "Tue, 06 Oct 2026 04:37:00 GMT",
@@ -50,7 +50,15 @@
       "permalink": "https://www.umbriatv.com/notizie/attualita/its-next-gen-volley-cup-studenti-in-campo-con-la-sir/"
     },
     {
-      "id": "news-5",
+      "id": "news-6",
+      "title": "Pallavolo – Terni ufficializza due novità: da Lecce arrivano Luciano Zornetta e Andrea Santangelo",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Tue, 02 Jun 2026 17:00:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/06/Zornetta-Santangelo.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/06/03/pallavolo-terni-ufficializza-due-novita-da-lecce-arrivano-luciano-zornetta-e-andrea-santangelo/"
+    },
+    {
+      "id": "news-7",
       "title": "Giocatore, arbitro e dirigente Il volley si inchina a Benito Montesi che taglia il traguardo dei 90 anni",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Thu, 28 May 2026 04:45:00 GMT",
@@ -58,7 +66,7 @@
       "permalink": "https://www.ilmessaggero.it/umbria/leggenda_pallavolo_benito_montesi_novant_anni-9559552.html"
     },
     {
-      "id": "news-6",
+      "id": "news-4",
       "title": "FIPAV: Corso per Team Manager, 50 posti e domande entro il 7 dicembre",
       "excerpt": "Fonte: volleyball.it",
       "createdTime": "Thu, 26 Nov 2026 07:18:00 GMT",
@@ -66,7 +74,15 @@
       "permalink": "https://www.volleyball.it/2026/11/26/notizie/argomenti/news-fipav/articolo/fipav-corso-per-team-manager-50-posti-e-domande-entro-il-7-dicembre.html"
     },
     {
-      "id": "news-6",
+      "id": "news-0",
+      "title": "Narconon Volley Melendugno a Perugia: una sfida alla capolista e un messaggio di rispetto",
+      "excerpt": "Fonte: corrieresalentino.it",
+      "createdTime": "Thu, 26 Nov 2026 07:00:00 GMT",
+      "image": "https://www.corrieresalentino.it/wp-content/uploads/2026/11/Foto-esultanza-Perfetto.jpg",
+      "permalink": "https://www.corrieresalentino.it/2026/11/narconon-volley-melendugno-a-perugia-una-sfida-alla-capolista-e-un-messaggio-di-rispetto/"
+    },
+    {
+      "id": "news-7",
       "title": "Tencati promuove la Gas Sales Bluenergy: «Contro Perugia mi è piaciuto l'atteggiamento. Con Civitanova possono giocarsela»",
       "excerpt": "Fonte: sportpiacenza.it",
       "createdTime": "Thu, 26 Nov 2026 02:22:00 GMT",
@@ -74,7 +90,7 @@
       "permalink": "https://www.sportpiacenza.it/pallavolo/volley-a1-maschile/luca-tencati-gas-sales-bluenergy-ottimo-atteggiamento-con-civitanova-se-la-puo-giocare.html"
     },
     {
-      "id": "news-5",
+      "id": "news-3",
       "title": "Pallavolo, Terni rinasce in Serie A3: ufficiale l’iscrizione della Terni Volley Academy",
       "excerpt": "Fonte: radiogalileo.it",
       "createdTime": "Thu, 26 Jun 2025 23:57:00 GMT",
@@ -82,12 +98,60 @@
       "permalink": "https://www.radiogalileo.it/sport/2025/06/27/215159-pallavolo-terni-rinasce-in-serie-a3-ufficiale-liscrizione-della-terni-volley-academy"
     },
     {
-      "id": "news-6",
+      "id": "news-5",
       "title": "Pallavolo News – Il 26 giugno la presentazione della neonata Terni Volley Academy : giocherà in A3 maschile",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Thu, 19 Jun 2025 03:29:00 GMT",
       "image": "https://www.ivolleymagazine.it/wp-content/uploads/2022/02/news-nuovo.jpg",
       "permalink": "https://www.ivolleymagazine.it/2025/06/19/pallavolo-news-il-26-giugno-la-presentazione-della-neonata-terni-volley-academy-giochera-in-a3-maschile/"
+    },
+    {
+      "id": "perugiarischiainsuperlegamafer",
+      "title": "Perugia rischia in superlega ma ferma Modena",
+      "excerpt": "Due ore e venti minuti di autentiche palpitazioni per i quattromila spettatori presenti sugli spalti, ma alla fine solo applausi per la Sir Susa Scai Perugia che, incappata in una giornata opaca, è ri",
+      "createdTime": "Sun, 29 Nov 2026 21:00:16 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Semeniuk-Kamil-attacca.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/perugia-rischia-in-superlega-ma-ferma-modena/"
+    },
+    {
+      "id": "ternisidevepiegarecontrocapodi",
+      "title": "Terni si deve piegare contro Capo di Leuca",
+      "excerpt": "C’è il cartello dello stop nella settima giornata del campionato di serie A3 maschile, davanti al suo pubblico la Terni Volley Academy si arrende allo strapotere della capolista. A dire il vero non si",
+      "createdTime": "Sun, 29 Nov 2026 20:30:54 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Severini-Michele-attacca.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/terni-si-deve-piegare-contro-capo-di-leuca/"
+    },
+    {
+      "id": "sangiustinocombatteedespugnasa",
+      "title": "San Giustino combatte ed espugna San Donà di Piave",
+      "excerpt": "Un pomeriggio assai complicato si risolve in maniera positiva per la Ermgroup San Giustino che in trasferta, va sotto per due volte e riesce a rimontare spuntandola al tie-break. Agli altotiberini occ",
+      "createdTime": "Sun, 29 Nov 2026 20:00:47 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Alpini-Matteo-attacco.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/san-giustino-combatte-ed-espugna-san-dona-di-piave/"
+    },
+    {
+      "id": "news-0",
+      "title": "Pallavolo SL – Perugia resta al comando, ma una grande Modena la costringe al tie-break",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Sun, 29 Nov 2026 16:00:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Mujanovic-Valsa-Group-Modena-in-attacco-contro-Semeniuk-a-muro-Foto-Michele-Banda.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/11/30/pallavolo-sl-perugia-resta-al-comando-ma-una-grande-modena-la-costringe-al-tie-break/"
+    },
+    {
+      "id": "stefanomicoliaperugiaunostrano",
+      "title": "Stefano Micoli: «A Perugia uno strano passaggio a vuoto»",
+      "excerpt": "Con la nona vittoria consecutiva da tre punti prosegue la corsa in vetta alla classifica della Bartoccini +energia Perugia. Dopo aver regolato tra le mura amiche Melendugno, le magliette nere devono p",
+      "createdTime": "Sun, 29 Nov 2026 14:00:33 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Micoli-Stefano-attesa.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/stefano-micoli-a-perugia-uno-strano-passaggio-a-vuoto/"
+    },
+    {
+      "id": "news-2",
+      "title": "Pallavolo, Modena Volley cede a Perugia solo al tie-break",
+      "excerpt": "Fonte: sulpanaro.net",
+      "createdTime": "Sun, 29 Nov 2026 13:41:00 GMT",
+      "image": null,
+      "permalink": "https://www.sulpanaro.net/2026/11/pallavolo-modena-volley-cede-a-perugia-solo-al-tie-break/"
     },
     {
       "id": "atrestinanonriescelimpresaconl",
@@ -106,30 +170,6 @@
       "permalink": "https://www.pianetavolley.net/2026/11/marsciano-continua-a-volare-abbattuta-viterbo/"
     },
     {
-      "id": "pvit-0",
-      "title": "B1 F.: La Sirio Massinelli Perugia piega la resistenza di Piacenza",
-      "excerpt": "Fonte: pallavolo.it",
-      "createdTime": "Sun, 29 Nov 2026 01:37:00 +0000",
-      "image": "https://www.pallavolo.it/wp-content/uploads/2026/11/Artiini-Michela-attacco.jpg",
-      "permalink": "https://www.pallavolo.it/b1-f-la-sirio-massinelli-perugia-piega-la-resistenza-di-piacenza/"
-    },
-    {
-      "id": "pvit-1",
-      "title": "B2 F.: Faenza, la Fenix Energia batte Trestina, settima vittoria di fila",
-      "excerpt": "Fonte: pallavolo.it",
-      "createdTime": "Sun, 29 Nov 2026 01:04:23 +0000",
-      "image": "https://www.pallavolo.it/wp-content/uploads/2026/11/Esultanza-Fenix-Energia-serie-B2_1818x1170.jpg",
-      "permalink": "https://www.pallavolo.it/b2-f-faenza-la-fenix-energia-batte-trestina-settima-vittoria-di-fila/"
-    },
-    {
-      "id": "news-0",
-      "title": "Pallavolo A2F – Perugia non conosce ostacoli: nona vittoria consecutiva, ora il big match con Monviso",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Sun, 29 Nov 2026 00:08:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Fiesoli-muro.jpg",
-      "permalink": "https://www.ivolleymagazine.it/2026/11/29/pallavolo-a2f-perugia-non-conosce-ostacoli-nona-vittoria-consecutiva-ora-il-big-match-con-monviso/"
-    },
-    {
       "id": "news-0",
       "title": "Volley a3 maschile. Terni Academy contro la capolista",
       "excerpt": "Fonte: msn.com",
@@ -138,15 +178,7 @@
       "permalink": "https://www.msn.com/it-it/notizie/other/volley-a3-maschile-terni-academy-contro-la-capolista/ar-AA2isN7j"
     },
     {
-      "id": "cittdicastellogliuominisbancan",
-      "title": "Città di Castello, gli uomini sbancano Rovereta",
-      "excerpt": "Alla settima giornata torna alla vittoria nel campionato di serie B maschile la formazione della Città di Castello Pallavolo. Ci riescono al tie-break i tifernati che avevano rischiato di fare risulta",
-      "createdTime": "Sun, 29 Nov 2026 00:00:07 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Citta-di-Castello-Pallavolo-festa.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/citta-di-castello-gli-uomini-sbancano-rovereta/"
-    },
-    {
-      "id": "news-3",
+      "id": "news-4",
       "title": "Volley, i ragazzi dell'Umbria volano al Trofeo delle Regioni",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Sun, 29 Jun 2014 05:55:00 GMT",
@@ -162,7 +194,7 @@
       "permalink": "https://www.osservatoriooggi.it/sport/pallavolo/le-pantagirls-sconfitte-per-3-a-1-a-perugia/"
     },
     {
-      "id": "news-7",
+      "id": "news-6",
       "title": "La Fipav convoca la selezione maschile",
       "excerpt": "Fonte: pianetavolley.net",
       "createdTime": "Sun, 22 Nov 2026 01:00:00 GMT",
@@ -170,7 +202,7 @@
       "permalink": "https://www.pianetavolley.net/2026/11/la-fipav-convoca-la-selezione-maschile-22/"
     },
     {
-      "id": "news-1",
+      "id": "news-2",
       "title": "Volley femminile, Bastia domina Foligno e stacca il passa per la semifinale",
       "excerpt": "Fonte: assisisport.it",
       "createdTime": "Sun, 21 May 2023 11:13:00 GMT",
@@ -178,7 +210,7 @@
       "permalink": "https://www.assisisport.it/volley/volley-femminile-bastia-domina-foligno-e-stacca-il-passa-per-la-semifinale/"
     },
     {
-      "id": "news-3",
+      "id": "news-1",
       "title": "Don Bosco Cannara Volley, vittoria netta contro il Foligno",
       "excerpt": "Fonte: assisisport.it",
       "createdTime": "Sun, 08 Nov 2026 12:26:00 GMT",
@@ -187,51 +219,19 @@
     },
     {
       "id": "news-5",
-      "title": "Volley B maschile, la Rossi Ascensori Foligno continua a vincere: vittima di turno il Volley Orte",
-      "excerpt": "Fonte: perugiatoday.it",
-      "createdTime": "Sat, 29 Apr 2023 17:30:00 GMT",
-      "image": null,
-      "permalink": "https://www.perugiatoday.it/sport/volley/la-rossi-ascensori-batte-3-0-orte-ed-e-quarta.html"
-    },
-    {
-      "id": "sirioperugianonsifermapiacenza",
-      "title": "Sirio Perugia non si ferma, Piacenza battuta",
-      "excerpt": "Prestazione di sostanza e altri tre punti buoni per proseguire la marcia nei quartieri alti della serie B1 femminile per la Sirio Massinelli Perugia che, tra le mura amiche del palazzetto dello sport ",
-      "createdTime": "Sat, 28 Nov 2026 23:00:04 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Artini-Michela-attacca.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/sirio-perugia-non-si-ferma-piacenza-battuta/"
-    },
-    {
-      "id": "perugiaesitaunsetmastendemelen",
-      "title": "Perugia esita un set ma stende Melendugno",
-      "excerpt": "Arrivano tre punti dall’undicesimo turno di serie A2 femminile che vede trionfare di fronte al pubblico amico la Bartoccini +energia Perugia. Al palasport di Pian di Massiano le magliette nere impiega",
-      "createdTime": "Sat, 28 Nov 2026 21:30:55 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Colombo-Valentina-attacco-1.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/perugia-esita-un-set-ma-stende-melendugno/"
-    },
-    {
-      "id": "news-1",
-      "title": "La capolista Sir Perugia all'esame Modena",
-      "excerpt": "Fonte: ilmessaggero.it",
-      "createdTime": "Sat, 28 Nov 2026 16:44:00 GMT",
-      "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/11/28/9919317_28213535_sir_benda_261126_212315_mb6_5443_wqxga.jpg",
-      "permalink": "https://www.ilmessaggero.it/umbria/la_capolista_sir_perugia_esame_modena-9919317.html"
-    },
-    {
-      "id": "news-1",
-      "title": "Ad Azzurra Marani il premio “Federica De Luca” Intitolata all'arbitra di pallavolo vittima di femminicidio a Taranto nel 2016, il marito uccise anche il figlio Andrea di ...",
-      "excerpt": "Fonte: noinotizie.it",
+      "title": "A Perugia finisce 3 a 1 per le umbre: la Narconon Volley Melendugno lotta a testa alta sul campo della capolista",
+      "excerpt": "Fonte: legavolleyfemminile.it",
       "createdTime": "Sat, 28 Nov 2026 16:00:00 GMT",
-      "image": "https://www.noinotizie.it/wp-content/uploads/2026/11/2026-11-27_ConsegnaPremioFedericaDeLuca2026Taranto_31.jpg",
-      "permalink": "https://www.noinotizie.it/29-11-2026/ad-azzurra-marani-il-premio-federica-de-luca/"
+      "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/11/Foto-attacco-Perfetto-1536x1024.jpg",
+      "permalink": "https://www.legavolleyfemminile.it/a-perugia-finisce-3-a-1-per-le-umbre-la-narconon-volley-melendugno-lotta-a-testa-alta-sul-campo-della-capolista/"
     },
     {
-      "id": "pianetavolleyeccoleventodisoli",
-      "title": "Pianeta Volley: ecco l’evento di solidarietà 2026",
-      "excerpt": "Il conto alla rovescia per il Natale è ufficialmente iniziato e per il mondo delle schiacciate umbre c’è un appuntamento fisso che segna il confine tra l’agonismo del campo e il calore della condivisi",
-      "createdTime": "Sat, 28 Nov 2026 14:00:08 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Pianeta-Volley-locandina-2026-1.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/pianeta-volley-ecco-levento-di-solidarieta-2026/"
+      "id": "news-7",
+      "title": "La Terni Volley Academy non si ferma: a Castellana una sconfitta a testa alta",
+      "excerpt": "Fonte: ternilife.com",
+      "createdTime": "Sat, 28 Nov 2026 16:00:00 GMT",
+      "image": "https://www.ternilife.com/wp-content/uploads/2026/11/allenatore-terni-volley-academy-620x330.jpg",
+      "permalink": "https://www.ternilife.com/2026/11/29/la-terni-volley-academy-non-si-ferma-a-castellana-una-sconfitta-a-testa-alta/"
     },
     {
       "id": "news-3",
@@ -242,14 +242,6 @@
       "permalink": "https://diariodelweb.it/sport/pallavolo/superlega-verona-trento-in-chiaro-e-perugia-modena-orari-e-dove-vedere-il-volley/"
     },
     {
-      "id": "news-2",
-      "title": "Pallavolo SL – Perugia-Modena la sfida degli ex tra le certezze della capolista e la voglia di stupire dei gialloblù",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Sat, 28 Nov 2026 08:38:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Giovanni-Sanguinetti.jpg",
-      "permalink": "https://www.ivolleymagazine.it/2026/11/28/pallavolo-sl-perugia-modena-la-sfida-degli-ex-tra-le-certezze-della-capolista-e-la-voglia-di-stupire-dei-gialloblu/"
-    },
-    {
       "id": "news-0",
       "title": "Festa della pallavolo, a Perugia l’8 dicembre si scende in campo per la solidarietà",
       "excerpt": "Fonte: umbria24.it",
@@ -258,7 +250,7 @@
       "permalink": "https://www.umbria24.it/perugia/festa-della-pallavolo-a-perugia-l8-dicembre-si-scende-in-campo-per-la-solidarieta/"
     },
     {
-      "id": "news-1",
+      "id": "news-4",
       "title": "Terni Volley Academy, domenica al PalaTerni arriva il Capo de Leuca. Partenio: \"Diamo il 100%, vogliamo il pubblico delle grandi occasioni\"",
       "excerpt": "Fonte: ternananews.it",
       "createdTime": "Sat, 28 Nov 2026 08:30:00 GMT",
@@ -266,28 +258,12 @@
       "permalink": "https://www.ternananews.it/non-solo-calcio/terni-volley-academy-domenica-palaterni-arriva-capo-de-leuca-partenio-diamo-100-vogliamo-pubblico-gr-121649"
     },
     {
-      "id": "sangiustinovuoleconfermarsiasa",
-      "title": "San Giustino vuole confermarsi a San Donà di Piave",
-      "excerpt": "La settima giornata di andata della serie A3 maschile va in scena nel fine settimana, con una gerarchia già definita nei piani alti della classifica. La Ermgroup San Giustino, seconda in classifica, t",
-      "createdTime": "Sat, 28 Nov 2026 08:00:42 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Quarta-Augusto-1.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/san-giustino-vuole-confermarsi-a-san-dona-di-piave/"
-    },
-    {
       "id": "news-0",
       "title": "Ad Azzurra Marani il Premio nazionale Federica De Luca 2026",
       "excerpt": "Fonte: puglialive.net",
       "createdTime": "Sat, 28 Nov 2026 07:35:00 GMT",
-      "image": null,
+      "image": "https://i0.wp.com/www.puglialive.net/wp-content/uploads/2026/11/2026-11-27_ConsegnaPremioFedericaDeLuca2026Taranto_31_pe_1.jpg?fit=400%2C290&#038;ssl=1",
       "permalink": "https://www.puglialive.net/ad-azzurra-marani-il-premio-nazionale-federica-de-luca-2026/"
-    },
-    {
-      "id": "perugianuovamenteincasainsuper",
-      "title": "Perugia nuovamente in casa in superlega con Modena",
-      "excerpt": "Dopo l’anticipo vittorioso nello scontro al vertice della superlega maschile, è già tempo di voltare pagina per la Sir Susa Scai Perugia che nella settima giornata in programma domenica 29 novembre sc",
-      "createdTime": "Sat, 28 Nov 2026 06:00:21 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Semeniuk-Kamil-esulta-1.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/perugia-nuovamente-in-casa-in-superlega-con-modena/"
     },
     {
       "id": "news-2",
@@ -298,15 +274,7 @@
       "permalink": "https://www.pianetavolley.net/2026/11/terni-cerca-il-colpaccio-contro-capo-di-leuca/"
     },
     {
-      "id": "ilprogrammadellaseriebmaschile",
-      "title": "Il programma della serie B maschile",
-      "excerpt": "Vanno in campo le due esponenti umbre della serie B maschile, un sabato di trasferte che non appaga gli appassionati della categoria. La Sir Its Umbria Academy Perugia si reca in viaggio per la sfida ",
-      "createdTime": "Sat, 28 Nov 2026 00:00:29 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Canalicchio-Davide.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/11/il-programma-della-serie-b-maschile-236/"
-    },
-    {
-      "id": "news-6",
+      "id": "news-5",
       "title": "Narni, pallavolo maschile serie C. La prima di campionato si gioca a Corciano. Pallavolo Narni vs Faroplast Perugia",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Sat, 22 Oct 2022 03:05:00 GMT",
@@ -314,31 +282,71 @@
       "permalink": "https://www.ilmessaggero.it/umbria/narni_la_squadra_di_pallavolo_ci_riprova_la_prima_di_campionato_si_gioca_perugia-7005672.html"
     },
     {
-      "id": "news-0",
+      "id": "news-1",
       "title": "Volley, terza vittoria di fila per la Sir ITS Umbria Academy: domata Forlì 3-1",
       "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Sat, 21 Nov 2026 15:59:00 GMT",
+      "createdTime": "Sat, 21 Nov 2026 21:57:00 GMT",
       "image": "https://www.umbria24.it/wp-content/uploads/2026/11/PHOTO-2026-11-21-23-29-33-e1795326991884.jpg",
       "permalink": "https://www.umbria24.it/perugia/volley-terza-vittoria-di-fila-per-la-sir-its-umbria-academy-domata-forli-3-1/"
     },
     {
+      "id": "pvit-0",
+      "title": "Serie B: Rubicone passa 3-1 a San Severino e sale al secondo posto",
+      "excerpt": "Fonte: pallavolo.it",
+      "createdTime": "Mon, 30 Nov 2026 10:53:01 +0000",
+      "image": "https://www.pallavolo.it/wp-content/uploads/2026/11/serie-b-maschile-san-severino-novavetro-vs-rubicone-in-volley-1.png",
+      "permalink": "https://www.pallavolo.it/rubicone-san-severino-3-1/"
+    },
+    {
+      "id": "simonegiannellipurnonbellaperu",
+      "title": "Simone Giannelli: «Pur non bella Perugia è vincente»",
+      "excerpt": "Dopo un periodo di grandi prestazioni un calo fisiologico è da mettere in conto. D’altra parte anche le grandi squadre devono programmare di essere al top della condizione in coincidenza con i grandi ",
+      "createdTime": "Mon, 30 Nov 2026 10:30:08 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Giannelli-Simone-3.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/simone-giannelli-pur-non-bella-perugia-e-vincente/"
+    },
+    {
+      "id": "tommasotroianivittoriadisquadr",
+      "title": "Tommaso Troiani: «Vittoria di squadra per Città di Castello»",
+      "excerpt": "Ha rotto il digiuno e dopo cinque sconfitte consecutive è tornata al successo in serie B maschile la Città di Castello Pallavolo. In un momento difficile i tifernati hanno tirato fuori tutto il loro c",
+      "createdTime": "Mon, 30 Nov 2026 09:00:05 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/07/Troiani-Tommaso.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/tommaso-troiani-vittoria-di-squadra-per-citta-di-castello/"
+    },
+    {
+      "id": "news-1",
+      "title": "Pallavolo A2F – Il punto 11ma giornata: Perugia e Monviso continuano a vincere verso il big-match di vertice",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Mon, 30 Nov 2026 08:02:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/11/Muro-Bartoccini-vs-Melendugno.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/11/30/pallavolo-a2f-il-punto-11ma-giornata-perugia-e-monviso-continuano-a-vincere-verso-il-big-match-di-vertice/"
+    },
+    {
+      "id": "bastiaumbranelloscontroinvetta",
+      "title": "Bastia Umbra nello scontro in vetta eclissa Deruta",
+      "excerpt": "La gara ad alta quota valida per la settima giornata del campionato di serie C femminile premia la Viander Acton Bastia che vince in trasferta con un perentorio ed inatteso tre a zero sul campo della ",
+      "createdTime": "Mon, 30 Nov 2026 07:30:21 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Viander-Acton-Bastia-festeggiamenti-1.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/bastia-umbra-nello-scontro-in-vetta-eclissa-deruta/"
+    },
+    {
+      "id": "gliuominidimarscianosonocorsar",
+      "title": "Gli uomini di Marsciano sono corsari a Tavernelle",
+      "excerpt": "Il settimo acuto va in archivio, la Pmu Energy Marsciano incamera la settima vittoria consecutiva in altrettante giornate del campionato di serie C maschile, mantenendo così l&#8217;imbattibilità e la",
+      "createdTime": "Mon, 30 Nov 2026 06:00:49 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/11/Pmu-Energy-Marsciano-vincente.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/11/gli-uomini-di-marsciano-sono-corsari-a-tavernelle/"
+    },
+    {
+      "id": "news-6",
+      "title": "Volley Superlega – Cuneo espugna Padova e sale verso il centro classifica, Perugia resiste anche a Modena",
+      "excerpt": "Fonte: ideawebtv.it",
+      "createdTime": "Mon, 30 Nov 2026 03:37:00 GMT",
+      "image": "https://www.ideawebtv.it/wp-content/uploads/2026/11/sant-anna-cuneo-padova.jpg",
+      "permalink": "https://www.ideawebtv.it/2026/11/30/volley-superlega-cuneo-espugna-padova-e-sale-verso-il-centro-classifica-perugia-resiste-anche-a-modena/"
+    },
+    {
       "id": "news-2",
-      "title": "Volley, Serie B: la Sir ITS Umbria Academy doma la Gemini Med Rsm al tie break",
-      "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Sat, 14 Nov 2026 23:54:00 GMT",
-      "image": "https://www.umbria24.it/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-14-at-22.06.28-scaled-e1794729183900.jpeg",
-      "permalink": "https://www.umbria24.it/perugia/volley-serie-b-la-sir-its-umbria-academy-doma-la-gemini-med-rsm-al-tie-break/"
-    },
-    {
-      "id": "news-7",
-      "title": "Terni Volley Academy-Avimec Modica 3-1, rimonta rossoverde: terzo successo consecutivo per i Dragons",
-      "excerpt": "Fonte: ternitoday.it",
-      "createdTime": "Sat, 14 Nov 2026 10:22:00 GMT",
-      "image": null,
-      "permalink": "https://www.ternitoday.it/sport/volley-academy-modica-vittoria-rimonta-terni-2026.html"
-    },
-    {
-      "id": "news-3",
       "title": "La Fipav Umbria celebra gli ottanta anni della pallavolo",
       "excerpt": "Fonte: pianetavolley.net",
       "createdTime": "Mon, 23 Nov 2026 16:00:00 GMT",
@@ -346,7 +354,7 @@
       "permalink": "https://www.pianetavolley.net/2026/11/la-fipav-umbria-celebra-gli-ottanta-anni-della-pallavolo/"
     },
     {
-      "id": "news-2",
+      "id": "news-1",
       "title": "L’Umbria festeggia gli 80anni della FIPAV",
       "excerpt": "Fonte: sportperugia.it",
       "createdTime": "Mon, 23 Nov 2026 04:02:00 GMT",
@@ -354,7 +362,7 @@
       "permalink": "https://www.sportperugia.it/lumbria-festeggia-gli-80anni-della-fipav/"
     },
     {
-      "id": "news-1",
+      "id": "news-4",
       "title": "La Federazione italiana pallavolo compie 80 anni: il programma della Fipav Umbria",
       "excerpt": "Fonte: umbria24.it",
       "createdTime": "Mon, 23 Nov 2026 03:31:00 GMT",
@@ -363,22 +371,22 @@
     },
     {
       "id": "news-7",
-      "title": "Volley, doppio Lomurno alla Fipav: il presidente è stato riconfermato",
-      "excerpt": "Fonte: perugiatoday.it",
-      "createdTime": "Mon, 19 Nov 2012 10:09:00 GMT",
+      "title": "Fipav Umbria, un corso per dirigenti accompagnatori serie C e D",
+      "excerpt": "Fonte: tuttoggi.info",
+      "createdTime": "Mon, 19 Mar 2012 10:45:00 GMT",
       "image": null,
-      "permalink": "https://www.perugiatoday.it/sport/elezione-presidente-fipav-umbria-lomurno.html"
+      "permalink": "https://tuttoggi.info/fipav-umbria-un-corso-per-dirigenti-accompagnatori-serie-c-e-d/130594/"
     },
     {
-      "id": "news-4",
-      "title": "Volley, una Sampress convalescente esce sconfitta dal palas di Foligno",
-      "excerpt": "Fonte: anconatoday.it",
-      "createdTime": "Mon, 18 Mar 2019 04:45:00 GMT",
-      "image": null,
-      "permalink": "https://www.anconatoday.it/sport/volley-foligno-sampress-loreto.html"
+      "id": "news-5",
+      "title": "Pallavolo: Rpa lascia Umbria volley",
+      "excerpt": "Fonte: lagazzettadelmezzogiorno.it",
+      "createdTime": "Mon, 18 Apr 2011 08:59:00 GMT",
+      "image": "https://lagazzettadelmezzogiorno.cdn.m33cloud.com/resizer/600/315/true/2011-04-1303135220-10328486673c3ac59595595055d392fc.jpg--.jpg",
+      "permalink": "https://www.lagazzettadelmezzogiorno.it/news/sport-news-24/270117/pallavolo-rpa-lascia-umbria-volley.html"
     },
     {
-      "id": "news-7",
+      "id": "news-2",
       "title": "Giannelli: “Il volley e l’olio, la mia è una vita di passioni”",
       "excerpt": "Fonte: repubblica.it",
       "createdTime": "Mon, 16 Nov 2026 17:00:00 GMT",
@@ -386,23 +394,15 @@
       "permalink": "https://www.repubblica.it/sport/volley/2026/11/17/news/simone_giannelli_intervista_volley_olio_passioni-425728094/"
     },
     {
-      "id": "news-5",
-      "title": "Mondiale per club di pallavolo 2025: gironi, programma, calendario e dove vedere le partite di Perugia in diretta · Volley maschile",
-      "excerpt": "Fonte: olympics.com",
-      "createdTime": "Mon, 08 Dec 2025 16:34:00 GMT",
-      "image": null,
-      "permalink": "https://www.olympics.com/it/notizie/mondiale-club-pallavolo-maschile-2025-gironi-calendario-perugia-dove-vedere"
-    },
-    {
       "id": "news-0",
       "title": "Volley serie B, c’è Foligno-Sansepolcro",
       "excerpt": "Fonte: sport.quotidiano.net",
-      "createdTime": "Fri, 27 Oct 2023 20:38:00 GMT",
+      "createdTime": "Fri, 27 Oct 2023 22:38:00 GMT",
       "image": "https://sport.quotidiano.net/brand/qs-og.png",
       "permalink": "https://sport.quotidiano.net/volley/volley-serie-b-ce-foligno-sansepolcro-4fb3de06"
     },
     {
-      "id": "news-2",
+      "id": "news-3",
       "title": "Volley serie b maschile. La Italchimici Foligno sfida Civita Castellana",
       "excerpt": "Fonte: sport.quotidiano.net",
       "createdTime": "Fri, 22 Mar 2024 21:22:00 GMT",
