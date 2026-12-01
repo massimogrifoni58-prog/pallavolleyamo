@@ -2747,7 +2747,7 @@ function IlPunto({ slug }) {
         <span className="punto__palla" aria-hidden="true">🏐</span>
         <div>
           <div className="punto__marchio">Il Punto <span>di PallaVolleyAmo</span></div>
-          <div className="punto__sotto">Le notizie della settimana, con il nostro commento</div>
+          <div className="punto__sotto">Il commento della redazione sulle notizie della settimana</div>
         </div>
       </div>
       <div className="punto__lista">
@@ -2762,9 +2762,6 @@ function IlPunto({ slug }) {
             <p className="punto__testo">{v.commento}</p>
             <div className="punto__piede">
               <span className="punto__firma">— PallaVolleyAmo</span>
-              {v.fonte && v.fonte.url && (
-                <a className="punto__fonte" href={v.fonte.url} target="_blank" rel="noopener noreferrer">Leggi la notizia su {v.fonte.nome} ↗</a>
-              )}
             </div>
           </article>
         ))}

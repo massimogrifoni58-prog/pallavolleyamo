@@ -5865,10 +5865,8 @@ body.light-mode .masthead__tagline { color: #555; }
 .punto__data{margin-left:auto;opacity:.65;text-transform:capitalize}
 .punto__titolo{margin:0 0 .45rem;font-size:1.08rem;line-height:1.3}
 .punto__testo{margin:0 0 .8rem;font-size:.93rem;line-height:1.55;opacity:.92}
-.punto__piede{display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;justify-content:space-between;font-size:.82rem}
+.punto__piede{display:flex;justify-content:flex-end;font-size:.85rem}
 .punto__firma{font-weight:800;color:var(--gold,#d4af37);font-style:italic}
-.punto__fonte{color:inherit;opacity:.8;text-decoration:underline;text-underline-offset:3px}
-.punto__fonte:hover{opacity:1}
 body.light-mode .punto__card{background:#fff}
 body.light-mode .punto__marchio{color:#1a1a1a}
 body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b}
