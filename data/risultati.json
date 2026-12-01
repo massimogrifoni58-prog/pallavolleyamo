@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:21:20.415347+00:00",
+  "generatedAt": "2026-12-01T09:50:01.979269+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -9196,8 +9196,8 @@
       "giornata": "Giornata 3",
       "home": "REBELS ASSISI 2D TIFFANY",
       "away": "ELLERA VOLLEY BLU",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131657985",
@@ -11635,8 +11635,8 @@
       "giornata": "Giornata 3",
       "home": "SIR MERICAT PERUGIA",
       "away": "POLISPORTIVA CLT",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131644104",
@@ -12814,8 +12814,8 @@
       "giornata": "Giornata 8",
       "home": "FOLIGNO - SPELLO",
       "away": "ELLERA VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131639472",
@@ -13030,8 +13030,8 @@
       "giornata": "Giornata 6",
       "home": "MARCHETTI PRO VITT CHIUSI",
       "away": "CITTA DI CASTELLO PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131644301",
@@ -13408,8 +13408,8 @@
       "giornata": "Giornata 6",
       "home": "STRIKE TEAM MONTELUCE UNDER 17",
       "away": "POLISPORTIVA CLT",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131644352",
@@ -14020,8 +14020,8 @@
       "giornata": "Giornata 8",
       "home": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
       "away": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131641444",
@@ -14290,8 +14290,8 @@
       "giornata": "Giornata 8",
       "home": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
       "away": "BARTOCCINI SCHOOL VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131641474",
@@ -14560,8 +14560,8 @@
       "giornata": "Giornata 8",
       "home": "VIANDER ACTON BASTIA",
       "away": "FOLIGNO VOLLEY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641512",
@@ -15089,7 +15089,7 @@
       "id": "131641571",
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 1",
-      "home": "GR IMPIANTI e THAI - NARNI",
+      "home": "G.R IMPIANTI e THAI - NARNI",
       "away": "AMERINA PALLAVOLO A S D",
       "score": "3-0",
       "status": "disputata"
@@ -15135,7 +15135,7 @@
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 3",
       "home": "ORVIETO VOLLEY ACADEMY",
-      "away": "GR IMPIANTI e THAI - NARNI",
+      "away": "G.R IMPIANTI e THAI - NARNI",
       "score": "3-2",
       "status": "disputata"
     },
@@ -15143,7 +15143,7 @@
       "id": "131641578",
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 4",
-      "home": "GR IMPIANTI e THAI - NARNI",
+      "home": "G.R IMPIANTI e THAI - NARNI",
       "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
       "score": "3-0",
       "status": "disputata"
@@ -15171,7 +15171,7 @@
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 5",
       "home": "NARNI SPORT ACADEMY RUBINO",
-      "away": "GR IMPIANTI e THAI - NARNI",
+      "away": "G.R IMPIANTI e THAI - NARNI",
       "score": "3-2",
       "status": "disputata"
     },
@@ -15189,7 +15189,7 @@
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 6",
       "home": "AMERINA PALLAVOLO A S D",
-      "away": "GR IMPIANTI e THAI - NARNI",
+      "away": "G.R IMPIANTI e THAI - NARNI",
       "score": "1-3",
       "status": "disputata"
     },
@@ -15215,7 +15215,7 @@
       "id": "131641586",
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 8",
-      "home": "GR IMPIANTI e THAI - NARNI",
+      "home": "G.R IMPIANTI e THAI - NARNI",
       "away": "ORVIETO VOLLEY ACADEMY",
       "score": "da disputare",
       "status": "in programma"
@@ -15243,7 +15243,7 @@
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 9",
       "home": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-      "away": "GR IMPIANTI e THAI - NARNI",
+      "away": "G.R IMPIANTI e THAI - NARNI",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -15251,7 +15251,7 @@
       "id": "131641589",
       "competition": "Under 17 Femminile Girone F",
       "giornata": "Giornata 10",
-      "home": "GR IMPIANTI e THAI - NARNI",
+      "home": "G.R IMPIANTI e THAI - NARNI",
       "away": "NARNI SPORT ACADEMY RUBINO",
       "score": "da disputare",
       "status": "in programma"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:35:50.357084+00:00",
+  "generatedAt": "2026-12-01T09:48:54.824962+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -9844,8 +9844,13 @@
         "ora": "17:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "26-24",
+          "14-25",
+          "26-24",
+          "25-13"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-a-23",
@@ -10256,8 +10261,12 @@
         "ora": "19:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
         "ospite": "BARTOCCINI SCHOOL VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "12-25",
+          "14-25",
+          "7-25"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-b-23",
@@ -10681,8 +10690,12 @@
         "ora": "19:45",
         "casa": "VIANDER ACTON BASTIA",
         "ospite": "FOLIGNO VOLLEY GIALLA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-13",
+          "25-12"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-c-23",
@@ -11113,8 +11126,13 @@
         "ora": "18:00",
         "casa": "FOLIGNO - SPELLO",
         "ospite": "ELLERA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-17",
+          "18-25",
+          "25-18",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-b-23",
@@ -12644,7 +12662,7 @@
         "giornata": "1",
         "data": "2026-10-15",
         "ora": "18:00",
-        "casa": "GR IMPIANTI e THAI - NARNI",
+        "casa": "G.R IMPIANTI e THAI - NARNI",
         "ospite": "AMERINA PALLAVOLO A S D",
         "risultato": "3 - 0",
         "parziali": [
@@ -12723,7 +12741,7 @@
         "data": "2026-10-29",
         "ora": "18:00",
         "casa": "ORVIETO VOLLEY ACADEMY",
-        "ospite": "GR IMPIANTI e THAI - NARNI",
+        "ospite": "G.R IMPIANTI e THAI - NARNI",
         "risultato": "3 - 2",
         "parziali": [
           "25-22",
@@ -12754,7 +12772,7 @@
         "giornata": "4",
         "data": "2026-11-05",
         "ora": "18:00",
-        "casa": "GR IMPIANTI e THAI - NARNI",
+        "casa": "G.R IMPIANTI e THAI - NARNI",
         "ospite": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
         "risultato": "3 - 0",
         "parziali": [
@@ -12770,7 +12788,7 @@
         "data": "2026-11-12",
         "ora": "18:45",
         "casa": "NARNI SPORT ACADEMY RUBINO",
-        "ospite": "GR IMPIANTI e THAI - NARNI",
+        "ospite": "G.R IMPIANTI e THAI - NARNI",
         "risultato": "3 - 2",
         "parziali": [
           "18-25",
@@ -12802,7 +12820,7 @@
         "data": "2026-11-19",
         "ora": "19:15",
         "casa": "AMERINA PALLAVOLO A S D",
-        "ospite": "GR IMPIANTI e THAI - NARNI",
+        "ospite": "G.R IMPIANTI e THAI - NARNI",
         "risultato": "1 - 3",
         "parziali": [
           "21-25",
@@ -12876,7 +12894,7 @@
         "giornata": "8",
         "data": "2026-12-03",
         "ora": "18:00",
-        "casa": "GR IMPIANTI e THAI - NARNI",
+        "casa": "G.R IMPIANTI e THAI - NARNI",
         "ospite": "ORVIETO VOLLEY ACADEMY",
         "risultato": null,
         "parziali": []
@@ -12899,7 +12917,7 @@
         "data": "2026-12-14",
         "ora": "18:45",
         "casa": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-        "ospite": "GR IMPIANTI e THAI - NARNI",
+        "ospite": "G.R IMPIANTI e THAI - NARNI",
         "risultato": null,
         "parziali": []
       },
@@ -12909,7 +12927,7 @@
         "giornata": "10",
         "data": "2026-12-17",
         "ora": "18:00",
-        "casa": "GR IMPIANTI e THAI - NARNI",
+        "casa": "G.R IMPIANTI e THAI - NARNI",
         "ospite": "NARNI SPORT ACADEMY RUBINO",
         "risultato": null,
         "parziali": []
@@ -16680,8 +16698,12 @@
         "ora": "19:15",
         "casa": "SIR MERICAT PERUGIA",
         "ospite": "POLISPORTIVA CLT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-13",
+          "25-16",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-19-maschile-girone-b-8",
@@ -17905,8 +17927,12 @@
         "ora": "17:00",
         "casa": "REBELS ASSISI 2D TIFFANY",
         "ospite": "ELLERA VOLLEY BLU",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "24-26",
+          "23-25",
+          "8-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-9",
@@ -24117,8 +24143,12 @@
         "ora": "17:30",
         "casa": "STRIKE TEAM MONTELUCE UNDER 17",
         "ospite": "POLISPORTIVA CLT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-6",
+          "25-10",
+          "25-9"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-b-18",
@@ -25105,8 +25135,13 @@
         "ora": "19:00",
         "casa": "MARCHETTI PRO VITT CHIUSI",
         "ospite": "CITTA DI CASTELLO PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-21",
+          "23-25",
+          "25-23",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-a-16",
