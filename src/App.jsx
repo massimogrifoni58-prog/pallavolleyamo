@@ -2752,10 +2752,11 @@ function IlPunto({ slug }) {
       </div>
       <div className="punto__lista">
         {voci.map((v) => (
-          <article key={v.id} className="punto__card">
+          <article key={v.id} className={"punto__card" + (v.foto ? " punto__card--foto" : "")}>
             {v.foto && (
               <img src={v.foto} alt={v.titolo} className="punto__foto" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }} />
             )}
+            <div className="punto__corpo">
             <div className="punto__meta">
               {v.categoria && <span className="punto__chip">{v.categoria}</span>}
               {v.squadra && <span className="punto__chip punto__chip--squadra">★ {v.squadra}</span>}
@@ -2765,6 +2766,7 @@ function IlPunto({ slug }) {
             <p className="punto__testo">{v.commento}</p>
             <div className="punto__piede">
               <span className="punto__firma">— PallaVolleyAmo</span>
+            </div>
             </div>
           </article>
         ))}
