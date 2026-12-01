@@ -60,6 +60,7 @@ const perugiaData = pulisciNews(perugiaRaw);
 const newsGeneraliData = pulisciNews(newsGeneraliRaw);
 import L from "leaflet";
 import societaData from "../data/societa.json";
+import puntoPvaData from "../data/punto_pva.json";
 import squadreIscritteData from "../data/squadre-iscritte.json";
 const MAX_NEWS_PER_SECTION = 15;
 
@@ -2729,6 +2730,46 @@ function sezioneDellaNotizia(post, origine) {
   return origine;
 }
 
+// "Il Punto di PallaVolleyAmo": commenti firmati su notizie dal web, un paio al giorno dal lunedi al giovedi.
+// Ogni voce ha una data di uscita: la pagina mostra solo quelle gia' uscite.
+function IlPunto({ slug }) {
+  const oggi = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+  const limite = new Date(Date.now() - 21 * 86400000).toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+  const voci = (puntoPvaData.punti || [])
+    .filter((v) => v.pagina === slug && v.data <= oggi && v.data >= limite)
+    .sort((a, b) => (a.data < b.data ? 1 : -1))
+    .slice(0, 4);
+  if (!voci.length) return null;
+  const giorno = (d) => new Date(d + "T12:00:00").toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
+  return (
+    <section className="punto" aria-label="Il Punto di PallaVolleyAmo">
+      <div className="punto__testa">
+        <span className="punto__palla" aria-hidden="true">🏐</span>
+        <div>
+          <div className="punto__marchio">Il Punto <span>di PallaVolleyAmo</span></div>
+          <div className="punto__sotto">Il commento della redazione sulle notizie della settimana</div>
+        </div>
+      </div>
+      <div className="punto__lista">
+        {voci.map((v) => (
+          <article key={v.id} className="punto__card">
+            <div className="punto__meta">
+              {v.categoria && <span className="punto__chip">{v.categoria}</span>}
+              {v.squadra && <span className="punto__chip punto__chip--squadra">★ {v.squadra}</span>}
+              <span className="punto__data">{giorno(v.data)}</span>
+            </div>
+            <h3 className="punto__titolo">{v.titolo}</h3>
+            <p className="punto__testo">{v.commento}</p>
+            <div className="punto__piede">
+              <span className="punto__firma">— PallaVolleyAmo</span>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function SectionPage({ slug, subscribed }) {
   const section = SECTIONS[slug];
   const [modalArticolo, setModalArticolo] = useState(null);
@@ -2814,6 +2855,7 @@ function SectionPage({ slug, subscribed }) {
             style={{ flex: "1 1 240px", maxWidth: "460px", padding: "0.65rem 0.9rem", borderRadius: "8px", border: "1px solid var(--border)", background: "transparent", color: "var(--text)", fontSize: "0.95rem" }} />
           <button type="submit" className="filter-btn filter-btn--active">🔍 Cerca</button>
         </form>
+        <IlPunto slug={slug} />
         {posts.length === 0 && <p className="state">Nessuna notizia disponibile al momento.</p>}
         {featured && (
   <FeaturedPost 
