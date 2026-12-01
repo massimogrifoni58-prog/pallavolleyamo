@@ -2744,7 +2744,7 @@ function IlPunto({ slug }) {
   return (
     <section className="punto" aria-label="Il Punto di PallaVolleyAmo">
       <div className="punto__testa">
-        <span className="punto__palla" aria-hidden="true">🏐</span>
+        <img src="/logo-pva-512.png" alt="" className="punto__logo" width="52" height="52" />
         <div>
           <div className="punto__marchio">Il Punto <span>di PallaVolleyAmo</span></div>
           <div className="punto__sotto">Il commento della redazione sulle notizie della settimana</div>

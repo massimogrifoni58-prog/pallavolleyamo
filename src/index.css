@@ -5852,7 +5852,7 @@ body.light-mode .masthead__tagline { color: #555; }
 /* Il Punto di PallaVolleyAmo */
 .punto{margin:0 0 1.8rem;padding:1.1rem 1.1rem 1.2rem;border-radius:16px;border:1px solid rgba(212,175,55,.35);background:linear-gradient(135deg,rgba(212,175,55,.14),rgba(212,175,55,.03) 55%,transparent)}
 .punto__testa{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
-.punto__palla{display:grid;place-items:center;width:46px;height:46px;font-size:1.5rem;border-radius:50%;background:var(--gold,#d4af37);box-shadow:0 4px 14px rgba(212,175,55,.35)}
+.punto__logo{width:52px;height:52px;border-radius:12px;object-fit:contain;flex:none;box-shadow:0 4px 14px rgba(212,175,55,.3)}
 .punto__marchio{font-family:inherit;font-weight:800;font-size:1.25rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
 .punto__marchio span{color:var(--gold,#d4af37)}
 .punto__sotto{font-size:.82rem;opacity:.75;margin-top:.15rem}
