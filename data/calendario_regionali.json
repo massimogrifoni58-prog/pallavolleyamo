@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:29:25.258832+00:00",
+  "generatedAt": "2026-12-02T16:40:31.173032+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -24170,8 +24170,12 @@
         "ora": "16:30",
         "casa": "MARCONI MONINI-TERNI VOLLEY ACCADEMY",
         "ospite": "SIR MERICAT PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "11-25",
+          "12-25",
+          "11-25"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-b-17",
@@ -26076,7 +26080,7 @@
         "campionato": "Under 15 Femminile Girone E",
         "giornata": "5",
         "data": "2026-12-06",
-        "ora": "10:00",
+        "ora": "18:00",
         "casa": "ASD PGS DON BOSCO CANNARA",
         "ospite": "INTER VOLLEY FOLIGNO",
         "risultato": null,
