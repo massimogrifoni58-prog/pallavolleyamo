@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T23:26:15.618860+00:00",
+  "generatedAt": "2026-12-03T04:34:24.894775+00:00",
   "matches": [
     {
       "id": "lv999-5",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "ACQUA SANT'ANNA CUNEO",
       "away": "SIR SUSA SCAI PERUGIA",
       "score": "2-3",
@@ -17,7 +17,7 @@
     {
       "id": "lv999-7",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "SIR SUSA SCAI PERUGIA",
       "away": "TINET PRATA DI PORDENONE",
       "score": "3-0",
@@ -30,7 +30,7 @@
     {
       "id": "lv999-15",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "VERO VOLLEY MONZA",
       "away": "SIR SUSA SCAI PERUGIA",
       "score": "0-3",
@@ -43,7 +43,7 @@
     {
       "id": "lv999-19",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "SIR SUSA SCAI PERUGIA",
       "away": "CISTERNA VOLLEY",
       "score": "3-0",
@@ -56,7 +56,7 @@
     {
       "id": "lv999-25",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "ITAS TRENTINO",
       "away": "SIR SUSA SCAI PERUGIA",
       "score": "2-3",
@@ -69,7 +69,7 @@
     {
       "id": "lv999-32",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "GAS SALES BLUENERGY PIACENZA",
       "away": "SIR SUSA SCAI PERUGIA",
       "score": "0-3",
@@ -82,7 +82,7 @@
     {
       "id": "lv999-37",
       "competition": "Superlega Girone Unico",
-      "giornata": "Giornata 7",
+      "giornata": "Giornata 8",
       "home": "SIR SUSA SCAI PERUGIA",
       "away": "VALSA GROUP MODENA",
       "score": "3-2",
@@ -98,8 +98,8 @@
       "giornata": "Giornata 8",
       "home": "ALLIANZ MILANO",
       "away": "SIR SUSA SCAI PERUGIA",
-      "score": "da disputare",
-      "status": "in programma",
+      "score": "1-3",
+      "status": "disputata",
       "data": "Mercoledí 2/12/2026 ore 20:00",
       "dataIso": "2026-12-02",
       "ora": "20:00",
