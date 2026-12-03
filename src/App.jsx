@@ -7545,7 +7545,7 @@ function RiepilogoWeekendHome() {
   if (oggi < iso(inizio) || oggi > iso(fine)) return null;
   return (
     <section className="riepilogo-weekend">
-      <p className="riepilogo-weekend__kicker">Il weekend in sintesi</p>
+      <p className="riepilogo-weekend__kicker">{r.etichetta || "Il weekend in sintesi"}</p>
       <h2 className="riepilogo-weekend__titolo">{r.titolo}</h2>
       <p className="riepilogo-weekend__testo">{r.testo}</p>
       <a href="#/weekend-umbria" className="riepilogo-weekend__link">Tutti i risultati del weekend →</a>

@@ -60,6 +60,7 @@ jobs:
           python scraper/settimana_auto.py
           python scraper/assegna_foto_sezioni.py
           python scraper/riepilogo_weekend_auto.py
+          python scraper/riepilogo_giovedi_auto.py || echo "Riquadro del giovedi non scritto"
       - name: Commit e push (senza force)
         run: |
           git config --global user.email "massimogrifoni58@gmail.com"
