@@ -92,54 +92,93 @@ def esito(m):
     return {"v": v, "p": p, "ws": ws, "ls": ls, "tie": ws + ls == 5, "rimonta": rimonta and ls >= 1}
 
 
+SPONSOR = ["Menchetti ", "Tecno.Mec. ", "Promovideo ", "Rossi Ascensori ", "Viander Acton ", "The Galleon Pub ", "Acqua ai Fiori ",
+           "Energy ", "Unilab ", "Marchetti Pro ", "Emmepi Group ", "Salumificio Battisti ", "Ed.I.Tec. ", "Unipol Assicurazioni ",
+           "Cascianelli Lorena ", "Elettra 2 ", "Reale Mutua ", "Farmacia Angelici ", "Cidat ", "Valnerina Caffe' ", "Falasca C.D.A. ",
+           "Revisionando ", "Uniko ", "Fail Group ", " - Antico Pastificio Umbro", " Bartoccini Gioiellerie", " Gioiellerie Bartoccini",
+           " Bartoccini", "-Terni Va", " Genesis Solutions", " - Fagiolari Motor", " - Eurospin", " - Idrosfera", " - Saima", " - Pellicano"]
+
+
+def corto(n):
+    """Nome breve e leggibile di una squadra regionale (senza sponsor e senza 'Volley'/'Pallavolo' di troppo)."""
+    n = bello(n)
+    for x in SPONSOR: n = n.replace(x, " " if x.endswith(" ") and not x.startswith(" ") and n.find(x) > 0 else "")
+    n = re.sub(r"(?<!New )\b(Pallavolo|Volley)\b(?!\s+(Academy|Team|Club))", "", n.replace("School Volley", "School§"))
+    n = n.replace("School§", "School Volley")
+    n = re.sub(r"^(Polisportiva|Polisp\.?|Polis\.|Pgs|Asd|Ad|Asd Pgs)\s+", "", n.strip())
+    n = re.sub(r"\s*-\s*$", "", re.sub(r"\s+", " ", n)).strip().replace(" - ", "-")
+    return n or bello(n)
+
+
+ORD = {1: "prima", 2: "seconda", 3: "terza", 4: "quarta"}
 ieri = (lunedi - dt.timedelta(days=1)).isoformat()
 mercoledi = (lunedi + dt.timedelta(days=2)).isoformat()
-fatti = []  # (peso, frase)
+fatti = []
 for cid, lst in rc["partite"].items():
     camp = nomi.get(cid, cid)
     if "Under 13" in camp or "Under 12" in camp: continue
     gare = [m for m in lst if m.get("data") in SETT and punti(m.get("risultato"))]
     if not gare: continue
     prima, dopo = classifica(lst, ieri), classifica(lst, mercoledi)
-    n_sq = len(dopo)
     for m in gare:
         e = esito(m); v, p = e["v"], e["p"]
         if v not in dopo or p not in dopo: continue
         dv, pv = dopo[v], prima.get(v, {"pos": 99, "v": 0})
-        motivi = []; peso = 0
-        if dv["pos"] == 1 and pv.get("pos", 99) != 1: motivi.append("va in testa"); peso += 6
-        elif dv["pos"] == 1: motivi.append("resta in testa"); peso += 3
-        elif dv["pos"] <= 3 and pv.get("pos", 99) > dv["pos"]: motivi.append(f"sale al {dv['pos']}° posto"); peso += 3
-        if pv.get("v", 0) == 0 and dv["v"] == 1 and dv["g"] >= 3: motivi.append("trova la prima vittoria della stagione"); peso += 5
-        if dv["p"] == 0 and dv["g"] >= 4 and dv["pos"] == 1: motivi.append("ancora imbattuta"); peso += 1
+        tipo = None; peso = 0
+        if pv.get("v", 0) == 0 and dv["v"] == 1 and dv["g"] >= 3: tipo = "prima"; peso += 5
+        elif dv["pos"] == 1 and pv.get("pos", 99) != 1: tipo = "testa"; peso += 6
+        elif dv["pos"] == 1: tipo = "resta"; peso += 3
+        elif dv["pos"] <= 3 and pv.get("pos", 99) > dv["pos"]: tipo = "sale"; peso += 3
+        elif e["tie"]: tipo = "tie"
+        if not tipo: continue
         if prima.get(p, {}).get("pos", 99) <= 2 and prima.get(v, {}).get("pos", 99) <= 3: peso += 4  # scontro al vertice
         if e["tie"]: peso += 2
         if e["rimonta"]: peso += 1
-        if not motivi and not e["tie"]: continue
         peso += max(0, 8 - livello(camp))  # le categorie piu' alte contano di piu'
-        come = f"{e['ws']}-{e['ls']}" + (" al tie-break" if e["tie"] else (" in rimonta" if e["rimonta"] else ""))
-        frase = f"in {breve(camp)} {bello(v)} batte {bello(p)} {come}"
-        if motivi: frase += " e " + " e ".join(motivi[:2])
-        fatti.append((peso, livello(camp), frase, terni(v) or terni(p)))
+        fatti.append({"peso": peso, "liv": livello(camp), "camp": breve(camp), "v": corto(v), "p": corto(p), "e": e,
+                      "tipo": tipo, "pos": dv["pos"], "imb": dv["p"] == 0 and dv["g"] >= 4, "terni": terni(v) or terni(p)})
 
-# gare nazionali infrasettimanali delle squadre umbre
-UMBRE = ["PERUGIA", "ALTOTEVERE", "TERNI", "MARSCIANO", "CASTELLO", "SIRIO", "SIR ITS", "BARTOCCINI", "CHIUSI", "TRESTINA"]
-naz_frasi = []; prossime_naz = []
+
+def ris(e):
+    r = f"{e['ws']}-{e['ls']}"
+    return r + (" al tie-break" if e["tie"] else (" in rimonta" if e["rimonta"] else ""))
+
+
+POSTO = {2: "secondo", 3: "terzo", 4: "quarto"}
+
+
+USATI = {}
+
+
+def racconta(f):
+    v, p, c, e = f["v"], f["p"], f["camp"], f["e"]
+    k = USATI[f["tipo"]] = USATI.get(f["tipo"], -1) + 1
+    if f["tipo"] == "prima": return f"{v} trova la prima vittoria della stagione in {c}, {ris(e)} contro {p}"
+    if f["tipo"] == "testa": return [f"{v} batte {p} {ris(e)} e si prende il primo posto in {c}", f"{v} supera {p} {ris(e)} e va in testa in {c}", f"in {c} {v} vince {ris(e)} con {p} e sale in vetta"][k % 3]
+    if f["tipo"] == "resta": return [f"{v} supera {p} {ris(e)} e resta prima in {c}", f"in {c} la capolista {v} batte anche {p}, {ris(e)}"][k % 2] + (", ancora imbattuta" if f["imb"] else "")
+    if f["tipo"] == "sale": return f"{v} vince {ris(e)} con {p} e sale al {POSTO.get(f['pos'], str(f['pos']) + '°')} posto in {c}"
+    return f"{v} la spunta al tie-break con {p} in {c}"
+
+
+# gare nazionali delle squadre umbre: risultati in settimana e impegni del weekend
+UMBRE = ["PERUGIA", "ALTOTEVERE", "TERNI", "MARSCIANO", "CASTELLO", "SIRIO", "SIR ITS", "BARTOCCINI", "TRESTINA"]
+naz_frasi = []; naz_weekend = {}
 for f in ["data/risultati_nazionali.json", "data/risultati_nazionali_fipav.json"]:
     try: ms = L(f)["matches"]
     except Exception: continue
     for m in ms:
         umbra = next((s for s in (m["home"], m["away"]) if any(k in s.upper() for k in UMBRE)), None)
         if not umbra: continue
-        comp = re.sub(r" Girone.*", "", m.get("competition", ""))
+        comp = re.sub(r" Girone.*", "", m.get("competition", "")).replace("Serie A3 Maschile", "A3").replace("Serie A2 Femminile", "A2 femminile")
+        casa = umbra == m["home"]; altra = bello(m["away"] if casa else m["home"]).replace("SIR ", "Sir ")
+        nome_u = bello(umbra).replace("SIR Susa", "Sir Susa")
         if m.get("dataIso") in SETT and punti(m.get("score")):
-            a, b = punti(m["score"]); casa = umbra == m["home"]
-            vince = (a > b) == casa; altra = m["away"] if casa else m["home"]
-            ris = f"{max(a, b)}-{min(a, b)}"
-            naz_frasi.append(f"in {comp} {bello(umbra)} " + (f"vince {ris} " if vince else f"perde {ris} ") + ("in casa contro " if casa else "sul campo di ") + bello(altra))
-        if m.get("dataIso") in WEEKEND and m.get("status") == "in programma" and comp.startswith(("Superlega", "Serie A")):
-            g = GIORNI[dt.date.fromisoformat(m["dataIso"]).weekday()]
-            prossime_naz.append(f"{g} {bello(m['home'])}–{bello(m['away'])} in {comp}")
+            a, b = punti(m["score"]); vince = (a > b) == casa; r = f"{max(a, b)}-{min(a, b)}"
+            dove = "in casa con " if casa else "sul campo di "
+            naz_frasi.append(f"la {nome_u} " + (f"vince {r} " if vince else f"perde {r} ") + dove + altra + f" in {comp}")
+        if m.get("dataIso") in WEEKEND and m.get("status") == "in programma" and comp.startswith(("Superlega", "A2", "A3", "Serie A")):
+            frase = f"{nome_u} " + (f"ospita {altra}" if casa else f"gioca sul campo di {altra}") + f" in {comp}"
+            naz_weekend.setdefault(m["dataIso"], []).append(frase)
 
 # ---------- big match del weekend (Serie C e D), scelti con la classifica ----------
 big = []
@@ -151,45 +190,54 @@ for cid, lst in rc["partite"].items():
         if m.get("data") not in WEEKEND or punti(m.get("risultato")): continue
         h, o = cl.get(m["casa"]), cl.get(m["ospite"])
         if not h or not o: continue
-        nome = f"{bello(m['casa'])}–{bello(m['ospite'])} in {breve(camp)}"
-        tr = terni(m["casa"]) or terni(m["ospite"])
-        if h["pos"] <= 4 and o["pos"] <= 4: big.append((12 - livello(camp) - h["pos"] - o["pos"], f"{nome}, sfida tra {min(h['pos'], o['pos'])}ª e {max(h['pos'], o['pos'])}ª", tr))
+        nome = f"{corto(m['casa'])}–{corto(m['ospite'])} in {breve(camp)}"
+        tr = terni(m["casa"]) or terni(m["ospite"]); d = m["data"]
+        if h["pos"] <= 4 and o["pos"] <= 4:
+            big.append((12 - livello(camp) - h["pos"] - o["pos"], d, f"{nome}, {ORD[min(h['pos'], o['pos'])]} contro {ORD[max(h['pos'], o['pos'])]}", tr, ""))
+        elif terni(m["casa"]) and terni(m["ospite"]):
+            big.append((6 - livello(camp), d, f"il derby ternano {nome}", tr, ""))
         elif min(h["pos"], o["pos"]) == 1 and min(h["p"], o["p"]) == 0 and (h if h["pos"] == 1 else o)["g"] >= 4:
-            big.append((5 - livello(camp), f"la capolista imbattuta {bello(m['casa'] if h['pos'] == 1 else m['ospite'])} in {breve(camp)}", tr, "capolista"))
-        elif h["pos"] >= n_sq - 1 and o["pos"] >= n_sq - 1 and n_sq >= 6: big.append((4 - livello(camp), f"{nome}, sfida tra le ultime due", tr))
+            cap = corto(m["casa"] if h["pos"] == 1 else m["ospite"])
+            big.append((5 - livello(camp), d, f"la capolista imbattuta {cap} in {breve(camp)}", tr, "capolista"))
+        elif h["pos"] >= n_sq - 1 and o["pos"] >= n_sq - 1 and n_sq >= 6:
+            big.append((4 - livello(camp), d, f"{nome}, sfida tra le ultime due", tr, ""))
 big.sort(key=lambda x: -x[0])
-
-# ---------- testo ----------
-fatti.sort(key=lambda x: (-x[0], x[1]))
-parti = []
-if naz_frasi: parti.append(naz_frasi[0][0].upper() + naz_frasi[0][1:] + ".")
-top = fatti[:3]
-if fatti and not any(f[3] for f in top):
-    t = next((f for f in fatti if f[3]), None)
-    if t: top = top[:2] + [t]  # spazio anche alla provincia di Terni
-scelti = [f[2] for f in top]
-if scelti:
-    parti.append("A metà settimana " + scelti[0] + ".")
-    for s in scelti[1:]: parti.append(s[0].upper() + s[1:] + ".")
 sel, cap = [], False
 for b in big:
-    if len(b) > 3:
+    if b[4] == "capolista":
         if cap: continue
         cap = True
     sel.append(b)
     if len(sel) == 3: break
-if big and not any(b[2] for b in sel):
-    t = next((b for b in big if b[2] and (len(b) == 3 or not cap)), None)
+if big and not any(b[3] for b in sel):  # spazio anche alla provincia di Terni
+    t = next((b for b in big if b[3] and (b[4] != "capolista" or not cap)), None)
     if t: sel = sel[:2] + [t]
-w = [b[1] for b in sel]
-if w or prossime_naz:
-    frase = "Nel weekend spiccano " + (", ".join(w[:-1]) + " e " + w[-1] if len(w) > 1 else (w[0] if w else ""))
-    if prossime_naz: frase = (frase + "; " if w else "Nel weekend ") + "nei nazionali " + prossime_naz[0]
-    parti.append(frase + ".")
-if len(parti) < 2: print("Troppo pochi fatti per il riquadro del", giovedi); sys.exit(0)
+
+
+def elenco(xs): return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " e " + xs[-1]
+
+
+# ---------- testo: prima la meta' settimana, poi il weekend ----------
+fatti.sort(key=lambda x: (-x["peso"], x["liv"]))
+top = fatti[:3]
+if fatti and not any(f["terni"] for f in top):
+    t = next((f for f in fatti if f["terni"]), None)
+    if t: top = top[:2] + [t]
+top.sort(key=lambda x: x["liv"])
+parti = []
+if naz_frasi: parti.append("In settimana " + naz_frasi[0] + ".")
+senior = [racconta(f) for f in top if f["liv"] <= 3]
+giov = [racconta(f) for f in top if f["liv"] > 3]
+if senior: parti.append("Nei campionati regionali " + "; ".join(senior) + ".")
+if giov: parti.append("Nelle giovanili " + "; ".join(giov) + ".")
+for d, etichetta in [(sabato.isoformat(), "Sabato"), (domenica.isoformat(), "Domenica")]:
+    xs = [b[2] for b in sel if b[1] == d] + naz_weekend.get(d, [])
+    if xs: parti.append(f"{etichetta} occhi puntati su " + elenco(xs) + "." if xs[0][0].islower() or "–" in xs[0] else f"{etichetta} " + elenco(xs) + ".")
+if not parti: print("Nessun fatto per il riquadro del", giovedi); sys.exit(0)
+parti = [x[0].upper() + x[1:] for x in parti]
 g = f"{sabato.day} e {domenica.day} {MESI[domenica.month-1]}" if sabato.month == domenica.month else f"{sabato.day} {MESI[sabato.month-1]} e {domenica.day} {MESI[domenica.month-1]}"
 nuovo = {"titolo": f"Verso il weekend del {g}", "data": giovedi.isoformat(), "etichetta": "Metà settimana e weekend",
-         "testo": " ".join(parti), "auto": True}
+         "link_testo": "Le partite del weekend →", "testo": " ".join(parti), "auto": True}
 if prova: print(json.dumps(nuovo, ensure_ascii=False, indent=1)); sys.exit(0)
 for f in ["data/riepilogo_weekend.json", "react-app/data/riepilogo_weekend.json"]:
     try: vecchio = L(f)

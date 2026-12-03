@@ -7548,7 +7548,7 @@ function RiepilogoWeekendHome() {
       <p className="riepilogo-weekend__kicker">{r.etichetta || "Il weekend in sintesi"}</p>
       <h2 className="riepilogo-weekend__titolo">{r.titolo}</h2>
       <p className="riepilogo-weekend__testo">{r.testo}</p>
-      <a href="#/weekend-umbria" className="riepilogo-weekend__link">Tutti i risultati del weekend →</a>
+      <a href="#/weekend-umbria" className="riepilogo-weekend__link">{r.link_testo || "Tutti i risultati del weekend →"}</a>
     </section>
   );
 }
