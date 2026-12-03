@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:37:24.724509+00:00",
+  "generatedAt": "2026-12-03T20:56:50.803773+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -885,7 +885,7 @@
         "id": "serie-c-maschile-43",
         "campionato": "Serie C Maschile Girone Unico",
         "giornata": "8",
-        "data": "2026-12-06",
+        "data": "2026-12-05",
         "ora": "21:00",
         "casa": "VOLLEY CASCIA SPOLETO",
         "ospite": "ITALCHIMICI",
@@ -9841,8 +9841,12 @@
         "ora": "19:00",
         "casa": "PALLAVOLO GUBBIO",
         "ospite": "UISP VOLLEY UMBERTIDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "12-25",
+          "15-25",
+          "15-25"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-a-22",
@@ -10289,8 +10293,12 @@
         "ora": "19:30",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
         "ospite": "STRIKE TEAM MONTELUCE U17",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-15",
+          "25-11",
+          "25-7"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-b-24",
@@ -12951,8 +12959,12 @@
         "ora": "19:15",
         "casa": "AMERINA PALLAVOLO A S D",
         "ospite": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-14",
+          "25-20",
+          "25-17"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-f-15",
@@ -12962,8 +12974,12 @@
         "ora": "18:00",
         "casa": "G.R IMPIANTI e THAI - NARNI",
         "ospite": "ORVIETO VOLLEY ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-11",
+          "25-16",
+          "25-20"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-f-16",
@@ -13250,8 +13266,12 @@
         "ora": "18:45",
         "casa": "NARNI SPORT ACADEMY DENIM",
         "ospite": "DIFDIF VOLLEY ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "11-25",
+          "13-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-g-16",
@@ -13538,8 +13558,12 @@
         "ora": "20:00",
         "casa": "VOLLEY BORGO ALTOTEVERE",
         "ospite": "SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "18-25",
+          "19-25",
+          "19-25"
+        ]
       },
       {
         "id": "giov-under-19-maschile-girone-a-16",
@@ -16766,8 +16790,12 @@
         "ora": "17:30",
         "casa": "POLISPORTIVA DELFINO - EUROSPIN",
         "ospite": "SIR GIOVANILE MERICAT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "10-25",
+          "20-25",
+          "12-25"
+        ]
       },
       {
         "id": "giov-under-19-maschile-girone-b-7",
@@ -18930,8 +18958,14 @@
         "ora": "18:30",
         "casa": "UISP VOLLEY UMBERTIDE GIALLA",
         "ospite": "UNIPOL ASSICURAZIONI BASTIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-17",
+          "25-14",
+          "20-25",
+          "21-25",
+          "6-15"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-c-14",
@@ -21216,8 +21250,14 @@
         "ora": "16:30",
         "casa": "POLISPORTIVA CLT",
         "ospite": "V. NARNI S.A.",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "25-23",
+          "14-25",
+          "25-21",
+          "17-25",
+          "15-9"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-b-13",
@@ -22011,8 +22051,12 @@
         "ora": "17:15",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
         "ospite": "SIR PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-9",
+          "25-9",
+          "25-8"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-b-15",
@@ -22761,8 +22805,13 @@
         "ora": "18:30",
         "casa": "LYNX ACQUASPARTA VOLLEY",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "19-25",
+          "17-25",
+          "25-23",
+          "22-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-d-13",
@@ -23164,8 +23213,13 @@
         "ora": "18:00",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "COLLELUNA VOLLEY SAN GEMINI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "21-25",
+          "22-25",
+          "25-9",
+          "14-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-e-14",
@@ -23818,8 +23872,14 @@
         "ora": "18:30",
         "casa": "COLLELUNA VOLLEY SAN GEMINI GIALLA",
         "ospite": "VALNERINA CAFFE' ARRONE PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "19-25",
+          "24-26",
+          "25-18",
+          "25-23",
+          "15-8"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-g-14",
@@ -24325,7 +24385,7 @@
         "id": "giov-under-17-maschile-girone-b-22",
         "campionato": "Under 17 Maschile Girone B",
         "giornata": "8",
-        "data": "2026-12-14",
+        "data": "2027-01-25",
         "ora": "18:30",
         "casa": "V. NARNI S.A.",
         "ospite": "STRIKE TEAM MONTELUCE UNDER 17",
@@ -24677,8 +24737,12 @@
         "ora": "17:30",
         "casa": "CITTA DI CASTELLO PALLAVOLO",
         "ospite": "SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-12",
+          "25-12",
+          "25-17"
+        ]
       },
       {
         "id": "giov-under-14-maschile-girone-unico-9",
@@ -26559,8 +26623,12 @@
         "ora": "16:30",
         "casa": "TRESTINA VOLLEY",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-18",
+          "25-15",
+          "25-10"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-a-14",
@@ -27332,8 +27400,12 @@
         "ora": "17:00",
         "casa": "REBELS ASSISI U14 BLU",
         "ospite": "PELLICANO  VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-23",
+          "25-23"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-c-13",

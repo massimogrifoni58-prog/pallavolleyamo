@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:34:18.503025+00:00",
+  "generatedAt": "2026-12-03T20:57:57.207299+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -416,20 +416,20 @@
       "status": "in programma"
     },
     {
-      "id": "131626832",
-      "competition": "Serie C Maschile Girone Unico",
-      "giornata": "Giornata 8",
-      "home": "CITTA' DI CASTELLO PALLAVOLO",
-      "away": "VOLLEY BORGO ALTOTEVERE",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131626831",
       "competition": "Serie C Maschile Girone Unico",
       "giornata": "Giornata 8",
       "home": "VOLLEY CASCIA SPOLETO",
       "away": "ITALCHIMICI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131626832",
+      "competition": "Serie C Maschile Girone Unico",
+      "giornata": "Giornata 8",
+      "home": "CITTA' DI CASTELLO PALLAVOLO",
+      "away": "VOLLEY BORGO ALTOTEVERE",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -9853,8 +9853,8 @@
       "giornata": "Giornata 4",
       "home": "UISP VOLLEY UMBERTIDE GIALLA",
       "away": "UNIPOL ASSICURAZIONI BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-3",
+      "status": "disputata"
     },
     {
       "id": "131658189",
@@ -11338,8 +11338,8 @@
       "giornata": "Giornata 6",
       "home": "VOLLEY BORGO ALTOTEVERE",
       "away": "SCHOOL VOLLEY PERUGIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131644071",
@@ -11653,8 +11653,8 @@
       "giornata": "Giornata 3",
       "home": "POLISPORTIVA DELFINO - EUROSPIN",
       "away": "SIR GIOVANILE MERICAT",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131644106",
@@ -13457,15 +13457,6 @@
       "status": "in programma"
     },
     {
-      "id": "131644358",
-      "competition": "Under 17 Maschile Girone B",
-      "giornata": "Giornata 8",
-      "home": "V. NARNI S.A.",
-      "away": "STRIKE TEAM MONTELUCE UNDER 17",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131644359",
       "competition": "Under 17 Maschile Girone B",
       "giornata": "Giornata 8",
@@ -13480,6 +13471,15 @@
       "giornata": "Giornata 8",
       "home": "INTER VOLLEY FOLIGNO",
       "away": "MARCONI MONINI-TERNI VOLLEY ACCADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131644358",
+      "competition": "Under 17 Maschile Girone B",
+      "giornata": "Giornata 8",
+      "home": "V. NARNI S.A.",
+      "away": "STRIKE TEAM MONTELUCE UNDER 17",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -14038,8 +14038,8 @@
       "giornata": "Giornata 8",
       "home": "PALLAVOLO GUBBIO",
       "away": "UISP VOLLEY UMBERTIDE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131641447",
@@ -14299,8 +14299,8 @@
       "giornata": "Giornata 8",
       "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
       "away": "STRIKE TEAM MONTELUCE U17",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641472",
@@ -15217,8 +15217,8 @@
       "giornata": "Giornata 8",
       "home": "G.R IMPIANTI e THAI - NARNI",
       "away": "ORVIETO VOLLEY ACADEMY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641585",
@@ -15226,8 +15226,8 @@
       "giornata": "Giornata 8",
       "home": "AMERINA PALLAVOLO A S D",
       "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641587",
@@ -15397,8 +15397,8 @@
       "giornata": "Giornata 8",
       "home": "NARNI SPORT ACADEMY DENIM",
       "away": "DIFDIF VOLLEY ACADEMY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131641605",
@@ -15838,8 +15838,8 @@
       "giornata": "Giornata 5",
       "home": "POLISPORTIVA CLT",
       "away": "V. NARNI S.A.",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-2",
+      "status": "disputata"
     },
     {
       "id": "131660218",
@@ -16378,8 +16378,8 @@
       "giornata": "Giornata 5",
       "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
       "away": "SIR PERUGIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131659140",
@@ -17647,8 +17647,8 @@
       "giornata": "Giornata 5",
       "home": "COLLELUNA VOLLEY SAN GEMINI GIALLA",
       "away": "VALNERINA CAFFE' ARRONE PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-2",
+      "status": "disputata"
     },
     {
       "id": "131659560",
@@ -17863,8 +17863,8 @@
       "giornata": "Giornata 3",
       "home": "CITTA DI CASTELLO PALLAVOLO",
       "away": "SCHOOL VOLLEY PERUGIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131664972",
@@ -18286,8 +18286,8 @@
       "giornata": "Giornata 5",
       "home": "TRESTINA VOLLEY",
       "away": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131660323",
@@ -18817,8 +18817,8 @@
       "giornata": "Giornata 5",
       "home": "REBELS ASSISI U14 BLU",
       "away": "PELLICANO  VITT CHIUSI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131661604",
@@ -19096,8 +19096,8 @@
       "giornata": "Giornata 5",
       "home": "LYNX ACQUASPARTA VOLLEY",
       "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131674198",
@@ -19366,8 +19366,8 @@
       "giornata": "Giornata 5",
       "home": "ORVIETO VOLLEY ACADEMY",
       "away": "COLLELUNA VOLLEY SAN GEMINI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131661655",
@@ -20383,8 +20383,8 @@
       "giornata": "Giornata 3",
       "home": "TIBER VOLLEY BIANCA",
       "away": "REVISIONANDO VITT CHIUSI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131672962",
@@ -21202,8 +21202,8 @@
       "giornata": "Giornata 3",
       "home": "NARNI SPORT ACADEMY",
       "away": "BOSICO BLU GENESIS SOLUTIONS",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131673072",
@@ -21211,8 +21211,8 @@
       "giornata": "Giornata 3",
       "home": "COLLELUNA VOLLEY SAN GEMINI",
       "away": "RM COSTRUZIONI NARNI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131673076",
@@ -21674,11 +21674,11 @@
       "status": "in programma"
     },
     {
-      "id": "131688149",
+      "id": "131688151",
       "competition": "Under 12 Femminile Girone B",
       "giornata": "Giornata 1",
-      "home": "SCHOOL VOLLEY PERUGIA GRIGIO",
-      "away": "SCHOOL VOLLEY PERUGIA ARGENTO",
+      "home": "SIRIO BLU",
+      "away": "SCHOOL VOLLEY PERUGIA GRIGIO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21692,11 +21692,11 @@
       "status": "in programma"
     },
     {
-      "id": "131688151",
+      "id": "131688149",
       "competition": "Under 12 Femminile Girone B",
       "giornata": "Giornata 1",
-      "home": "SIRIO BLU",
-      "away": "SCHOOL VOLLEY PERUGIA GRIGIO",
+      "home": "SCHOOL VOLLEY PERUGIA GRIGIO",
+      "away": "SCHOOL VOLLEY PERUGIA ARGENTO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21940,276 +21940,6 @@
       "giornata": "Giornata 10",
       "home": "PMU MARSCIANO",
       "away": "SIRIO BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688179",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 1",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688180",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 1",
-      "home": "SPELLO VOLLEY",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688181",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 1",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688182",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 2",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SIR ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688183",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 2",
-      "home": "SIR ASSISI",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688184",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 2",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688185",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 3",
-      "home": "SPELLO VOLLEY",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688186",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 3",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "SIR ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688187",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 3",
-      "home": "SIR ASSISI",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688188",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 4",
-      "home": "SIR ASSISI",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688189",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 4",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688190",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 4",
-      "home": "SPELLO VOLLEY",
-      "away": "SIR ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688191",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 5",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688192",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 5",
-      "home": "SPELLO VOLLEY",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688193",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 5",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688194",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 6",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SIR ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688195",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 6",
-      "home": "SIR ASSISI",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688196",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 6",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688197",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 7",
-      "home": "SPELLO VOLLEY",
-      "away": "SIR ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688198",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 7",
-      "home": "SIR ASSISI",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688199",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 7",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688200",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 8",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688201",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 8",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SPELLO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688202",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 8",
-      "home": "SPELLO VOLLEY",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688203",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 9",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688204",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 9",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688205",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 9",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688206",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 10",
-      "home": "SIR ASSISI",
-      "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688207",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 10",
-      "home": "MARCONI MONINI PALLAVOLO",
-      "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688208",
-      "competition": "Under 12 Femminile Girone C",
-      "giornata": "Giornata 10",
-      "home": "FOLIGNO VOLLEY ASD",
-      "away": "SIR ASSISI",
       "score": "da disputare",
       "status": "in programma"
     },
