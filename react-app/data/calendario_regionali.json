@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:56:50.803773+00:00",
+  "generatedAt": "2026-12-04T05:46:22.404140+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -2780,8 +2780,13 @@
         "ora": "20:30",
         "casa": "A.S.D. TREVI VOLLEY",
         "ospite": "ACQUA AI FIORI SPELLO - ANTICO PASTIFICIO UMBRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "23-25",
+          "25-16",
+          "20-25",
+          "16-25"
+        ]
       },
       {
         "id": "serie-c-femminile-43",
@@ -12343,8 +12348,12 @@
         "ora": "20:45",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
         "ospite": "REVISIONANDO VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-19",
+          "25-22",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-d-23",
@@ -14191,8 +14200,14 @@
         "ora": "20:30",
         "casa": "MARCONI MONINI PALLAVOLO",
         "ospite": "MENCHETTI SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "25-20",
+          "17-25",
+          "17-25",
+          "25-17",
+          "15-10"
+        ]
       },
       {
         "id": "giov-under-19-femminile-elite-23",
