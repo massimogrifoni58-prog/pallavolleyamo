@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:43:24.681869+00:00",
+  "generatedAt": "2026-12-05T02:51:06.726979+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -5965,8 +5965,8 @@
       "giornata": "Giornata 7",
       "home": "SALUMIFICIO BATTISTI TUDER VOLLEY",
       "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-3",
+      "status": "disputata"
     },
     {
       "id": "131627271",
@@ -9862,8 +9862,8 @@
       "giornata": "Giornata 4",
       "home": "REBELS ASSISI 2D PEACH",
       "away": "NUOVA PALLAVOLO GUALDO 2DIV.",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131658190",
@@ -11347,8 +11347,8 @@
       "giornata": "Giornata 6",
       "home": "SIR MERICAT ASSISI",
       "away": "PALLAVOLO GUBBIO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131644070",
@@ -13426,8 +13426,8 @@
       "giornata": "Giornata 6",
       "home": "INTER VOLLEY FOLIGNO",
       "away": "V. NARNI S.A.",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-2",
+      "status": "disputata"
     },
     {
       "id": "131644354",
@@ -15406,8 +15406,8 @@
       "giornata": "Giornata 8",
       "home": "POLISPORTIVA CLT",
       "away": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641607",
@@ -15563,20 +15563,20 @@
       "status": "disputata"
     },
     {
-      "id": "131660187",
-      "competition": "Under 15 Maschile Girone A",
-      "giornata": "Giornata 5",
-      "home": "ASD VOLLEY CASTIGLIONE DEL LAGO U15M",
-      "away": "STRIKE TEAM MONTELUCE U15",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131660189",
       "competition": "Under 15 Maschile Girone A",
       "giornata": "Giornata 5",
       "home": "SIR MERICAT PERUGIA",
       "away": "SIR GIOVANILE MERICAT PG",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131660187",
+      "competition": "Under 15 Maschile Girone A",
+      "giornata": "Giornata 5",
+      "home": "ASD VOLLEY CASTIGLIONE DEL LAGO U15M",
+      "away": "STRIKE TEAM MONTELUCE U15",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -15847,8 +15847,8 @@
       "giornata": "Giornata 5",
       "home": "SIR MERICAT RED",
       "away": "MARCONI MONINI-TERNI VA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131660222",
@@ -16387,8 +16387,8 @@
       "giornata": "Giornata 5",
       "home": "PMU MARSCIANO BLU",
       "away": "FOLIGNO U15 ROSA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131659143",
@@ -17179,8 +17179,8 @@
       "giornata": "Giornata 5",
       "home": "U15 FOLIGNO BLU",
       "away": "TREVI VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131659504",
@@ -18295,8 +18295,8 @@
       "giornata": "Giornata 5",
       "home": "PALLAVOLO CITTA' DI CASTELLO",
       "away": "POLISPORTIVA DON BOSCO GUBBIO VERDE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131660328",
@@ -18556,8 +18556,8 @@
       "giornata": "Giornata 5",
       "home": "TECNO.MEC. SCHOOL VOLLEY PERUGIA",
       "away": "TIBER VOLLEY FUCSIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131661574",
@@ -18826,8 +18826,8 @@
       "giornata": "Giornata 5",
       "home": "BARTOCCINI SCHOOL VOLLEY",
       "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131661605",
@@ -18835,8 +18835,8 @@
       "giornata": "Giornata 5",
       "home": "STRIKE TEAM MONTELUCE U14 F",
       "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131661608",
@@ -19375,8 +19375,8 @@
       "giornata": "Giornata 5",
       "home": "BOSICO VOLLEY RED GIOIELLERIE BARTOCCINI",
       "away": "AMERINA PALLAVOLO A S D",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131661658",
@@ -20392,8 +20392,8 @@
       "giornata": "Giornata 3",
       "home": "SAN MARIANO VOLLEY",
       "away": "MENCHETTI SCHOOL VOLLEY PERUGIA ROSSO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131672961",
@@ -20662,8 +20662,8 @@
       "giornata": "Giornata 3",
       "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
       "away": "ORVIETO VOLLEY ACADEMY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-1",
+      "status": "disputata"
     },
     {
       "id": "131672992",
@@ -21940,276 +21940,6 @@
       "giornata": "Giornata 10",
       "home": "PMU MARSCIANO",
       "away": "SIRIO BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688210",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 1",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688211",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 1",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688212",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 1",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688213",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 2",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688214",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 2",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688215",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 2",
-      "home": "NARNI",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688216",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 3",
-      "home": "NARNI",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688217",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 3",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688218",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 3",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688219",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 4",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688220",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 4",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688221",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 4",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688222",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 5",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688223",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 5",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688224",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 5",
-      "home": "NARNI",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688225",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 6",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688226",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 6",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688227",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 6",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688228",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 7",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688229",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 7",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688230",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 7",
-      "home": "NARNI",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688231",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 8",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688232",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 8",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "ORVIETO VOLLEY ACADEMY BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688233",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 8",
-      "home": "ORVIETO VOLLEY ACADEMY BLU",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688234",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 9",
-      "home": "NARNI",
-      "away": "POLISPORTIVA CLT GIALLA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688235",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 9",
-      "home": "POLISPORTIVA CLT GIALLA",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688236",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 9",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688237",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 10",
-      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
-      "away": "POLISPORTIVA CLT BLU",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688238",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 10",
-      "home": "POLISPORTIVA CLT BLU",
-      "away": "NARNI",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131688239",
-      "competition": "Under 12 Femminile Girone D",
-      "giornata": "Giornata 10",
-      "home": "NARNI",
-      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
       "score": "da disputare",
       "status": "in programma"
     }
