@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:51:06.726979+00:00",
+  "generatedAt": "2026-12-05T14:02:44.107290+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -11387,20 +11387,20 @@
       "status": "in programma"
     },
     {
-      "id": "131644077",
-      "competition": "Under 19 Maschile Girone A",
-      "giornata": "Giornata 8",
-      "home": "STRIKE TEAM MONTELUCE U19",
-      "away": "CITTA DI CASTELLO PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131644076",
       "competition": "Under 19 Maschile Girone A",
       "giornata": "Giornata 8",
       "home": "SCHOOL VOLLEY PERUGIA",
       "away": "SIR MERICAT ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131644077",
+      "competition": "Under 19 Maschile Girone A",
+      "giornata": "Giornata 8",
+      "home": "STRIKE TEAM MONTELUCE U19",
+      "away": "CITTA DI CASTELLO PALLAVOLO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21940,6 +21940,546 @@
       "giornata": "Giornata 10",
       "home": "PMU MARSCIANO",
       "away": "SIRIO BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688179",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688180",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "SPELLO VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688181",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688182",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 2",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688183",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 2",
+      "home": "SIR ASSISI",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688184",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 2",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688185",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 3",
+      "home": "SPELLO VOLLEY",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688186",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 3",
+      "home": "TRESTINA VOLLEY",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688187",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 3",
+      "home": "SIR ASSISI",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688188",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 4",
+      "home": "SIR ASSISI",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688189",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 4",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688190",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 4",
+      "home": "SPELLO VOLLEY",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688191",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 5",
+      "home": "TRESTINA VOLLEY",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688192",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 5",
+      "home": "SPELLO VOLLEY",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688193",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 5",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688194",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 6",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688195",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 6",
+      "home": "SIR ASSISI",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688196",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 6",
+      "home": "TRESTINA VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688197",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 7",
+      "home": "SPELLO VOLLEY",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688198",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 7",
+      "home": "SIR ASSISI",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688199",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 7",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688200",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 8",
+      "home": "TRESTINA VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688201",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 8",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688202",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 8",
+      "home": "SPELLO VOLLEY",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688203",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 9",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688204",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 9",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688205",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 9",
+      "home": "TRESTINA VOLLEY",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688206",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 10",
+      "home": "SIR ASSISI",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688207",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 10",
+      "home": "TRESTINA VOLLEY",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688208",
+      "competition": "Under 12 Femminile Girone C",
+      "giornata": "Giornata 10",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "SIR ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688210",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688211",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688212",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688213",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 2",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688214",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 2",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688215",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 2",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688216",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 3",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688217",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 3",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688218",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 3",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688219",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 4",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688220",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 4",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688221",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 4",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688222",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 5",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688223",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 5",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688224",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 5",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688225",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 6",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688226",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 6",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688227",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 6",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688228",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 7",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688229",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 7",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688230",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 7",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688231",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 8",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688232",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 8",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "ORVIETO VOLLEY ACADEMY BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688233",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 8",
+      "home": "ORVIETO VOLLEY ACADEMY BLU",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688234",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 9",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "POLISPORTIVA CLT GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688235",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 9",
+      "home": "POLISPORTIVA CLT GIALLA",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688236",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 9",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688237",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 10",
+      "home": "ORVIETO VOLLEY ACADEMY GIALLA",
+      "away": "POLISPORTIVA CLT BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688238",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 10",
+      "home": "POLISPORTIVA CLT BLU",
+      "away": "MARCONI MONINI PALLAVOLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131688239",
+      "competition": "Under 12 Femminile Girone D",
+      "giornata": "Giornata 10",
+      "home": "MARCONI MONINI PALLAVOLO",
+      "away": "ORVIETO VOLLEY ACADEMY GIALLA",
       "score": "da disputare",
       "status": "in programma"
     }
