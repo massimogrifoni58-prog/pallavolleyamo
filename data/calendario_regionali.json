@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:49:07.377583+00:00",
+  "generatedAt": "2026-12-06T14:13:09.607037+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -21829,8 +21829,12 @@
         "ora": "11:00",
         "casa": "TRESTINA VOLLEY",
         "ospite": "PALLAVOLO CITTA' DI CASTELLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-18",
+          "25-19",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-13",
@@ -21840,8 +21844,12 @@
         "ora": "11:00",
         "casa": "POLISPORTIVA DON BOSCO GUBBIO",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-12",
+          "25-18",
+          "25-8"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-14",
@@ -21851,8 +21859,13 @@
         "ora": "10:30",
         "casa": "TIBER VOLLEY",
         "ospite": "NUOVA PALLAVOLO GUALDO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-22",
+          "18-25",
+          "25-21",
+          "25-21"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-15",
@@ -22619,8 +22632,12 @@
         "ora": "11:15",
         "casa": "VOLLEY PONTE FELCINO",
         "ospite": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-9",
+          "25-14",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-14",
@@ -22630,8 +22647,12 @@
         "ora": "11:30",
         "casa": "OMG VOLLEY PONTE VALLECEPPI A.S.D",
         "ospite": "UMBRIA VOLLEY ACADEMY 15",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-18",
+          "25-7",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-15",
@@ -23742,8 +23763,12 @@
         "ora": "11:00",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "FREE GAS & LUCE NARNI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-12",
+          "25-16",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-f-10",
@@ -26070,8 +26095,14 @@
         "ora": "10:00",
         "casa": "PELLICANO VITT CHIUSI",
         "ospite": "SAN MARIANO VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "31-29",
+          "19-25",
+          "24-26",
+          "26-24",
+          "15-17"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-d-15",
@@ -27232,8 +27263,12 @@
         "ora": "11:00",
         "casa": "POLISPORTIVA DON BOSCO GUBBIO BIANCA",
         "ospite": "REBELS ASSISI U14 ROSSA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-13",
+          "25-16",
+          "25-6"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-b-14",
