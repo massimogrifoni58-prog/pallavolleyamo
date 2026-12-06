@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:33:17.617926+00:00",
+  "generatedAt": "2026-12-06T01:49:07.377583+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -2819,8 +2819,14 @@
         "ora": "21:00",
         "casa": "UISP VOLLEY UMBERTIDE",
         "ospite": "THE GALLEON PUB MARSCIANO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "21-25",
+          "25-19",
+          "20-25",
+          "25-23",
+          "15-13"
+        ]
       },
       {
         "id": "serie-c-femminile-44",
