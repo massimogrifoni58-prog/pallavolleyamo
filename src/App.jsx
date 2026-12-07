@@ -8403,6 +8403,22 @@ function ContinuaConIscrizione({ titolo, testo, ritorno }) {
   );
 }
 
+// Immagine fissa dei quadrati de La Settimana Volley: una per sezione, al posto delle foto
+function IconaSezioneSettimana({ titolo }) {
+  const t = (titolo || "").toLowerCase();
+  let marchio = null;
+  if (t.includes("superlega")) marchio = "SL";
+  else if (t.includes("a2") || t.includes("a3") || t.includes("serie b")) marchio = "A·B";
+  else if (t.includes("serie c")) marchio = "C";
+  else if (t.includes("serie d")) marchio = "D";
+  const svg = { width: 26, height: 26, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": true };
+  let corpo;
+  if (marchio) corpo = <span className="sv-quadro__marchio">{marchio}</span>;
+  else if (t.includes("calendario") || t.includes("segnare")) corpo = (<svg {...svg}><rect x="3.5" y="5" width="17" height="15" rx="2" /><path d="M3.5 10h17M8 3v4M16 3v4" /></svg>);
+  else corpo = (<svg {...svg}><circle cx="12" cy="12" r="9" /><path d="M12 3c2.5 3 2.5 15 0 18M3.5 9c5 1.5 12 1.5 17 0M3.5 15c5-1.5 12-1.5 17 0" /></svg>);
+  return <span className="sv-quadro__icona">{corpo}</span>;
+}
+
 function PallavoloUmbriaPage() {
   const dati = pallavoloUmbriaData || {};
   const { subscribed: iscritto } = useSubscribed();
@@ -8489,8 +8505,8 @@ function PallavoloUmbriaPage() {
                 {sezioniVisibili.filter((s) => s.titolo).map((s, i) => {
                   const anteprima = (s.testo && s.testo[0]) || (s.elenco || []).slice(0, 3).join(" · ");
                   return (
-                    <button key={i} type="button" className={"sv-quadro" + (s.foto ? " sv-quadro--foto" : "")} onClick={() => setArticoloAperto(s)}>
-                      {s.foto && <img className="sv-quadro__foto" src={s.foto} alt="" loading="lazy" />}
+                    <button key={i} type="button" className="sv-quadro" onClick={() => setArticoloAperto(s)}>
+                      <IconaSezioneSettimana titolo={s.titolo} />
                       <span className="sv-quadro__titolo">{s.titolo}</span>
                       <span className="sv-quadro__testo">{anteprima}</span>
                       <span className="sv-quadro__leggi">Leggi →</span>

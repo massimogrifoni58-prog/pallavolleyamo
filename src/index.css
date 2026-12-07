@@ -5876,3 +5876,8 @@ body.light-mode .masthead__tagline { color: #555; }
 body.light-mode .punto__card{background:#fff}
 body.light-mode .punto__marchio{color:#1a1a1a}
 body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b}
+
+/* La Settimana Volley: immagine fissa nei quadrati (al posto delle foto) */
+.sv-quadro__icona{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);background:rgba(212,175,55,.08);margin-bottom:.7rem;flex:none}
+.sv-quadro__marchio{font-weight:800;font-size:.82rem;letter-spacing:.02em}
+@media (max-width:560px){.sv-quadro__icona{width:38px;height:38px;margin-bottom:.5rem}.sv-quadro__marchio{font-size:.72rem}}
