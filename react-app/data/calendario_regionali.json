@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:42:11.759979+00:00",
+  "generatedAt": "2026-12-07T17:27:20.914147+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -23175,8 +23175,12 @@
         "ora": "17:00",
         "casa": "U14 FOLIGNO VOLLEY",
         "ospite": "NARNI SPORT ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-21",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-d-18",
