@@ -8519,7 +8519,7 @@ function PallavoloUmbriaPage() {
               <div className="sv-modal" role="dialog" aria-modal="true" aria-label={articoloAperto.titolo} onClick={() => setArticoloAperto(null)}>
                 <div className="sv-modal__box" onClick={(e) => e.stopPropagation()}>
                   <button type="button" className="sv-modal__chiudi" onClick={() => setArticoloAperto(null)} aria-label="Chiudi">×</button>
-                  {articoloAperto.foto && <img className="sv-modal__foto" src={articoloAperto.foto} alt="" />}
+                  <img className="sv-modal__logo" src="/PVALOGOpiccolo.png" alt="PallaVolleyAmo" />
                   <h3 className="sv-modal__titolo">{articoloAperto.titolo}</h3>
                   {(articoloAperto.testo || []).map((p, j) => (
                     <p key={j} style={{ fontSize: "0.95rem", lineHeight: 1.7, margin: "0 0 0.85rem" }}>{p}</p>
