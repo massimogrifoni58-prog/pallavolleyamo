@@ -594,7 +594,7 @@ export function PulsanteGraficaSquadra({ dati }) {
           disegnaSu={(canvas, formato) => disegnaSquadraSettimana(canvas, dati, formato)}
           nomeFileDi={(formato) => "squadra-della-settimana-" + pulisci(dati.nome) + (formato === "storia" ? "-storia" : "") + ".png"}
           link="/squadra-settimana"
-          testo={`🏆 Squadra della Settimana: ${nomeBello(dati.nome)}! Tutti i risultati su www.pallavolleyamo.it`}
+          testo={`Squadra della Settimana: ${nomeBello(dati.nome)}! Tutti i risultati su www.pallavolleyamo.it`}
           onClose={() => setAperto(false)}
         />
       )}
