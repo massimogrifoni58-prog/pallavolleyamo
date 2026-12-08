@@ -1313,8 +1313,6 @@ function HomePage({ latestNews = [] }) {
         </div>
       )}
 
-      <BannerHubVolley />
-
       {pallavoloUmbriaData && pallavoloUmbriaData.titolo && (
         <div className="evidenza-box">
           <h2 className="evidenza-titolo">La Settimana Volley</h2>
@@ -1349,39 +1347,6 @@ function HomePage({ latestNews = [] }) {
         </div>
       )}
 
-      {squadreTopData.news && (
-        <div className="evidenza-box">
-          <h2 className="evidenza-titolo">Squadre Umbre Top</h2>
-          <div className="evidenza-grid">
-            {["sir-perugia", "bartoccini", "tva"].map(id => {
-              // Solo notizie che parlano davvero della squadra (non della prossima avversaria)
-              const paroleSquadra = { "sir-perugia": ["sir", "perugia", "block devils"], bartoccini: ["bartoccini", "black angels"], tva: ["terni"] }[id] || [];
-              const notizie = (squadreTopData.news[id] || []).filter((n) => !n.avversaria && paroleSquadra.some((w) => (n.title || "").toLowerCase().includes(w)));
-              const ultima = notizie[0];
-              const soggetto = (squadreTopData.soggetti || []).find(s => s.id === id);
-              if (!ultima) return null;
-              const siglaMappa = { "sir-perugia": "SIR", bartoccini: "BP", tva: "TVA", altotevere: "AT", "citta-castello": "CC", marsciano: "MA" };
-              const sigla = siglaMappa[id] || (soggetto?.nome || "").split(/\s+/).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-              const m = (ultima.title || "").match(/^(.*) - ([^-]{3,40})$/);
-              const titolo = m ? m[1] : ultima.title;
-              const fonte = m ? m[2] : "";
-              return (
-                <a key={id} href={ultima.url || ultima.link} target="_blank" rel="noreferrer" className="st-card">
-                  <div className="st-card__testa">
-                    <span className="st-card__sigla">{sigla}</span>
-                    <span className="st-card__chi">
-                      <span className="st-card__nome">{soggetto?.nome}</span>
-                      <span className="st-card__cat">{soggetto?.categoria}</span>
-                    </span>
-                  </div>
-                  <h3 className="st-card__titolo">{titolo}</h3>
-                  <p className="st-card__piede">{fonte ? fonte + " · " : ""}Leggi la notizia →</p>
-                </a>
-              );
-            })}
-          </div>
-        </div>
-      )}
 
             <div className="fine-schede">
         <div className="fine-schede__oro">
