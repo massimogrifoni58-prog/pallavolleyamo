@@ -2,7 +2,6 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
 import "./index.css";
-import 'leaflet/dist/leaflet.css';
 
 // Vecchi indirizzi con "#/" (link condivisi, nuove schede): portano alla pagina giusta
 if (window.location.hash.startsWith("#/")) {
