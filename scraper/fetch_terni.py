@@ -1,5 +1,6 @@
 """
-Scraper notizie PROVINCIA DI TERNI - Bing News RSS
+Scraper notizie PROVINCIA DI TERNI - Google News RSS (ultimi 30 giorni)
+Bing dava quasi solo notizie vecchie: Google News con "when:30d" restituisce solo notizie recenti.
 """
 
 import gzip
@@ -15,48 +16,56 @@ from datetime import datetime, timezone, timedelta
 
 QUERIES = [
     "pallavolo Terni",
-    "volley Terni femminile",
-    "pallavolo serie D Terni",
+    "volley Terni",
+    "Terni Volley Academy",
     "pallavolo Narni",
+    "Narni Sport Academy",
     "pallavolo Orvieto",
+    "Orvieto Volley Academy",
+    "Amerina pallavolo",
     "pallavolo Amelia",
-    "Volley Terni 2026",
-    "pallavolo Foligno volley",
-    "pallavolo Terni under",
-    "SanGemini Don Bosco Volley pallavolo",
-    "Narni Sport Academy pallavolo",
-    "Amerina Pallavolo",
-    "Bosico Terni pallavolo",
-    "Pallavolo Arrone",
-    "Acquasparta pallavolo",
-    "Narni Pallavolo",
+    "San Gemini volley",
     "Colleluna volley",
-    "pallavolo terni site:sporterni.it",
-    "pallavolo terni site:terninrete.it",
-    "Terni Volley Academy serie A3",
-    "Dragons Terni volley 2026",
-    "TVA Terni pallavolo",
+    "pallavolo Arrone",
+    "Acquasparta volley",
+    "Bosico volley",
+    "CLT Terni pallavolo",
 ]
 
 KEYWORDS_TERNI = [
     "terni", "narni", "orvieto", "amelia", "acquasparta",
-    "sangemini", "ternana", "ternano",
+    "sangemini", "san gemini", "ternana", "ternano",
     "terni volley", "narni sport", "tva terni",
     "umbria", "sangemini don bosco volley", "amerina", "bosico",
     "arrone", "colleluna", "terni volley academy", "dragons terni",
 ]
 
+# Testate ammesse (si controlla il sito della fonte indicato da Google News)
 ALLOWED_SOURCES = [
-    "terninrete.it",
+    "legavolley.it",
+    "federvolley.it",
+    "pianetavolley.net",
+    "volleyumbria.it",
     "sporterni.it",
-    "ilmessaggero.it",
+    "ternitoday.it",
     "umbriaon.it",
-    "orvietosport.it",
-    "orvietonews.it",
-    "ivl24.it",
-    "umbria.corriere.it",
     "umbria24.it",
+    "terninrete.it",
+    "orvietonews.it",
+    "orvietosport.it",
+    "orvietosi.it",
+    "sport.quotidiano.net",
+    "lanazione.it",
+    "ilmessaggero.it",
+    "corrieredellumbria.it",
+    "umbria.corriere.it",
+    "umbriajournal.com",
+    "ternilife.com",
+    "valleumbrasport.it",
 ]
+
+# Titoli in inglese (pagine tradotte della Lega): si tengono solo quelle in italiano
+TITOLI_INGLESI = re.compile(r"\b(win|wins|defeated|facing|against|weekend's|results|beat|beats|match|good)\b", re.I)
 
 EXCLUDE_KEYWORDS = [
     "superenalotto",
@@ -87,8 +96,8 @@ def fetch_og_image(url, timeout=8):
 
 
 def build_rss_url(query):
-    q = urllib.parse.quote(query)
-    return f"https://www.bing.com/news/search?q={q}&format=RSS&setlang=it-IT&cc=IT"
+    q = urllib.parse.quote(query + " when:30d")
+    return f"https://news.google.com/rss/search?q={q}&hl=it&gl=IT&ceid=IT:it"
 
 
 def fetch_rss(query):
@@ -147,10 +156,17 @@ def parse_rss(xml_bytes, limit):
     for item in items:
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
-        link = extract_real_url(link)
         pub_date = (item.findtext("pubDate") or "").strip()
-        source = source_from_url(link)
+        source_el = item.find("source")
+        source_name = (source_el.text or "").strip() if source_el is not None else ""
+        source = source_from_url(source_el.get("url", "")) if source_el is not None else source_from_url(link)
+        # Google News aggiunge " - Nome testata" in fondo al titolo
+        if source_name and title.endswith(" - " + source_name):
+            title = title[: -len(" - " + source_name)].strip()
+        if not title or TITOLI_INGLESI.search(title):
+            continue
         posts.append({
+            "source": source,
             "title": title,
             "excerpt": f"Fonte: {source}" if source else "",
             "createdTime": pub_date,
@@ -174,7 +190,7 @@ def main():
         for p in posts:
             if (p["permalink"] not in seen_links
                     and is_local(p["title"], p["excerpt"])
-                    and any(s in p["permalink"] for s in ALLOWED_SOURCES)
+                    and any(p["source"].endswith(s) for s in ALLOWED_SOURCES)
                     and not any(k in (p["title"] + " " + p["excerpt"]).lower() for k in EXCLUDE_KEYWORDS)):
                 seen_links.add(p["permalink"])
                 all_posts.append(p)
@@ -186,8 +202,8 @@ def main():
     # Ordina per data decrescente
     all_posts.sort(key=lambda p: -parse_date_safe(p["createdTime"]).timestamp())
 
-    # Filtra notizie più vecchie di 365 giorni
-    cutoff = datetime.now(timezone.utc) - timedelta(days=365)
+    # Filtra notizie più vecchie di 30 giorni
+    cutoff = datetime.now(timezone.utc) - timedelta(days=30)
     all_posts = [p for p in all_posts if parse_date_safe(p["createdTime"]) > cutoff]
 
     all_posts = all_posts[:50]

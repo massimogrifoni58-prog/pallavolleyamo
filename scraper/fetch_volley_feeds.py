@@ -75,11 +75,7 @@ FEEDS = [
         "output": "nazionali.json",
         "label": "VolleyNews.it",
     },
-    {
-        "url": "https://terninrete.it/notizie-di-terni-category/volley/feed/",
-        "output": "terni.json",
-        "label": "TerniInRete - Volley",
-    },
+    # TerniInRete - Volley tolto: il feed è fermo al 2024 e riportava notizie vecchie in terni.json
     {
         "url": "https://www.pianetavolley.net/feed/",
         "output": "regionali.json",
