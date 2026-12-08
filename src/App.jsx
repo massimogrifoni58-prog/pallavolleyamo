@@ -216,8 +216,19 @@ function fotoPropria(src) {
   return null;
 }
 
-function CardImmagine({ src: srcOriginale, alt, fonte }) {
-  const src = fotoPropria(srcOriginale);
+// Immagine PVA per tema (create da PallaVolleyAmo, in public/temi/): si usa quando la notizia non ha una foto propria
+function temaNotizia(testo) {
+  const t = (testo || "").toLowerCase();
+  if (/\bbeach\b|sabbia/.test(t)) return "/temi/beach.jpg";
+  if (/nazionale|azzurr|italvolley|\bvnl\b|nations league|mondial|europe[io]|olimpi|de giorgi|velasco/.test(t)) return "/temi/nazionale.jpg";
+  if (/\bunder\s?\d|\bu1\d\b|giovanil|minivolley|\bcqt\b|trofeo dei territori|trofeo delle regioni|kinder|join the game/.test(t)) return "/temi/giovanili.jpg";
+  if (/superlega|serie a\s?[123]?\b|\ba[123]\b|block devils|\bsir\b|bartoccini|black angels|lega volley|champions|coppa italia|\bcev\b/.test(t)) return "/temi/serie-a.jpg";
+  if (/serie [bcd]\b|\bb[12]\b|divisione|regional/.test(t)) return "/temi/campionati.jpg";
+  return "/temi/generica.jpg";
+}
+
+function CardImmagine({ src: srcOriginale, alt, fonte, testo }) {
+  const src = fotoPropria(srcOriginale) || temaNotizia(testo || alt);
   const [errore, setErrore] = useState(false);
   if (src && !errore) {
     return <img className="card__image" src={src} alt={alt || ""} loading="lazy" onLoad={(e) => segnaSeLogo(e, "card__image--quadrata")} onError={() => setErrore(true)} />;
@@ -241,7 +252,7 @@ function PostCard({ post, subscribed, onClick }) {
 
   const content = (
     <>
-      <CardImmagine src={post.image} alt="" fonte={fonteNotizia(post)} />
+      <CardImmagine src={post.image} alt="" fonte={fonteNotizia(post)} testo={(post.title || "") + " " + (post.excerpt || "")} />
 <div className="card__body">
        <span className="card__date">{formatDate(post.createdTime)}</span>
       {post.permalink && (() => { 
@@ -994,7 +1005,7 @@ function CaroselloNotizie() {
       .sort((a, b) => parseDate(b) - parseDate(a));
     const ordinate = [
       ...recenti([...proprie, ...fonti].filter((n) => n.foto)),
-      ...recenti(fonti.filter((n) => !n.foto)).slice(0, 3).map((n) => ({ ...n, foto: "/news-segnaposto.jpg" })),
+      ...recenti(fonti.filter((n) => !n.foto)).slice(0, 3).map((n) => ({ ...n, foto: temaNotizia(n.titolo + " " + n.estratto) })),
     ]
       .filter((n) => {
         const k = n.titolo.trim().toLowerCase().slice(0, 60);
@@ -1007,7 +1018,7 @@ function CaroselloNotizie() {
     const articoli = articoliSocietaData.articoli || [];
     const daArt = (a) => ({
       id: "art-" + a.id, titolo: a.titolo, testo: a.testo || "", estratto: (a.testo || "").slice(0, 160),
-      foto: fotoPropria(a.foto) || "/news-segnaposto.jpg", createdTime: a.data, fonte: a.societa, interna: true,
+      foto: fotoPropria(a.foto) || temaNotizia(a.titolo + " " + (a.testo || "")), createdTime: a.data, fonte: a.societa, interna: true,
     });
     const scelta = (() => { try { return leggiMiaSquadra().replace(/^~/, ""); } catch (e) { return ""; } })();
     const parole = normSq(scelta).split(" ").filter((w) => w.length > 1 && !/^(volley|pallavolo|asd|a\.s\.d\.|ssd|sport|academy|team|club|srl|femminile|maschile)$/.test(w));
@@ -1021,7 +1032,7 @@ function CaroselloNotizie() {
       : null;
     const ultimoArt = articoli.reduce((m, a) => (!m || Number(a.id) > Number(m.id) ? a : m), null);
     const mia = dellaSquadra
-      ? { ...dellaSquadra, foto: dellaSquadra.foto || "/news-segnaposto.jpg" }
+      ? { ...dellaSquadra, foto: dellaSquadra.foto || temaNotizia(dellaSquadra.titolo + " " + (dellaSquadra.estratto || "")) }
       : (ultimoArt && ultimoArt.titolo ? daArt(ultimoArt) : null);
     return mia ? [mia, ...ordinate.filter((n) => n.id !== mia.id).slice(0, 2)] : ordinate.slice(0, 3);
   })();
@@ -1372,9 +1383,7 @@ function FeaturedPost({ post, subscribed, onOpen }) {
 
   const content = (
     <>
-      {fotoPropria(post.image) && (
-        <img className="featured__image" src={fotoPropria(post.image)} alt="" loading="lazy" />
-      )}
+      <img className="featured__image" src={fotoPropria(post.image) || temaNotizia((post.title || "") + " " + (post.excerpt || ""))} alt="" loading="lazy" />
       <div className="featured__body">
         <span className="featured__tag">In evidenza</span>
         <span className="card__date">{formatDate(post.createdTime)}</span>
@@ -1422,7 +1431,7 @@ function FeaturedPost({ post, subscribed, onOpen }) {
 function ArticoloCard({ articolo, onOpen }) {
   return (
     <div className="card" style={{cursor:"pointer"}} onClick={() => onOpen(articolo)}>
-      <CardImmagine src={articolo.foto} alt={articolo.titolo} />
+      <CardImmagine src={articolo.foto} alt={articolo.titolo} testo={(articolo.titolo || "") + " " + (articolo.testo || "")} />
       <div className="card__body">
         <span className="card__date">{articolo.data}</span>
         <p style={{ margin: "0.2rem 0", fontSize: "0.72rem", fontWeight: 700, color: "var(--gold)", textTransform: "uppercase" }}>Fonte: {articolo.societa}</p>
@@ -6719,8 +6728,8 @@ function SquadreTopPage() {
   gap: "0.75rem",
   alignItems: "flex-start",
 }}>
-  {fotoPropria(n.image) && (
-    <img src={fotoPropria(n.image)} alt="" loading="lazy"
+  {(
+    <img src={fotoPropria(n.image) || temaNotizia(n.title + " " + (squadraSelezionata?.categoria || ""))} alt="" loading="lazy"
       style={{ width: "80px", height: "60px", objectFit: "cover", borderRadius: "6px", flexShrink: 0 }} />
   )}
   <div style={{ flex: 1 }}>
@@ -8108,7 +8117,7 @@ function CercaPage({ subscribed }) {
                 const mostra = anteprima && !/^Fonte:/i.test(anteprima);
                 return (
                   <a key={(p.id || p.permalink || "") + i} href={p.interno ? p.permalink : (subscribed ? p.permalink : "/iscrizione")} target={!p.interno && subscribed ? "_blank" : undefined} rel="noopener noreferrer" onClick={p.interno ? (e) => { e.preventDefault(); navigateTo(p.permalink.replace(/^\//, "")); window.scrollTo(0, 0); } : undefined} style={{ ...box, flexWrap: "nowrap", alignItems: "flex-start", justifyContent: "flex-start" }}>
-                    {fotoPropria(p.image) ? <img src={fotoPropria(p.image)} alt="" loading="lazy" style={{ width: "96px", height: "72px", objectFit: "cover", borderRadius: "8px", flex: "0 0 auto" }} /> : <div style={{ width: "96px", height: "72px", borderRadius: "8px", background: "var(--border)", flex: "0 0 auto" }} />}
+                    {(fotoPropria(p.image) || temaNotizia((p.title || "") + " " + (p.excerpt || ""))) ? <img src={fotoPropria(p.image) || temaNotizia((p.title || "") + " " + (p.excerpt || ""))} alt="" loading="lazy" style={{ width: "96px", height: "72px", objectFit: "cover", borderRadius: "8px", flex: "0 0 auto" }} /> : <div style={{ width: "96px", height: "72px", borderRadius: "8px", background: "var(--border)", flex: "0 0 auto" }} />}
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: "0.7rem", color: "var(--gold)", fontWeight: 700, textTransform: "uppercase" }}>{p.source || p.fonte}{dataNews(p) ? " · " + new Date(dataNews(p)).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" }) : ""}</div>
                       <div style={{ fontWeight: 700, fontSize: "0.92rem", margin: "0.15rem 0" }} dangerouslySetInnerHTML={{ __html: p.title }} />
