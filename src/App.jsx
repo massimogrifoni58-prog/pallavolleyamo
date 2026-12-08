@@ -37,27 +37,46 @@ import riepilogoWeekendData from "../data/riepilogo_weekend.json";
 import squadraSettimanaData from "../data/squadra_settimana.json";
 import * as d3 from "d3";
 
-// Pulizia notizie esterne: via quelle troppo vecchie, di gossip o semplici pagine di tag
-const NEWS_DOMINI_ESCLUSI = ["blastingnews.com"];
-const NEWS_ETA_MAX_GIORNI = 365;
-function pulisciNews(data) {
-  const limite = Date.now() - NEWS_ETA_MAX_GIORNI * 24 * 3600 * 1000;
+// Pulizia notizie esterne: solo notizie recenti, di pallavolo, senza doppioni.
+// Età massima in giorni per sezione: le notizie più vecchie non si mostrano.
+const NEWS_DOMINI_ESCLUSI = ["blastingnews.com", "calciomercato.com"];
+const NEWS_ETA_MAX = { nazionali: 14, nazionale: 30, regionali: 30, terni: 30, perugia: 30, generali: 14 };
+// Temi che non sono notizie di pallavolo (scommesse, lotterie, oroscopi...)
+const NEWS_TEMI_ESCLUSI = /scommess|quote vincente|bookmaker|superenalotto|lotteria|gratta e vinci|oroscopo/i;
+// Una notizia deve parlare di pallavolo nel titolo o nel sommario (tranne le notizie generali dell'Umbria)
+const NEWS_PAROLE_VOLLEY = /volley|pallavol|superlega|fipav|\bcev\b|\bvnl\b|schiacci|palleggi|opposto|tie-?break|\bset\b|serie [abcd][123]?\b|under ?\d\d|black angels|bartoccini|sir susa|sirio|azzurr/i;
+function chiaveTitolo(t) {
+  return (t || "").toLowerCase().normalize("NFD").replace(/[^a-z0-9]/g, "").slice(0, 60);
+}
+function pulisciNews(data, sezione) {
+  const giorni = NEWS_ETA_MAX[sezione] || 30;
+  const adesso = Date.now();
+  const limite = adesso - giorni * 24 * 3600 * 1000;
+  const visti = new Set();
   const posts = (data.posts || []).filter((p) => {
     const link = p.permalink || "";
+    const titolo = p.title || "";
+    const testo = titolo + " " + (p.excerpt || "");
     if (NEWS_DOMINI_ESCLUSI.some((d) => link.includes(d))) return false;
-    if (/^Posts tagged with/i.test(p.title || "")) return false;
+    if (/^Posts tagged with/i.test(titolo)) return false;
     const t = new Date(p.createdTime).getTime();
-    if (!isNaN(t) && t < limite) return false;
+    if (isNaN(t) || t < limite || t > adesso + 24 * 3600 * 1000) return false;
+    if (NEWS_TEMI_ESCLUSI.test(testo)) return false;
+    if (sezione !== "generali" && !NEWS_PAROLE_VOLLEY.test(testo)) return false;
+    const chiave = chiaveTitolo(titolo);
+    if (!chiave || visti.has(chiave)) return false;
+    visti.add(chiave);
     return true;
   });
+  posts.sort((a, b) => new Date(b.createdTime) - new Date(a.createdTime));
   return { ...data, posts };
 }
-const nazionaleData = pulisciNews(nazionaleRaw);
-const nazionaliData = pulisciNews(nazionaliRaw);
-const regionaliData = pulisciNews(regionaliRaw);
-const terniData = pulisciNews(terniRaw);
-const perugiaData = pulisciNews(perugiaRaw);
-const newsGeneraliData = pulisciNews(newsGeneraliRaw);
+const nazionaleData = pulisciNews(nazionaleRaw, "nazionale");
+const nazionaliData = pulisciNews(nazionaliRaw, "nazionali");
+const regionaliData = pulisciNews(regionaliRaw, "regionali");
+const terniData = pulisciNews(terniRaw, "terni");
+const perugiaData = pulisciNews(perugiaRaw, "perugia");
+const newsGeneraliData = pulisciNews(newsGeneraliRaw, "generali");
 import L from "leaflet";
 import societaData from "../data/societa.json";
 import puntoPvaData from "../data/punto_pva.json";

@@ -5,6 +5,7 @@ e le aggiunge ai JSON esistenti.
 """
 
 import json
+from email.utils import parsedate_to_datetime
 import os
 import re
 import urllib.request
@@ -89,6 +90,19 @@ def load_json(path):
     return {"posts": []}
 
 
+def data_ordinabile(p):
+    """Data della notizia come numero, per ordinare dalla più recente."""
+    t = p.get("createdTime", "")
+    try:
+        return parsedate_to_datetime(t).timestamp()
+    except Exception:
+        try:
+            from datetime import datetime as _dt
+            return _dt.fromisoformat(t.replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+
+
 def merge_posts(existing, new_posts):
     """Unisce i post evitando duplicati (per permalink)."""
     existing_links = {p.get("permalink", "") for p in existing}
@@ -98,7 +112,8 @@ def merge_posts(existing, new_posts):
             merged.append(p)
             existing_links.add(p["permalink"])
     # Ordina per data decrescente e tieni i 60 più recenti
-    merged.sort(key=lambda x: x.get("createdTime", ""), reverse=True)
+    # Ordina per data vera (non per testo: "Wed, ..." finiva sempre prima di "Tue, ...")
+    merged.sort(key=data_ordinabile, reverse=True)
     return merged[:60]
 
 
