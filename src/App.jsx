@@ -65,9 +65,9 @@ import squadreIscritteData from "../data/squadre-iscritte.json";
 const MAX_NEWS_PER_SECTION = 15;
 
 const SECTIONS = {
-  nazionale: { title: "Nazionale", data: nazionaleData },
+  nazionale: { title: "Le Nazionali azzurre", data: nazionaleData },
   nazionali: { title: "Campionati nazionali", data: nazionaliData },
-  regionali: { title: "Campionati regionali", data: regionaliData },
+  regionali: { title: "Volley umbro", data: regionaliData },
   terni: { title: "Provincia di Terni", data: terniData },
   perugia: { title: "Provincia di Perugia", data: perugiaData },
 };
@@ -677,55 +677,50 @@ function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
       </div>
       <nav className={`nav-bar ${menuOpen ? "nav-bar--open" : ""}`}>
         <a href="#/mia-squadra" className="nav-btn nav-btn--diretto nav-btn--evidenza" onClick={() => setMenuOpen(false)}>La mia squadra</a>
-        <a href="#/pallavolo-umbria" className="nav-btn nav-btn--diretto nav-btn--evidenza" onClick={() => setMenuOpen(false)}>La settimana</a>
-        <a href="#/weekend-umbria" className="nav-btn nav-btn--diretto nav-btn--evidenza" onClick={() => setMenuOpen(false)}>Il weekend</a>
         <NavDropdown
-          label="Notizie"
+          label="La settimana"
           subscribed={subscribed}
           items={[
-            { href: "#/nazionale", label: "News delle Nazionali", sub: "Le ultime su azzurre e azzurri" },
-            { href: "#/nazionali", label: "News Campionati Naz.", sub: "Serie A, B e campionati nazionali" },
-            { href: "#/regionali", label: "News Regionali", sub: "Serie C, D e giovanili dell'Umbria" },
-            { href: "#/terni", label: "News Prov. TR", sub: "Dalla provincia di Terni" },
-            { href: "#/perugia", label: "News Prov. PG", sub: "Dalla provincia di Perugia" },
-            { href: "#/squadre-top", label: "News Squadre", sub: "Le squadre umbre di vertice" },
+            { href: "#/pallavolo-umbria", label: "La Settimana Volley", sub: "Il commento della settimana sul volley umbro" },
+            { href: "#/weekend-umbria", label: "Il weekend", sub: "Le partite di venerdì, sabato e domenica" },
+            { href: "#/il-punto", label: "Il Punto di PallaVolleyAmo", sub: "I commenti della redazione sulle notizie" },
           ]}
         />
+        <a href="#/notizie" className="nav-btn nav-btn--diretto" onClick={() => setMenuOpen(false)}>Notizie</a>
         <NavDropdown
           label="Campionati"
           tre
           subscribed={subscribed}
           items={[
-            { href: "#/risultati", label: "Risultati", sub: "Tutti i campionati umbri" },
+            { href: "#/risultati", label: "Risultati e calendario", sub: "Tutti i campionati umbri" },
             { href: "#/classifica", label: "Classifiche", sub: "Le classifiche aggiornate" },
+            { href: "#/squadre-iscritte", label: "Squadre iscritte", sub: "Chi partecipa ai campionati" },
             { href: "#/headtohead", label: "Head to Head", sub: "Confronta due squadre" },
             { href: "#/mappa", label: "Mappa volley", sub: "Società e palestre" },
             { href: "#/dirette", label: "Dirette live", sub: (diretteData.dirette || []).length > 0 ? "Ci sono partite in corso!" : "Le partite in corso" },
           ]}
         />
         <NavDropdown
-          label="Palestra del volley"
+          label="Palestra"
           subscribed={subscribed}
           items={[
             { href: "#/allenatore-virtuale", label: "Allenatore virtuale", sub: "Fai una domanda, trovi la risposta", evidenza: true },
-            { href: "#/palestra", label: "Inizia da qui", sub: "Tecnica, fisico, mente e schede: da dove partire" },
             { href: "#/fondamentali", label: "Tecnica", sub: "Fondamentali e gesti tecnici" },
             { href: "#/preparazione-fisica", label: "Fisica", sub: "Preparazione atletica" },
             { href: "#/mental-coach", label: "Mente", sub: "Mental coach e concentrazione" },
-            { href: "#/schede", label: "Schede Allenamento", sub: "Esercizi pronti da usare" },
-            { href: "#/allenatori2", label: "Allenatori umbri", sub: "Storie e notizie dei tecnici umbri" },
-            { href: "#/velasco", label: "Julio Velasco", sub: "Idee e lezioni del maestro" },
-            { href: "#/palloni", label: "Palloni in ordine", sub: "Il gioco: scegli la tua squadra e vinci contro il tempo", evidenza: true },
+            { href: "#/schede", label: "Schede allenamento", sub: "Esercizi pronti da usare" },
+            { href: "#/palestra", label: "Tutta la palestra", sub: "Allenatori umbri, Velasco, glossario e gioco", largo: true },
           ]}
         />
         <NavDropdown
-          label="Per le società"
+          label="Società e sponsor"
           subscribed={subscribed}
           items={[
             { href: "#/per-le-societa", label: "Per le società", sub: "Cosa trovi sul sito e come partecipare", evidenza: true },
+            { href: "#/rosa", label: "Invia Rosa", sub: "Manda la rosa della tua squadra" },
             { href: "#/invia-articolo", label: "Invia il tuo articolo", sub: "Per le società: va dritto nelle notizie" },
-            { href: "#/rosa", label: "Invia Rosa", sub: "Manda la rosa della tua squadra", largo: true },
-            { href: "/hubvolley-demo/", label: "HubVolley: prova la demo", sub: "Il gestionale per la tua società", evidenza: true },
+            { href: "/hubvolley-demo/", label: "HubVolley: prova la demo", sub: "Il gestionale per la tua società" },
+            { href: "#/sponsor", label: "Diventa sponsor", sub: "Porta il tuo marchio nel volley umbro", largo: true },
           ]}
         />
         <a href="#/cerca" className="cerca-btn cerca-btn--desktop">Cerca</a>
@@ -2609,6 +2604,21 @@ function PalestraPage() {
             </a>
           ))}
         </div>
+        <h3 style={{ fontSize: "1.1rem", color: "var(--gold)", margin: "0 0 0.7rem" }}>Altro nella palestra</h3>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.7rem", maxWidth: "860px", marginBottom: "2.2rem" }}>
+          {[
+            { href: "#/allenatore-virtuale", nome: "Allenatore virtuale", frase: "Fai una domanda, trovi la risposta" },
+            { href: "#/allenatori2", nome: "Allenatori umbri", frase: "Storie e notizie dei tecnici umbri" },
+            { href: "#/velasco", nome: "Julio Velasco", frase: "Idee e lezioni del maestro" },
+            { href: "#/glossario", nome: "Glossario", frase: "I termini della pallavolo dalla A alla Z" },
+            { href: "#/palloni", nome: "Palloni in ordine", frase: "Il gioco: vinci contro il tempo" },
+          ].map((x) => (
+            <a key={x.href} href={x.href} className="card-pva">
+              <div style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1rem" }}>{x.nome}</div>
+              <p style={{ margin: "0.3rem 0 0", fontSize: "0.85rem", lineHeight: 1.5, color: "var(--text-dim)" }}>{x.frase}</p>
+            </a>
+          ))}
+        </div>
         <h3 style={{ fontSize: "1.1rem", color: "var(--gold)", margin: "0 0 0.7rem" }}>Da dove inizio?</h3>
         <div style={{ display: "flex", flexDirection: "column", gap: "0.6rem", maxWidth: "720px" }}>
           {percorsi.map((x) => (
@@ -2732,13 +2742,19 @@ function sezioneDellaNotizia(post, origine) {
 
 // "Il Punto di PallaVolleyAmo": commenti firmati su notizie dal web, un paio al giorno dal lunedi al giovedi.
 // Ogni voce ha una data di uscita: la pagina mostra solo quelle gia' uscite.
-function IlPunto({ slug }) {
+function puntiRecenti() {
   const oggi = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
   const limite = new Date(Date.now() - 21 * 86400000).toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
-  const voci = (puntoPvaData.punti || [])
-    .filter((v) => v.pagina === slug && v.data <= oggi && v.data >= limite)
-    .sort((a, b) => (a.data < b.data ? 1 : -1))
-    .slice(0, 4);
+  return (puntoPvaData.punti || [])
+    .filter((v) => v.data <= oggi && v.data >= limite)
+    .sort((a, b) => (a.data < b.data ? 1 : -1));
+}
+function haPuntiRecenti() { return puntiRecenti().length > 0; }
+
+function IlPunto({ slug, tutti }) {
+  const voci = tutti
+    ? puntiRecenti().slice(0, 16)
+    : puntiRecenti().filter((v) => v.pagina === slug).slice(0, 4);
   if (!voci.length) return null;
   const giorno = (d) => new Date(d + "T12:00:00").toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
   return (
@@ -2772,6 +2788,44 @@ function IlPunto({ slug }) {
         ))}
       </div>
     </section>
+  );
+}
+
+const FILTRI_NOTIZIE = [
+  { slug: "regionali", nome: "Umbria" },
+  { slug: "terni", nome: "Provincia di Terni" },
+  { slug: "perugia", nome: "Provincia di Perugia" },
+  { slug: "nazionali", nome: "Campionati nazionali" },
+  { slug: "nazionale", nome: "Nazionali azzurre" },
+];
+
+function FiltriNotizie({ attiva }) {
+  return (
+    <div className="filtri-notizie" role="tablist" aria-label="Scegli le notizie">
+      {FILTRI_NOTIZIE.map((f) => (
+        <a
+          key={f.slug}
+          href={"#/" + f.slug}
+          role="tab"
+          aria-selected={f.slug === attiva}
+          className={"filter-btn" + (f.slug === attiva ? " filter-btn--active" : "")}
+        >
+          {f.nome}
+        </a>
+      ))}
+    </div>
+  );
+}
+
+function IlPuntoPage() {
+  return (
+    <main>
+      <section className="section">
+        <h2 className="feed-heading">Il Punto di PallaVolleyAmo</h2>
+        <IlPunto tutti />
+        {!haPuntiRecenti() && <p className="state">Nessun commento in questi giorni. Il prossimo esce lunedì.</p>}
+      </section>
+    </main>
   );
 }
 
@@ -2851,14 +2905,15 @@ function SectionPage({ slug, subscribed }) {
         </div>
       )}
       <section className="section">
-        <h2 className="feed-heading">{section.title}</h2>
+        <h2 className="feed-heading">Notizie</h2>
+        <FiltriNotizie attiva={slug} />
         <form
           onSubmit={(e) => { e.preventDefault(); const v = new FormData(e.target).get("q"); navigateTo("cerca?q=" + encodeURIComponent(String(v || "").trim())); }}
           style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", margin: "0.2rem 0 1.2rem" }}
         >
           <input name="q" type="search" placeholder="Cerca nelle notizie: squadra, società, giocatore…" aria-label="Cerca nelle notizie"
             style={{ flex: "1 1 240px", maxWidth: "460px", padding: "0.65rem 0.9rem", borderRadius: "8px", border: "1px solid var(--border)", background: "transparent", color: "var(--text)", fontSize: "0.95rem" }} />
-          <button type="submit" className="filter-btn filter-btn--active">🔍 Cerca</button>
+          <button type="submit" className="filter-btn filter-btn--active">Cerca</button>
         </form>
         <IlPunto slug={slug} />
         {posts.length === 0 && <p className="state">Nessuna notizia disponibile al momento.</p>}
@@ -6439,11 +6494,12 @@ function Footer() {
 function Breadcrumb({ route }) {
   console.log("BREADCRUMB ROUTE:", route);
   const breadcrumbs = {
-    "nazionale": ["Notizie", "News Nazionali"],
-    "nazionali": ["Notizie", "News Campionati Naz."],
-    "regionali": ["Notizie", "News Regionali"],
-    "terni": ["Notizie", "News Prov. TR"],
-    "perugia": ["Notizie", "News Prov. PG"],
+    "nazionale": ["Notizie", "Nazionali azzurre"],
+    "nazionali": ["Notizie", "Campionati nazionali"],
+    "regionali": ["Notizie", "Umbria"],
+    "terni": ["Notizie", "Provincia di Terni"],
+    "perugia": ["Notizie", "Provincia di Perugia"],
+    "il-punto": ["La settimana", "Il Punto"],
     "invia-articolo": ["Per le società", "Invia il tuo articolo"],
     "per-le-societa": ["Per le società"],
     "squadre-iscritte": ["Campionati", "Squadre Iscritte"],
@@ -8671,6 +8727,7 @@ useEffect(() => {
     "mia-squadra": ["La mia squadra: partite e risultati | PallaVolleyAmo", "Scegli la tua squadra di pallavolo: prossime partite, risultati e calendario da salvare sul telefono."],
     "cerca": ["Cerca nel sito | PallaVolleyAmo", "Cerca squadre, società, allenatori, notizie e termini della pallavolo umbra."],
     "home": ["PallaVolleyAmo — Volley Umbria", "Il sito di riferimento per la pallavolo in Umbria: risultati, classifiche, notizie e campionati FIPAV aggiornati ogni giorno."],
+    "il-punto": ["Il Punto di PallaVolleyAmo: i commenti sul volley umbro | PallaVolleyAmo", "I commenti della redazione di PallaVolleyAmo sulle notizie della pallavolo umbra e nazionale."],
     "pallavolo-umbria": ["La Settimana Volley — commenti e notizie | PallaVolleyAmo", "Il commento settimanale sulla pallavolo umbra: squadre, derby, campionati nazionali e regionali, con le partite da non perdere."],
     "regionali": ["Campionati regionali di pallavolo in Umbria | PallaVolleyAmo", "Serie C, Serie D e campionati giovanili FIPAV Umbria: calendari, risultati e classifiche aggiornati."],
     "nazionale": ["Pallavolo nazionale: notizie e risultati | PallaVolleyAmo", "Le ultime notizie e i risultati della pallavolo italiana: Nazionale, SuperLega e Serie A."],
@@ -8790,9 +8847,11 @@ useEffect(() => {
           {route === "chi-siamo" && <ChiSiamoPage />}
           {route === "privacy" && <PrivacyPage />}
           {route === "pallavolo-umbria" && <PallavoloUmbriaPage />}
+          {route === "notizie" && <VaiA pagina="regionali" />}
+          {route === "il-punto" && <IlPuntoPage />}
           {route === "weekend-umbria" && <WeekendUmbriaPage />}
           {route === "post-facebook" && <ModeraPage tabIniziale="weekend" />}
-          {!["home","nazionale","nazionali","regionali","atleta-settimana","squadra-settimana","palestra","per-le-societa","risultati-seriec", "risultati-seried", "risultati-1div", "risultati-2div","giovanili","terni","mappa","perugia","preparazione-fisica","risultati","rosa","calendario","classifica","andamento","headtohead","campi","fondamentali","glossario","allenatore-virtuale","archivio-riservato","palloni","pillole","schede","velasco","allenatori2","sponsor","commenti","chi-siamo","nostri-sponsor","agenda","articoli-societa","invia-articolo","squadre-top","dirette","iscrizione","squadre-iscritte","privacy","calendario-regionale","mental-coach","pallavolo-umbria","weekend-umbria","post-facebook","mia-squadra","allenatori","redazione","cerca","modera"].includes(route) && <NotFoundPage />}
+          {!["home","notizie","il-punto","nazionale","nazionali","regionali","atleta-settimana","squadra-settimana","palestra","per-le-societa","risultati-seriec", "risultati-seried", "risultati-1div", "risultati-2div","giovanili","terni","mappa","perugia","preparazione-fisica","risultati","rosa","calendario","classifica","andamento","headtohead","campi","fondamentali","glossario","allenatore-virtuale","archivio-riservato","palloni","pillole","schede","velasco","allenatori2","sponsor","commenti","chi-siamo","nostri-sponsor","agenda","articoli-societa","invia-articolo","squadre-top","dirette","iscrizione","squadre-iscritte","privacy","calendario-regionale","mental-coach","pallavolo-umbria","weekend-umbria","post-facebook","mia-squadra","allenatori","redazione","cerca","modera"].includes(route) && <NotFoundPage />}
           {route === "nostri-sponsor" && <NostriSponsorPage />}
           {route === "sponsor" && <SponsorPage />}
           {route === "iscrizione" && (
@@ -8807,7 +8866,7 @@ useEffect(() => {
           {route === "atleta-settimana" && <VaiA pagina="squadra-settimana" />}
           {route === "squadra-settimana" && <SquadraSettimanaPage />}
           {route === "mappa" && <MappaPage />}
-          {route === "agenda" && <CalendarioCompletoPage />}
+          {route === "agenda" && <VaiA pagina="risultati" />}
           {route === "schede" && <SchedePage />}
           {route === "squadre-top" && <SquadreTopPage />}
           {route === "pillole" && <PillolePage />}
@@ -8835,7 +8894,7 @@ useEffect(() => {
           {route === "risultati-2div" && <RisultatiPage cat="2 Divisione" />}
           {route === "calendario" && <CalendarioCompletoPage modo="calendario" />}
           {route === "rosa" && <RosaPage />}
-          {route === "allenatori" && <AllenatoriPage />}
+          {route === "allenatori" && <VaiA pagina="allenatori2" />}
           {route === "giovanili" && <GiovaniliPage />}
           {SECTIONS[route] && <SectionPage slug={route} subscribed={subscribed} />}
         </div>

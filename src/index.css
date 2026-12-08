@@ -5883,3 +5883,14 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
 @media (max-width:560px){.sv-quadro__icona{width:38px;height:38px;margin-bottom:.5rem}.sv-quadro__marchio{font-size:.72rem}}
 
 .sv-modal__logo{display:block;width:64px;height:auto;margin:0 0 12px}
+
+/* Barra di scelta delle notizie (Umbria, Terni, Perugia, Nazionali) */
+.filtri-notizie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.2rem 0 1rem;
+}
+.filtri-notizie .filter-btn {
+  text-decoration: none;
+}
