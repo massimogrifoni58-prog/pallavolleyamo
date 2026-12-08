@@ -1,8 +1,7 @@
 name: Post risultati del weekend su Facebook
 
 on:
-  schedule:
-    - cron: "0 8 * * 1"   # ogni lunedi' alle 8:00 UTC (9:00/10:00 in Italia)
+  # Parte da cron-job.org all'ora giusta (l'orario di GitHub arriva con ore di ritardo)
   workflow_dispatch:
     inputs:
       pubblica:

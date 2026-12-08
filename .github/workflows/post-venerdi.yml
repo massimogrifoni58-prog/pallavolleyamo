@@ -1,8 +1,7 @@
 name: Post programma del weekend su Facebook (venerdi)
 
 on:
-  schedule:
-    - cron: "0 13 * * 5"   # ogni venerdi' alle 13:00 UTC (14:00/15:00 in Italia)
+  # Parte da cron-job.org all'ora giusta (l'orario di GitHub arriva con ore di ritardo)
   workflow_dispatch:
     inputs:
       pubblica:
