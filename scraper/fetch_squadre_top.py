@@ -24,6 +24,7 @@ MAX_NEWS = 5
 SOGGETTI = [
     {
         "id": "sir-perugia",
+        "parole": ["sir", "perugia", "block devils"],  # almeno una deve comparire nel titolo
         "match_key": 'PERUGIA', "match_comp": 'Superlega',
         "nome": "Sir Susa Vim Perugia",
         "categoria": "Superlega",
@@ -34,6 +35,7 @@ SOGGETTI = [
     },
     {
         "id": "bartoccini",
+        "parole": ["bartoccini", "black angels"],  # almeno una deve comparire nel titolo
         "match_key": 'BARTOCCINI', "match_comp": 'Serie A2 Femminile',
         "nome": "Bartoccini MC Restauri Perugia",
         "categoria": "Serie A2 F",
@@ -44,6 +46,7 @@ SOGGETTI = [
     },
     {
         "id": "tva",
+        "parole": ["terni"],  # almeno una deve comparire nel titolo
         "match_key": 'TERNI', "match_comp": 'Serie A3',
         "nome": "Terni Volley Academy",
         "categoria": "Serie A3",
@@ -54,6 +57,7 @@ SOGGETTI = [
     },
     {
         "id": "altotevere",
+        "parole": ["altotevere", "san giustino"],  # almeno una deve comparire nel titolo
         "match_key": 'ALTOTEVERE', "match_comp": 'Serie A3',
         "nome": "Ermgroup Altotevere San Giustino",
         "categoria": "Serie A3",
@@ -64,6 +68,7 @@ SOGGETTI = [
     },
     {
         "id": "citta-castello",
+        "parole": ["castello"],  # almeno una deve comparire nel titolo
         "match_key": "CITTA'DI CASTELLO", "match_comp": 'Serie B Girone E',
         "nome": "Pallavolo Città di Castello",
         "categoria": "Serie B M",
@@ -74,6 +79,7 @@ SOGGETTI = [
     },
     {
         "id": "marsciano",
+        "parole": ["marsciano"],  # almeno una deve comparire nel titolo
         "match_key": 'MARSCIANO', "match_comp": 'Serie B2 Girone G',
         "nome": "Pallavolo Media Umbria Marsciano",
         "categoria": "Serie B F",
@@ -113,10 +119,20 @@ def prossima_avversaria(s):
     return pulisci_nome(sorted(migliori)[0][1]) if migliori else None
 
 
+def parla_di(titolo, s, avversaria=None):
+    """True se il titolo nomina la squadra (o, per le notizie sull'avversaria, l'avversaria)."""
+    t = (titolo or "").lower()
+    if avversaria:
+        parole = [w for w in re.findall(r"[a-zà-ù']{4,}", avversaria.lower()) if w not in ("volley", "pallavolo", "team", "club", "sport")]
+        return any(w in t for w in parole[:2])
+    return any(w in t for w in s.get("parole", []))
+
+
 def fetch_news(query, fonte="bing"):
     encoded = urllib.parse.quote(query)
     if fonte == "google":
-        url = f"https://news.google.com/rss/search?q={encoded}&hl=it&gl=IT&ceid=IT:it"
+        # "when:30d": solo notizie degli ultimi 30 giorni
+        url = f"https://news.google.com/rss/search?q={encoded}%20when%3A30d&hl=it&gl=IT&ceid=IT:it"
     else:
         url = f"https://www.bing.com/news/search?q={encoded}&format=RSS&setlang=it-IT&cc=IT"
     try:
@@ -145,7 +161,7 @@ def parse_rss(xml_bytes):
         root = ET.fromstring(xml_bytes)
         channel = root.find("channel")
         posts = []
-        cutoff = datetime.now(timezone.utc) - timedelta(days=365)
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
         for item in channel.findall("item")[:10]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
@@ -210,38 +226,8 @@ def url_google_nuovo(articolo_id):
         return None
 
 
-def trova_immagine(pagina_url):
-    """Scarica solo l'inizio della pagina e cerca l'immagine di anteprima (og:image)."""
-    try:
-        req = urllib.request.Request(pagina_url, headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=8) as resp:
-            testo = resp.read(300000).decode("utf-8", errors="ignore")
-        for pat in (
-            r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]*content=["\']([^"\']+)',
-            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']',
-        ):
-            m = re.search(pat, testo, re.I)
-            if m:
-                img = urllib.parse.urljoin(pagina_url, html.unescape(m.group(1)).strip())
-                if img.startswith("http") and "google" not in urllib.parse.urlparse(img).netloc:
-                    return img
-    except Exception:
-        pass
-    return None
-
-
-def carica_immagini_precedenti():
-    """Riusa le immagini gia' trovate nei giorni scorsi, per non riscaricare tutto."""
-    try:
-        vecchio = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
-        return {n["link"]: n.get("image") for lst in vecchio.get("news", {}).values() for n in lst if n.get("image")}
-    except Exception:
-        return {}
-
-
 def main():
     result = {}
-    gia = carica_immagini_precedenti()
     try:
         vecchie = json.loads(OUTPUT_PATH.read_text(encoding="utf-8")).get("news", {})
     except Exception:
@@ -266,6 +252,9 @@ def main():
             posts = parse_rss(xml_bytes)
             nuovi = 0
             for p in posts:
+                # Solo notizie che nominano la squadra (o la prossima avversaria) nel titolo
+                if not parla_di(p["title"], s, q_info.get("avv")):
+                    continue
                 # Deduplica per titolo (primi 50 caratteri)
                 key = p["title"][:50].lower()
                 if key not in seen_titles:
@@ -282,12 +271,11 @@ def main():
         altre = [p for p in all_posts if p.get("avversaria")][:3]
         all_posts = sorted(proprie + altre, key=lambda p: parse_date_safe(p["pubDate"]), reverse=True)
         for p in all_posts:
-            if p["link"] in gia:
-                p["image"] = gia[p["link"]]
-                continue
-            pagina = url_editore(p["link"])
-            if pagina:
-                p["image"] = trova_immagine(pagina)
+            # Link diretto al giornale (non alla pagina di Google o Bing); niente foto di altri siti
+            p["url"] = url_editore(p["link"])
+            p["image"] = None
+            if not p["source"] and p["url"]:
+                p["source"] = urllib.parse.urlparse(p["url"]).netloc.replace("www.", "")
         if not all_posts and s["id"] in vecchie:
             print("  nessuna notizia scaricata: tengo quelle precedenti")
             all_posts = vecchie[s["id"]]
@@ -298,7 +286,7 @@ def main():
     OUTPUT_PATH.write_text(
         json.dumps({
             "generatedAt": datetime.now(timezone.utc).isoformat(),
-            "soggetti": [{k: v for k, v in s.items() if k not in ("queries", "match_key", "match_comp")} for s in SOGGETTI],
+            "soggetti": [{k: v for k, v in s.items() if k not in ("queries", "match_key", "match_comp", "parole")} for s in SOGGETTI],
             "news": result
         }, ensure_ascii=False, indent=2),
         encoding="utf-8",

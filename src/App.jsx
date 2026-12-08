@@ -201,7 +201,15 @@ function segnaSeLogo(e, classe) {
   if (r > 0.8 && r < 1.25) im.classList.add(classe);
 }
 
-function CardImmagine({ src, alt, fonte }) {
+// Solo foto del sito (o fornite a PallaVolleyAmo): le foto di altri siti non si mostrano
+function fotoPropria(src) {
+  if (!src) return null;
+  if (/^\/(?!\/)/.test(src) || src.startsWith("data:") || /^https?:\/\/(www\.)?pallavolleyamo\.it\//i.test(src)) return src;
+  return null;
+}
+
+function CardImmagine({ src: srcOriginale, alt, fonte }) {
+  const src = fotoPropria(srcOriginale);
   const [errore, setErrore] = useState(false);
   if (src && !errore) {
     return <img className="card__image" src={src} alt={alt || ""} loading="lazy" onLoad={(e) => segnaSeLogo(e, "card__image--quadrata")} onError={() => setErrore(true)} />;
@@ -297,7 +305,7 @@ function PostCard({ post, subscribed, onClick }) {
         <div className="modal-overlay" onClick={() => setShowPreview(false)}>
           <div className="modal-box" onClick={e => e.stopPropagation()}>
             <button className="modal-close" onClick={() => setShowPreview(false)}>✕</button>
-            {post.image && <img src={post.image} alt={post.title} className="modal-foto" />}
+            {fotoPropria(post.image) && <img src={fotoPropria(post.image)} alt={post.title} className="modal-foto" />}
             <h2 className="modal-titolo">{post.title}</h2>
             <p className="modal-testo">{post.excerpt}</p>
             {post.permalink && (
@@ -555,7 +563,7 @@ function PillolaToast({ pillola, onClose }) {
         style={{ opacity: visible ? 1 : 0, transform: visible ? "translateX(-50%) translateY(-50%)" : "translateX(-50%) translateY(-60%)"}}>
         <div className="pillola-toast__header">
           <span className="pillola-toast__badge" style={{ color: colore }}>
-            {pillola.emoji} {pillola.sezione} · {pillola.tema}
+            {pillola.sezione} · {pillola.tema}
           </span>
           <button className="pillola-toast__close" onClick={() => { setVisible(false); setTimeout(onClose, 400); }}>✕</button>
         </div>
@@ -596,16 +604,7 @@ function MeteoWidget() {
       .then(r => r.json())
       .then(data => {
         const cur = data.current;
-        const code = cur.weather_code;
-        const icona =
-          code === 0 ? "☀️" :
-          code <= 3 ? "🌤️" :
-          code <= 48 ? "🌫️" :
-          code <= 67 ? "🌧️" :
-          code <= 77 ? "❄️" :
-          code <= 82 ? "🌦️" :
-          code <= 99 ? "⛈️" : "🌡️";
-        setMeteo({ temp: Math.round(cur.temperature_2m), icona, vento: Math.round(cur.wind_speed_10m) });
+        setMeteo({ temp: Math.round(cur.temperature_2m), vento: Math.round(cur.wind_speed_10m) });
       })
       .catch(() => setMeteo(null));
   }, []);
@@ -614,7 +613,6 @@ function MeteoWidget() {
 
   return (
     <div className="meteo-widget" title={`Vento: ${meteo.vento} km/h`}>
-      <span className="meteo-widget__icona">{meteo.icona}</span>
       <span className="meteo-widget__temp">{meteo.temp}°C</span>
       <span className="meteo-widget__luogo">Terni</span>
     </div>
@@ -969,22 +967,27 @@ function CaroselloNotizie() {
     const proprie = [
       ...(facebookNewsData.posts || []).map((p) => ({
         id: "fb-" + p.id, titolo: p.title, testo: (p.testo || p.excerpt || "").replace(new RegExp("^" + (p.title || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*"), ""), estratto: p.excerpt || "",
-        foto: p.image, createdTime: p.createdTime, fonte: "PallaVolleyAmo", interna: true,
+        foto: fotoPropria(p.image), createdTime: p.createdTime, fonte: "PallaVolleyAmo", interna: true,
       })),
       ...(articoliSocietaData.articoli || []).map((a) => ({
         id: "art-" + a.id, titolo: a.titolo, testo: a.testo || "", estratto: (a.testo || "").slice(0, 160),
-        foto: a.foto, createdTime: a.data, fonte: a.societa, interna: true,
+        foto: fotoPropria(a.foto), createdTime: a.data, fonte: a.societa, interna: true,
       })),
     ];
     const fonti = [...(regionaliData.posts || []), ...(terniData.posts || []), ...(perugiaData.posts || [])].map((p) => ({
-      id: "n-" + (p.id || p.permalink), titolo: p.title, estratto: p.excerpt || "", foto: p.image,
+      id: "n-" + (p.id || p.permalink), titolo: p.title, estratto: p.excerpt || "", foto: fotoPropria(p.image),
       createdTime: p.createdTime, link: p.permalink, fonte: (p.excerpt || "").startsWith("Fonte:") ? p.excerpt.replace("Fonte:", "").trim() : "",
     }));
     const adesso = Date.now();
     const visti = new Set();
-    const ordinate = [...proprie, ...fonti]
-      .filter((n) => n.foto && n.titolo && parseDate(n) && parseDate(n) <= adesso + 86400000)
-      .sort((a, b) => parseDate(b) - parseDate(a))
+    // Prima le notizie con foto propria; se non bastano, le altre con il riquadro PallaVolleyAmo
+    const recenti = (lista) => lista
+      .filter((n) => n.titolo && parseDate(n) && parseDate(n) <= adesso + 86400000)
+      .sort((a, b) => parseDate(b) - parseDate(a));
+    const ordinate = [
+      ...recenti([...proprie, ...fonti].filter((n) => n.foto)),
+      ...recenti(fonti.filter((n) => !n.foto)).slice(0, 3).map((n) => ({ ...n, foto: "/news-segnaposto.jpg" })),
+    ]
       .filter((n) => {
         const k = n.titolo.trim().toLowerCase().slice(0, 60);
         if (visti.has(k)) return false;
@@ -996,7 +999,7 @@ function CaroselloNotizie() {
     const articoli = articoliSocietaData.articoli || [];
     const daArt = (a) => ({
       id: "art-" + a.id, titolo: a.titolo, testo: a.testo || "", estratto: (a.testo || "").slice(0, 160),
-      foto: a.foto || "/news-segnaposto.jpg", createdTime: a.data, fonte: a.societa, interna: true,
+      foto: fotoPropria(a.foto) || "/news-segnaposto.jpg", createdTime: a.data, fonte: a.societa, interna: true,
     });
     const scelta = (() => { try { return leggiMiaSquadra().replace(/^~/, ""); } catch (e) { return ""; } })();
     const parole = normSq(scelta).split(" ").filter((w) => w.length > 1 && !/^(volley|pallavolo|asd|a\.s\.d\.|ssd|sport|academy|team|club|srl|femminile|maschile)$/.test(w));
@@ -1343,7 +1346,9 @@ function HomePage({ latestNews = [] }) {
           <h2 className="evidenza-titolo">Squadre Umbre Top</h2>
           <div className="evidenza-grid">
             {["sir-perugia", "bartoccini", "tva"].map(id => {
-              const notizie = squadreTopData.news[id] || [];
+              // Solo notizie che parlano davvero della squadra (non della prossima avversaria)
+              const paroleSquadra = { "sir-perugia": ["sir", "perugia", "block devils"], bartoccini: ["bartoccini", "black angels"], tva: ["terni"] }[id] || [];
+              const notizie = (squadreTopData.news[id] || []).filter((n) => !n.avversaria && paroleSquadra.some((w) => (n.title || "").toLowerCase().includes(w)));
               const ultima = notizie[0];
               const soggetto = (squadreTopData.soggetti || []).find(s => s.id === id);
               if (!ultima) return null;
@@ -1353,7 +1358,7 @@ function HomePage({ latestNews = [] }) {
               const titolo = m ? m[1] : ultima.title;
               const fonte = m ? m[2] : "";
               return (
-                <a key={id} href={ultima.link} target="_blank" rel="noreferrer" className="st-card">
+                <a key={id} href={ultima.url || ultima.link} target="_blank" rel="noreferrer" className="st-card">
                   <div className="st-card__testa">
                     <span className="st-card__sigla">{sigla}</span>
                     <span className="st-card__chi">
@@ -1394,8 +1399,8 @@ function FeaturedPost({ post, subscribed, onOpen }) {
 
   const content = (
     <>
-      {post.image && (
-        <img className="featured__image" src={post.image} alt="" loading="lazy" />
+      {fotoPropria(post.image) && (
+        <img className="featured__image" src={fotoPropria(post.image)} alt="" loading="lazy" />
       )}
       <div className="featured__body">
         <span className="featured__tag">In evidenza</span>
@@ -3064,7 +3069,7 @@ function DiretteLivePage() {
       <div className="dirette-hero">
         <div className="dirette-hero__pulse" />
         <div className="dirette-hero__content">
-          <span className="dirette-hero__live">🔴 LIVE</span>
+          <span className="dirette-hero__live">LIVE</span>
           <h2 className="dirette-hero__titolo">Dirette Live</h2>
           <p className="dirette-hero__sub">Segui le partite in diretta streaming dalle società umbre</p>
         </div>
@@ -3073,7 +3078,6 @@ function DiretteLivePage() {
       <section className="section">
         {dirette.length === 0 ? (
           <div className="dirette-empty">
-            <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>📺</div>
             <h3 className="dirette-empty__titolo">Nessuna diretta in corso</h3>
             <p className="dirette-empty__testo">
               Le dirette appaiono qui automaticamente quando una società trasmette una partita.
@@ -3088,7 +3092,7 @@ function DiretteLivePage() {
             {dirette.map((d, i) => (
               <div key={i} className="diretta-card">
                 <div className="diretta-card__header">
-                  <span className="diretta-card__live-badge">🔴 LIVE</span>
+                  <span className="diretta-card__live-badge">LIVE</span>
                   <span className="diretta-card__societa">{d.societa}</span>
                 </div>
                 <div className="diretta-card__partita">
@@ -3331,7 +3335,7 @@ function CoachCard({ coach }) {
       {coach.photo ? (
         <img className="coach-card__photo" src={coach.photo} alt={coach.name} />
       ) : (
-        <div className="coach-card__photo coach-card__photo--placeholder">🏐</div>
+        <div className="coach-card__photo coach-card__photo--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
       )}
       <div className="coach-card__body">
         <h3 className="coach-card__name">{coach.name}</h3>
@@ -3403,7 +3407,7 @@ function AllenatoriPage() {
               {coach.photo ? (
                 <img className="coach-detail__photo" src={coach.photo} alt={coach.name} />
               ) : (
-                <div className="coach-detail__photo coach-detail__photo--placeholder">🏐</div>
+                <div className="coach-detail__photo coach-detail__photo--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
               )}
               <div>
                 <h3 className="coach-detail__name">{coach.name}</h3>
@@ -3775,7 +3779,7 @@ Scrivi solo l'articolo, senza titolo e senza commenti aggiuntivi.`,
               onClick={elabora}
               disabled={loading || !input.trim()}
             >
-              {loading ? "Elaborazione in corso..." : "✍️ Elabora con AI"}
+              {loading ? "Elaborazione in corso..." : "Elabora con AI"}
             </button>
           </div>
 
@@ -4116,10 +4120,10 @@ function PillolePage() {
         {pillola && (
           <div className="pillola-card">
             <div className="pillola-card__header">
-              <span className="pillola-card__num">🟦 PALLAVOLLEYAMO – Pillola #{pillola.id}</span>
+              <span className="pillola-card__num">PALLAVOLLEYAMO – Pillola #{pillola.id}</span>
               <span className="pillola-card__badge"
                 style={{ background: colore + "22", color: colore, border: `1px solid ${colore}55` }}>
-                {pillola.emoji} {pillola.sezione} · {pillola.tema}
+                {pillola.sezione} · {pillola.tema}
               </span>
             </div>
             <div className="pillola-card__blocco">
@@ -5224,7 +5228,7 @@ function CampiPage() {
               {c.foto ? (
                 <img className="campi-item__foto" src={c.foto} alt={c.nome} loading="lazy" />
               ) : (
-                <div className="campi-item__foto campi-item__foto--placeholder">🏐</div>
+                <div className="campi-item__foto campi-item__foto--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
               )}
               <div className="campi-item__info">
                 <span className="campi-item__nome">{c.nome}</span>
@@ -5250,7 +5254,7 @@ function NotFoundPage() {
   return (
     <main>
       <section className="section" style={{ textAlign: "center", padding: "4rem 1rem" }}>
-        <div style={{ fontSize: "4rem", marginBottom: "1rem" }}>🏐</div>
+        <img src="/logo-pva.svg" alt="" style={{ width: "96px", marginBottom: "1rem" }} />
         <h2 style={{ fontFamily: "'Bebas Neue', sans-serif", fontSize: "3rem", color: "var(--gold)", letterSpacing: "0.06em", margin: "0 0 0.5rem" }}>
           Pagina non trovata
         </h2>
@@ -5497,7 +5501,7 @@ function ChiSiamoPage() {
             </p>
             <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap", marginTop: "1rem" }}>
               <a href="mailto:pallavolleyamo@libero.it" className="sponsor-cta" style={{ fontSize: "0.85rem" }}>
-                ✉️ Scrivici
+                Scrivici
               </a>
               <a href="https://www.facebook.com/profile.php?id=136699049531253" target="_blank" rel="noreferrer"
                 className="sponsor-cta" style={{ fontSize: "0.85rem", background: "#1877f2" }}>
@@ -6435,7 +6439,7 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
                   }}>{selected.categoria}</span>
                   <div style={{ lineHeight: 1.8, fontSize: "0.8rem" }}>
                     <div>{selected.citta} ({selected.provincia})</div>
-                    <div>🏟 {selected.palazzetto}</div>
+                    <div>Palazzetto: {selected.palazzetto}</div>
                     <div style={{ color: "var(--text-dim)" }}>{selected.indirizzo}</div>
                     <a href={selected.gmaps} target="_blank" rel="noreferrer"
                       style={{ color: "var(--gold)", fontSize: "0.75rem", marginTop: 6, display: "inline-block" }}>
@@ -6719,12 +6723,12 @@ function SquadreTopPage() {
   gap: "0.75rem",
   alignItems: "flex-start",
 }}>
-  {n.image && (
-    <img src={n.image} alt="" loading="lazy"
+  {fotoPropria(n.image) && (
+    <img src={fotoPropria(n.image)} alt="" loading="lazy"
       style={{ width: "80px", height: "60px", objectFit: "cover", borderRadius: "6px", flexShrink: 0 }} />
   )}
   <div style={{ flex: 1 }}>
-    <a href={n.link} target="_blank" rel="noreferrer"
+    <a href={n.url || n.link} target="_blank" rel="noreferrer"
       style={{ color: "var(--text)", textDecoration: "none", fontWeight: 600, fontSize: "0.88rem", lineHeight: 1.4, display: "block", marginBottom: "0.25rem" }}>
       {n.title}
     </a>
@@ -8115,7 +8119,7 @@ function CercaPage({ subscribed }) {
                 const mostra = anteprima && !/^Fonte:/i.test(anteprima);
                 return (
                   <a key={(p.id || p.permalink || "") + i} href={p.interno ? p.permalink : (subscribed ? p.permalink : "#/iscrizione")} target={!p.interno && subscribed ? "_blank" : undefined} rel="noopener noreferrer" onClick={p.interno ? (e) => { e.preventDefault(); navigateTo(p.permalink.replace(/^\//, "")); window.scrollTo(0, 0); } : undefined} style={{ ...box, flexWrap: "nowrap", alignItems: "flex-start", justifyContent: "flex-start" }}>
-                    {p.image ? <img src={p.image} alt="" loading="lazy" style={{ width: "96px", height: "72px", objectFit: "cover", borderRadius: "8px", flex: "0 0 auto" }} /> : <div style={{ width: "96px", height: "72px", borderRadius: "8px", background: "var(--border)", flex: "0 0 auto" }} />}
+                    {fotoPropria(p.image) ? <img src={fotoPropria(p.image)} alt="" loading="lazy" style={{ width: "96px", height: "72px", objectFit: "cover", borderRadius: "8px", flex: "0 0 auto" }} /> : <div style={{ width: "96px", height: "72px", borderRadius: "8px", background: "var(--border)", flex: "0 0 auto" }} />}
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: "0.7rem", color: "var(--gold)", fontWeight: 700, textTransform: "uppercase" }}>{p.source || p.fonte}{dataNews(p) ? " · " + new Date(dataNews(p)).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" }) : ""}</div>
                       <div style={{ fontWeight: 700, fontSize: "0.92rem", margin: "0.15rem 0" }} dangerouslySetInnerHTML={{ __html: p.title }} />
