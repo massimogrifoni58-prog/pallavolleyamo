@@ -5894,3 +5894,15 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
 .filtri-notizie .filter-btn {
   text-decoration: none;
 }
+
+/* Fascia "In un clic" in homepage */
+.in-un-clic { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin: 1rem 0 1.4rem; }
+.in-un-clic__voce { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.75rem 0.9rem; border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 10px; text-decoration: none; color: inherit; background: rgba(212,175,55,0.05); min-width: 0; }
+.in-un-clic__voce:hover { border-color: var(--gold); }
+.in-un-clic__titolo { font-weight: 700; font-size: 0.95rem; color: var(--gold); }
+.in-un-clic__testo { font-size: 0.78rem; color: var(--text-dim); line-height: 1.35; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+@media (max-width: 760px) { .in-un-clic { grid-template-columns: 1fr 1fr; margin: 0.8rem 16px 1.2rem; } }
+
+/* "Il weekend in sintesi": testo accorciato con "Leggi tutto" */
+.riepilogo-weekend__testo--corto { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.riepilogo-weekend__altro { background: none; border: none; padding: 0; margin: 0 0 0.7rem; color: var(--gold); font: inherit; font-size: 0.88rem; font-weight: 600; cursor: pointer; display: block; }

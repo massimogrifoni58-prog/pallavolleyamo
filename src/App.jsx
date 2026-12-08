@@ -35,7 +35,6 @@ import pallavoloUmbriaData from "../data/pallavolo-umbria.json";
 import calendarioRegionaliData from "../data/calendario_regionali.json";
 import riepilogoWeekendData from "../data/riepilogo_weekend.json";
 import squadraSettimanaData from "../data/squadra_settimana.json";
-import * as d3 from "d3";
 
 // Pulizia notizie esterne: solo notizie recenti, di pallavolo, senza doppioni.
 // Età massima in giorni per sezione: le notizie più vecchie non si mostrano.
@@ -77,7 +76,15 @@ const regionaliData = pulisciNews(regionaliRaw, "regionali");
 const terniData = pulisciNews(terniRaw, "terni");
 const perugiaData = pulisciNews(perugiaRaw, "perugia");
 const newsGeneraliData = pulisciNews(newsGeneraliRaw, "generali");
-import L from "leaflet";
+// Leaflet (la mappa) si scarica solo quando si apre la pagina Mappa
+let L = null;
+async function caricaLeaflet() {
+  if (!L) {
+    const [mod] = await Promise.all([import("leaflet"), import("leaflet/dist/leaflet.css")]);
+    L = mod.default || mod;
+  }
+  return L;
+}
 import societaData from "../data/societa.json";
 import puntoPvaData from "../data/punto_pva.json";
 import squadreIscritteData from "../data/squadre-iscritte.json";
@@ -184,7 +191,8 @@ function VaiA({ pagina }) {
 }
 
 function navigateTo(path) {
-  window.history.pushState({}, "", "/" + path);
+  window.history.pushState({}, "", "/" + (path === "home" ? "" : path));
+  window.scrollTo(0, 0);
   window.dispatchEvent(new PopStateEvent("popstate"));
 }
 
@@ -293,7 +301,7 @@ function PostCard({ post, subscribed, onClick }) {
 
   if (!subscribed && !onClick) {
     return (
-      <a className="card card--locked" href="#/iscrizione">
+      <a className="card card--locked" href="/iscrizione">
         {content}
       </a>
     );
@@ -378,7 +386,7 @@ function Ticker({ posts }) {
       <span className="ticker__label">VOLLEY UMBRIA</span>
       <a
         className="ticker__single"
-        href={post.interno ? "#/weekend-umbria" : (post.permalink || "#")}
+        href={post.interno ? "/weekend-umbria" : (post.permalink || "#")}
         target={esterno ? "_blank" : undefined}
         rel="noreferrer"
         style={{ opacity: visible ? 1 : 0, transition: "opacity 0.4s ease" }}
@@ -505,7 +513,7 @@ function NavDropdown({ label, items, subscribed, tre, conCodice }) {
                 <a
                   key={item.href}
                   className={"nav-dropdown__item nav-dropdown__item--ricco" + (item.evidenza ? " nav-dropdown__item--evidenza" : "") + (item.largo || item.evidenza ? " nav-dropdown__item--largo" : "")}
-                  href={locked ? "#/iscrizione" : item.href}
+                  href={locked ? "/iscrizione" : item.href}
                   onClick={() => setOpen(false)}
                   style={locked ? { opacity: 0.65 } : {}}
                 >
@@ -521,7 +529,7 @@ function NavDropdown({ label, items, subscribed, tre, conCodice }) {
               <a
                 key={item.href}
                 className="nav-dropdown__item"
-                href={locked ? "#/iscrizione" : item.href}
+                href={locked ? "/iscrizione" : item.href}
                 onClick={() => setOpen(false)}
                 style={locked ? { opacity: 0.6 } : {}}
               >
@@ -642,7 +650,7 @@ function LiveClock() {
   return (
     <div className="live-clock">
       <span className="live-clock__data">{data} · {ora}</span>
-      <span className="live-clock__data" title="Durata visita">⏱ {mm}:{ss}</span>
+      <span className="live-clock__data" title="Durata visita">{mm}:{ss}</span>
     </div>
   );
 }
@@ -655,17 +663,17 @@ function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
         <MeteoWidget />
         <LiveClock />
         <div className="masthead__topbar-links">
-          <a href="#/chi-siamo" className="masthead__topbar-link">Chi Siamo</a>
-          <a href="#/iscrizione" className="masthead__topbar-link masthead__topbar-link--accent">Iscriviti Gratis</a>
+          <a href="/chi-siamo" className="masthead__topbar-link">Chi Siamo</a>
+          <a href="/iscrizione" className="masthead__topbar-link masthead__topbar-link--accent">Iscriviti Gratis</a>
           <div className="masthead__riservata">
             <NavDropdown
               label="Riservata"
               conCodice
               subscribed={subscribed}
               items={[
-                { href: "#/modera", label: "Post da approvare", sub: "I post delle società da pubblicare sul sito" },
-                { href: "#/post-facebook", label: "Post del weekend", sub: "Testo e grafica pronti per Facebook" },
-                { href: "#/archivio-riservato", label: "Archivio riservato", sub: "L'archivio protetto da password" },
+                { href: "/modera", label: "Post da approvare", sub: "I post delle società da pubblicare sul sito" },
+                { href: "/post-facebook", label: "Post del weekend", sub: "Testo e grafica pronti per Facebook" },
+                { href: "/archivio-riservato", label: "Archivio riservato", sub: "L'archivio protetto da password" },
               ]}
             />
           </div>
@@ -674,7 +682,7 @@ function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
           </button>
         </div>
       </div>
-      <a href="#/" className="masthead__title-link">
+      <a href="/" className="masthead__title-link">
         <h1 className="masthead__title">
           PALLA<span>VOLLEY</span>AMO
         </h1>
@@ -690,57 +698,57 @@ function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
         >
           <span>{menuOpen ? "CHIUDI" : "MENU"}</span>
         </button>
-        <a href="#/cerca" className="cerca-btn cerca-btn--mobile">Cerca</a>
+        <a href="/cerca" className="cerca-btn cerca-btn--mobile">Cerca</a>
       </div>
       <nav className={`nav-bar ${menuOpen ? "nav-bar--open" : ""}`}>
-        <a href="#/mia-squadra" className="nav-btn nav-btn--diretto nav-btn--evidenza" onClick={() => setMenuOpen(false)}>La mia squadra</a>
+        <a href="/mia-squadra" className="nav-btn nav-btn--diretto nav-btn--evidenza" onClick={() => setMenuOpen(false)}>La mia squadra</a>
         <NavDropdown
           label="La settimana"
           subscribed={subscribed}
           items={[
-            { href: "#/pallavolo-umbria", label: "La Settimana Volley", sub: "Il commento della settimana sul volley umbro" },
-            { href: "#/weekend-umbria", label: "Il weekend", sub: "Le partite di venerdì, sabato e domenica" },
-            { href: "#/il-punto", label: "Il Punto di PallaVolleyAmo", sub: "I commenti della redazione sulle notizie" },
+            { href: "/pallavolo-umbria", label: "La Settimana Volley", sub: "Il commento della settimana sul volley umbro" },
+            { href: "/weekend-umbria", label: "Il weekend", sub: "Le partite di venerdì, sabato e domenica" },
+            { href: "/il-punto", label: "Il Punto di PallaVolleyAmo", sub: "I commenti della redazione sulle notizie" },
           ]}
         />
-        <a href="#/notizie" className="nav-btn nav-btn--diretto" onClick={() => setMenuOpen(false)}>Notizie</a>
+        <a href="/notizie" className="nav-btn nav-btn--diretto" onClick={() => setMenuOpen(false)}>Notizie</a>
         <NavDropdown
           label="Campionati"
           tre
           subscribed={subscribed}
           items={[
-            { href: "#/risultati", label: "Risultati e calendario", sub: "Tutti i campionati umbri" },
-            { href: "#/classifica", label: "Classifiche", sub: "Le classifiche aggiornate" },
-            { href: "#/squadre-iscritte", label: "Squadre iscritte", sub: "Chi partecipa ai campionati" },
-            { href: "#/headtohead", label: "Head to Head", sub: "Confronta due squadre" },
-            { href: "#/mappa", label: "Mappa volley", sub: "Società e palestre" },
-            { href: "#/dirette", label: "Dirette live", sub: (diretteData.dirette || []).length > 0 ? "Ci sono partite in corso!" : "Le partite in corso" },
+            { href: "/risultati", label: "Risultati e calendario", sub: "Tutti i campionati umbri" },
+            { href: "/classifica", label: "Classifiche", sub: "Le classifiche aggiornate" },
+            { href: "/squadre-iscritte", label: "Squadre iscritte", sub: "Chi partecipa ai campionati" },
+            { href: "/headtohead", label: "Head to Head", sub: "Confronta due squadre" },
+            { href: "/mappa", label: "Mappa volley", sub: "Società e palestre" },
+            { href: "/dirette", label: "Dirette live", sub: (diretteData.dirette || []).length > 0 ? "Ci sono partite in corso!" : "Le partite in corso" },
           ]}
         />
         <NavDropdown
           label="Palestra"
           subscribed={subscribed}
           items={[
-            { href: "#/allenatore-virtuale", label: "Allenatore virtuale", sub: "Fai una domanda, trovi la risposta", evidenza: true },
-            { href: "#/fondamentali", label: "Tecnica", sub: "Fondamentali e gesti tecnici" },
-            { href: "#/preparazione-fisica", label: "Fisica", sub: "Preparazione atletica" },
-            { href: "#/mental-coach", label: "Mente", sub: "Mental coach e concentrazione" },
-            { href: "#/schede", label: "Schede allenamento", sub: "Esercizi pronti da usare" },
-            { href: "#/palestra", label: "Tutta la palestra", sub: "Allenatori umbri, Velasco, glossario e gioco", largo: true },
+            { href: "/allenatore-virtuale", label: "Allenatore virtuale", sub: "Fai una domanda, trovi la risposta", evidenza: true },
+            { href: "/fondamentali", label: "Tecnica", sub: "Fondamentali e gesti tecnici" },
+            { href: "/preparazione-fisica", label: "Fisica", sub: "Preparazione atletica" },
+            { href: "/mental-coach", label: "Mente", sub: "Mental coach e concentrazione" },
+            { href: "/schede", label: "Schede allenamento", sub: "Esercizi pronti da usare" },
+            { href: "/palestra", label: "Tutta la palestra", sub: "Allenatori umbri, Velasco, glossario e gioco", largo: true },
           ]}
         />
         <NavDropdown
           label="Società e sponsor"
           subscribed={subscribed}
           items={[
-            { href: "#/per-le-societa", label: "Per le società", sub: "Cosa trovi sul sito e come partecipare", evidenza: true },
-            { href: "#/rosa", label: "Invia Rosa", sub: "Manda la rosa della tua squadra" },
-            { href: "#/invia-articolo", label: "Invia il tuo articolo", sub: "Per le società: va dritto nelle notizie" },
+            { href: "/per-le-societa", label: "Per le società", sub: "Cosa trovi sul sito e come partecipare", evidenza: true },
+            { href: "/rosa", label: "Invia Rosa", sub: "Manda la rosa della tua squadra" },
+            { href: "/invia-articolo", label: "Invia il tuo articolo", sub: "Per le società: va dritto nelle notizie" },
             { href: "/hubvolley-demo/", label: "HubVolley: prova la demo", sub: "Il gestionale per la tua società" },
-            { href: "#/sponsor", label: "Diventa sponsor", sub: "Porta il tuo marchio nel volley umbro", largo: true },
+            { href: "/sponsor", label: "Diventa sponsor", sub: "Porta il tuo marchio nel volley umbro", largo: true },
           ]}
         />
-        <a href="#/cerca" className="cerca-btn cerca-btn--desktop">Cerca</a>
+        <a href="/cerca" className="cerca-btn cerca-btn--desktop">Cerca</a>
       </nav>
     </header>
   );
@@ -850,7 +858,7 @@ function BigMatchHome() {
   return (
     <div className="evidenza-box">
       <h2 className="evidenza-titolo">Il match da non perdere</h2>
-      <a href="#/mia-squadra" className="bm-card">
+      <a href="/mia-squadra" className="bm-card">
         <p className="bm-card__camp">{camp}</p>
         <div className="bm-card__squadre">
           <span className="bm-card__squadra">{tc(prossima.home)}</span>
@@ -872,7 +880,7 @@ function BigMatchHome() {
   );
 }
 
-// Invito a provare la demo di HubVolley (pagina esterna al sito, per questo link normale e non "#/")
+// Invito a provare la demo di HubVolley (pagina statica fuori dall'app: link con la barra finale, non intercettato)
 function BannerHubVolley({ compatto }) {
   if (compatto) {
     return (
@@ -1258,10 +1266,10 @@ function HomePage({ latestNews = [] }) {
         </svg>
 
       </div>     
+      <InUnClic ultimo={!inPausaEstiva ? risultatiCard[0] : null} tc={tcR} />
       <CaroselloNotizie />
       <AvvisoApp />
       <RiepilogoWeekendHome />
-      <MiaSquadraHome />
       <DirettaOggiHome />
       {(weekendHome.mostra.length > 0 || (!inPausaEstiva && risultatiCard.length > 0)) && (
         <div className="home-duo">
@@ -1269,10 +1277,10 @@ function HomePage({ latestNews = [] }) {
             <section className="home-lista">
               <div className="home-lista__testa">
                 <h2 className="home-lista__titolo">{weekendHome.titolo}</h2>
-                <a href="#/weekend-umbria" className="home-lista__link">Tutte le {weekendHome.totale} partite →</a>
+                <a href="/weekend-umbria" className="home-lista__link">Tutte le {weekendHome.totale} partite →</a>
               </div>
               {weekendHome.mostra.map((p) => (
-                <a key={p.id} href="#/weekend-umbria" className="home-lista__riga">
+                <a key={p.id} href="/weekend-umbria" className="home-lista__riga">
                   <span className="home-lista__meta">
                     {weekendHome.breve(p).g} {weekendHome.breve(p).n} {weekendHome.breve(p).m}{p.ora ? " · " + p.ora : ""} · {(p.campionato || "").replace(/ Girone.*$/, "")}
                   </span>
@@ -1285,12 +1293,12 @@ function HomePage({ latestNews = [] }) {
             <section className="home-lista">
               <div className="home-lista__testa">
                 <h2 className="home-lista__titolo">Ultimi risultati</h2>
-                <a href="#/risultati" className="home-lista__link">Tutti i risultati →</a>
+                <a href="/risultati" className="home-lista__link">Tutti i risultati →</a>
               </div>
               {risultatiCard.slice(0, 4).map((m) => {
                 const [sc, so] = (m.score || "0-0").split("-").map((n) => parseInt(n, 10) || 0);
                 return (
-                  <a key={m.id} href="#/risultati" className="home-lista__riga">
+                  <a key={m.id} href="/risultati" className="home-lista__riga">
                     <span className="home-lista__meta">{(m.competition || "").replace(/ Girone.*$/, "")}</span>
                     <span className="home-lista__risultato">
                       <span className={sc > so ? "home-lista__vince" : ""}>{tcR(m.home)}</span>
@@ -1310,7 +1318,7 @@ function HomePage({ latestNews = [] }) {
       {pallavoloUmbriaData && pallavoloUmbriaData.titolo && (
         <div className="evidenza-box">
           <h2 className="evidenza-titolo">La Settimana Volley</h2>
-          <a href="#/pallavolo-umbria" className="sv-card">
+          <a href="/pallavolo-umbria" className="sv-card">
             <div className="sv-card__testa">
               <span className="sv-card__nastro">Questa settimana</span>
               <span className="sv-card__data">{pallavoloUmbriaData.settimana}</span>
@@ -1381,7 +1389,7 @@ function HomePage({ latestNews = [] }) {
             <div className="fine-schede__titolo">Iscriviti gratis</div>
             <div className="fine-schede__testo">Leggi tutte le notizie senza limiti.</div>
           </div>
-          <a href="#/iscrizione" className="fine-schede__btn">Iscriviti ora →</a>
+          <a href="/iscrizione" className="fine-schede__btn">Iscriviti ora →</a>
         </div>
         <div className="fine-schede__nera">
           <div className="fine-schede__mini">Seguici</div>
@@ -1438,7 +1446,7 @@ function FeaturedPost({ post, subscribed, onOpen }) {
 
   if (!subscribed) {
     return (
-      <a className="featured card--locked" href="#/iscrizione">
+      <a className="featured card--locked" href="/iscrizione">
         {content}
       </a>
     );
@@ -1640,7 +1648,7 @@ function PalloniPage() {
               const nonRaggiunto = n > sbloccato;
               return (
                 <button key={n} className={"pb-liv" + (n === livello ? " pb-liv--sel" : "") + (chiuso || nonRaggiunto ? " pb-liv--chiuso" : "")}
-                  onClick={() => { if (chiuso) { window.location.href = "#/iscrizione"; return; } if (!nonRaggiunto) avvia(n); }}>
+                  onClick={() => { if (chiuso) { window.location.href = "/iscrizione"; return; } if (!nonRaggiunto) avvia(n); }}>
                   {n + 1}
                 </button>
               );
@@ -1672,7 +1680,7 @@ function PalloniPage() {
                     ) : subscribed ? (
                       <button className="qz-btn" onClick={() => avvia(livello + 1)}>Livello {livello + 2}</button>
                     ) : (
-                      <><p className="pl-velo__testo">Per i livelli successivi serve l'iscrizione, gratuita.</p><a className="qz-btn" href="#/iscrizione" style={{ textDecoration: "none" }}>Iscriviti e continua</a></>
+                      <><p className="pl-velo__testo">Per i livelli successivi serve l'iscrizione, gratuita.</p><a className="qz-btn" href="/iscrizione" style={{ textDecoration: "none" }}>Iscriviti e continua</a></>
                     )}
                     <a className="qz-link" href={"https://wa.me/?text=" + encodeURIComponent("Ho superato il livello " + (livello + 1) + " di Palloni in ordine con " + squadra + ". Riesci a battermi? https://www.pallavolleyamo.it/palloni")} target="_blank" rel="noreferrer">Sfida un amico su WhatsApp</a>
                   </>
@@ -1880,18 +1888,18 @@ const AV_SINONIMI = {
 };
 const AV_ALIAS = { murare: "muro", murata: "muro", muri: "muro", schiacciare: "schiacciata attacco", battere: "battuta", servire: "battuta", ricevere: "ricezione", palleggiare: "palleggio", alzare: "alzata palleggio", difendere: "difesa", attaccare: "attacco schiacciata", muratore: "muro" };
 const AV_PAGINE = [
-  { re: /risultat|punteggi|ultima partita|com'e andata|come e andata/, label: "Risultati", sub: "Tutti i campionati umbri", href: "#/risultati", solo: true },
-  { re: /classific/, label: "Classifiche", sub: "Tutti i campionati", href: "#/classifica", solo: true },
-  { re: /quando gioca|prossima partita|calendario|orari|weekend|domenica|sabato/, label: "La mia squadra", sub: "Partite e orari della tua squadra", href: "#/mia-squadra", solo: true },
-  { re: /weekend|fine settimana|venerdi|sabato|domenica/, label: "Il weekend in Umbria", sub: "Le partite di venerdì, sabato e domenica", href: "#/weekend-umbria" },
-  { re: /cerco.*allenatore|trovare.*allenatore|allenatore per|tecnico/, label: "Allenatori umbri", sub: "Storie e notizie dei tecnici umbri", href: "#/allenatori2" },
-  { re: /palestra|dove giocare|campo|palazzetto|societa|dove si gioca/, label: "Mappa volley", sub: "Società e palestre", href: "#/mappa" },
-  { re: /battut|batter|servizio|servire|ricezion|ricevere|palleggi|alzat|alzare|schiacc|attacc|mur[oa]|difes|difender|fondament|tecnic|bagher/, label: "Tecnica", sub: "Fondamentali e gesti tecnici", href: "#/fondamentali" },
-  { re: /fisic|preparazion|atletic|forza|salto|stretching|riscald|infortun|caviglia|spalla|ginocchio/, label: "Preparazione fisica", sub: "Prevenzione e allenamento atletico", href: "#/preparazione-fisica" },
-  { re: /mental|ansia|paura|concentraz|testa|pressione|fiducia|errore|sbagli/, label: "Mental Coach", sub: "Le situazioni e le risposte sulla testa", href: "#/mental-coach" },
-  { re: /iscri|registr|account/, label: "Iscrizione", sub: "Iscriviti gratis al sito", href: "#/iscrizione" },
-  { re: /notizi|news|ultime/, label: "Notizie", sub: "Le ultime dal volley umbro", href: "#/regionali" },
-  { re: /rosa|inviare.*nomi|atlete della squadra/, label: "Invia Rosa", sub: "Manda la rosa della tua squadra", href: "#/rosa" },
+  { re: /risultat|punteggi|ultima partita|com'e andata|come e andata/, label: "Risultati", sub: "Tutti i campionati umbri", href: "/risultati", solo: true },
+  { re: /classific/, label: "Classifiche", sub: "Tutti i campionati", href: "/classifica", solo: true },
+  { re: /quando gioca|prossima partita|calendario|orari|weekend|domenica|sabato/, label: "La mia squadra", sub: "Partite e orari della tua squadra", href: "/mia-squadra", solo: true },
+  { re: /weekend|fine settimana|venerdi|sabato|domenica/, label: "Il weekend in Umbria", sub: "Le partite di venerdì, sabato e domenica", href: "/weekend-umbria" },
+  { re: /cerco.*allenatore|trovare.*allenatore|allenatore per|tecnico/, label: "Allenatori umbri", sub: "Storie e notizie dei tecnici umbri", href: "/allenatori2" },
+  { re: /palestra|dove giocare|campo|palazzetto|societa|dove si gioca/, label: "Mappa volley", sub: "Società e palestre", href: "/mappa" },
+  { re: /battut|batter|servizio|servire|ricezion|ricevere|palleggi|alzat|alzare|schiacc|attacc|mur[oa]|difes|difender|fondament|tecnic|bagher/, label: "Tecnica", sub: "Fondamentali e gesti tecnici", href: "/fondamentali" },
+  { re: /fisic|preparazion|atletic|forza|salto|stretching|riscald|infortun|caviglia|spalla|ginocchio/, label: "Preparazione fisica", sub: "Prevenzione e allenamento atletico", href: "/preparazione-fisica" },
+  { re: /mental|ansia|paura|concentraz|testa|pressione|fiducia|errore|sbagli/, label: "Mental Coach", sub: "Le situazioni e le risposte sulla testa", href: "/mental-coach" },
+  { re: /iscri|registr|account/, label: "Iscrizione", sub: "Iscriviti gratis al sito", href: "/iscrizione" },
+  { re: /notizi|news|ultime/, label: "Notizie", sub: "Le ultime dal volley umbro", href: "/regionali" },
+  { re: /rosa|inviare.*nomi|atlete della squadra/, label: "Invia Rosa", sub: "Manda la rosa della tua squadra", href: "/rosa" },
 ];
 const AV_ESEMPI = [
   "Ho ansia prima della partita",
@@ -1920,11 +1928,11 @@ function AllenatoreVirtualePage() {
     (mentalCoachData.situazioni || []).forEach((x) => d.push({ tipo: "mental", titolo: x.domanda, corpo: x.risposta, extra: x.prova, cat: x.categoria, tt: avToken(x.domanda + " " + x.categoria), bt: avToken(x.risposta + " " + x.prova) }));
     (glossarioData.glossario || []).forEach((x) => d.push({ tipo: "glossario", titolo: x.termine, corpo: x.definizione, cat: x.categoria, tt: avToken(x.termine), bt: avToken(x.definizione + " " + x.categoria) }));
     FONDAMENTALI_DATI.forEach((f) => {
-      d.push({ tipo: "tecnica", titolo: f.nome, corpo: f.descrizione, cat: "Tecnica", link: "#/fondamentali", tt: avToken(f.nome + " " + f.tagline), bt: avToken(f.descrizione) });
-      (f.tipi || []).forEach((t) => d.push({ tipo: "tecnica", titolo: f.nome + ": " + t.nome, corpo: t.desc, cat: "Tecnica", link: "#/fondamentali", tt: avToken(f.nome + " " + t.nome), bt: avToken(t.desc) }));
-      (f.esercizi || []).forEach((t) => d.push({ tipo: "tecnica", titolo: f.nome + ", esercizio: " + t.titolo, corpo: t.desc, cat: "Tecnica", link: "#/fondamentali", tt: avToken(f.nome + " " + t.titolo + " esercizio"), bt: avToken(t.desc) }));
+      d.push({ tipo: "tecnica", titolo: f.nome, corpo: f.descrizione, cat: "Tecnica", link: "/fondamentali", tt: avToken(f.nome + " " + f.tagline), bt: avToken(f.descrizione) });
+      (f.tipi || []).forEach((t) => d.push({ tipo: "tecnica", titolo: f.nome + ": " + t.nome, corpo: t.desc, cat: "Tecnica", link: "/fondamentali", tt: avToken(f.nome + " " + t.nome), bt: avToken(t.desc) }));
+      (f.esercizi || []).forEach((t) => d.push({ tipo: "tecnica", titolo: f.nome + ", esercizio: " + t.titolo, corpo: t.desc, cat: "Tecnica", link: "/fondamentali", tt: avToken(f.nome + " " + t.titolo + " esercizio"), bt: avToken(t.desc) }));
     });
-    (preparazioneFisicaData.sezioni || []).forEach((x) => d.push({ tipo: "fisica", titolo: x.titolo, corpo: x.intro, cat: "Preparazione fisica", link: "#/preparazione-fisica", tt: avToken(x.titolo + " preparazione fisica"), bt: avToken(x.intro) }));
+    (preparazioneFisicaData.sezioni || []).forEach((x) => d.push({ tipo: "fisica", titolo: x.titolo, corpo: x.intro, cat: "Preparazione fisica", link: "/preparazione-fisica", tt: avToken(x.titolo + " preparazione fisica"), bt: avToken(x.intro) }));
     [pilloleData, pilloleEserciziData, pilloleMentaleData].forEach((src) => (src.pillole || []).forEach((x) => d.push({ tipo: "pillola", titolo: x.tema, corpo: x.consiglio, extra: x.in_palestra, cat: x.sezione, tt: avToken(x.tema + " " + x.sezione), bt: avToken(x.consiglio + " " + (x.in_palestra || "")) })));
     return d;
   }, []);
@@ -2000,9 +2008,9 @@ function AllenatoreVirtualePage() {
             <div className="mc-box">
               <p className="mc-sub">Non ho trovato una risposta precisa. Prova con poche parole chiave, per esempio "battuta", "ansia", "panchina" o "rotazione". Oppure guarda:</p>
               <div className="av-link-riga">
-                <a className="av-link" href="#/mental-coach">Mental Coach</a>
-                <a className="av-link" href="#/glossario">Glossario</a>
-                <a className="av-link" href="#/fondamentali">Tecnica</a>
+                <a className="av-link" href="/mental-coach">Mental Coach</a>
+                <a className="av-link" href="/glossario">Glossario</a>
+                <a className="av-link" href="/fondamentali">Tecnica</a>
               </div>
             </div>
           )}
@@ -2539,7 +2547,7 @@ function RosaPage() {
             />
             <span>
               Accetto il trattamento dei dati secondo la{" "}
-              <a href="#/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
+              <a href="/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
             </span>
           </label>
           <button className="form-btn" onClick={handleSubmit} disabled={status === "sending" || !consensoRosa}>
@@ -2554,12 +2562,12 @@ function RosaPage() {
      
 function PerLeSocietaPage() {
   const blocchi = [
-    { t: "Le vostre squadre sul sito", d: "Calendario, risultati e classifica di ogni vostra squadra, aggiornati in automatico dai dati FIPAV. Dopo ogni partita giocata compare anche una breve cronaca.", l: "#/squadre-iscritte", ll: "Guarda le squadre iscritte" },
-    { t: "Le vostre notizie", d: "Un articolo, un risultato, un evento della società: scrivilo e lo pubblichiamo nella Bacheca. Serve l'iscrizione gratuita al sito.", l: "#/invia-articolo", ll: "Invia il tuo articolo" },
-    { t: "La rosa della squadra", d: "Mandaci i nomi delle vostre atlete e atleti: servono per presentare le squadre e per le iniziative del portale.", l: "#/rosa", ll: "Invia la rosa" },
-    { t: "Squadra della Settimana", d: "Ogni settimana il sito sceglie, dai risultati FIPAV, la squadra umbra da applaudire, con la grafica pronta da condividere sui social.", l: "#/squadra-settimana", ll: "Vai alla pagina" },
-    { t: "La partita sul telefono", d: "Allenatori, atlete e genitori scelgono la loro squadra e si abbonano al calendario: le partite arrivano sul telefono e si aggiornano da sole, anche se cambia un orario.", l: "#/mia-squadra", ll: "Prova La mia squadra" },
-    { t: "Sulla mappa", d: "Le società e le palestre dell'Umbria sulla Mappa volley, per farsi trovare da chi cerca una squadra vicino a casa.", l: "#/mappa", ll: "Apri la mappa" },
+    { t: "Le vostre squadre sul sito", d: "Calendario, risultati e classifica di ogni vostra squadra, aggiornati in automatico dai dati FIPAV. Dopo ogni partita giocata compare anche una breve cronaca.", l: "/squadre-iscritte", ll: "Guarda le squadre iscritte" },
+    { t: "Le vostre notizie", d: "Un articolo, un risultato, un evento della società: scrivilo e lo pubblichiamo nella Bacheca. Serve l'iscrizione gratuita al sito.", l: "/invia-articolo", ll: "Invia il tuo articolo" },
+    { t: "La rosa della squadra", d: "Mandaci i nomi delle vostre atlete e atleti: servono per presentare le squadre e per le iniziative del portale.", l: "/rosa", ll: "Invia la rosa" },
+    { t: "Squadra della Settimana", d: "Ogni settimana il sito sceglie, dai risultati FIPAV, la squadra umbra da applaudire, con la grafica pronta da condividere sui social.", l: "/squadra-settimana", ll: "Vai alla pagina" },
+    { t: "La partita sul telefono", d: "Allenatori, atlete e genitori scelgono la loro squadra e si abbonano al calendario: le partite arrivano sul telefono e si aggiornano da sole, anche se cambia un orario.", l: "/mia-squadra", ll: "Prova La mia squadra" },
+    { t: "Sulla mappa", d: "Le società e le palestre dell'Umbria sulla Mappa volley, per farsi trovare da chi cerca una squadra vicino a casa.", l: "/mappa", ll: "Apri la mappa" },
   ];
   return (
     <main>
@@ -2584,7 +2592,7 @@ function PerLeSocietaPage() {
             Un orario, una palestra, il nome della squadra: scrivici a{" "}
             <a href="mailto:pallavolleyamo@libero.it" style={{ color: "var(--gold)" }}>pallavolleyamo@libero.it</a>{" "}
             e lo correggiamo. Per condividere la vostra squadra basta mandare ai tifosi il link a{" "}
-            <a href="#/mia-squadra" style={{ color: "var(--gold)" }}>La mia squadra</a>.
+            <a href="/mia-squadra" style={{ color: "var(--gold)" }}>La mia squadra</a>.
           </p>
         </div>
       </section>
@@ -2594,17 +2602,17 @@ function PerLeSocietaPage() {
 function TornaPalestra({ dove }) {
   return (
     <p style={{ margin: "0 0 0.8rem", fontSize: "0.82rem" }}>
-      <a href="#/palestra" style={{ color: "var(--gold)", textDecoration: "none" }}>← Palestra del volley</a>
+      <a href="/palestra" style={{ color: "var(--gold)", textDecoration: "none" }}>← Palestra del volley</a>
       {dove ? <span style={{ color: "var(--text-dim)" }}> · {dove}</span> : null}
     </p>
   );
 }
 function PalestraPage() {
   const parti = [
-    { href: "#/fondamentali", nome: "Tecnica", frase: "I sei fondamentali spiegati passo passo: battuta, ricezione, alzata, attacco, muro e difesa. Per ognuno trovi i tipi di gesto, gli esercizi e i consigli per migliorare.", per: "Per chi inizia e per chi vuole sistemare un gesto" },
-    { href: "#/preparazione-fisica", nome: "Fisico", frase: "Prevenzione degli infortuni, riscaldamento e stretching, muscoli del pallavolista, forza e recupero. Si cerca per argomento.", per: "Per atlete, atleti e preparatori" },
-    { href: "#/mental-coach", nome: "Mente", frase: "Gestire l'errore, restare concentrati, reggere la pressione dei punti decisivi e parlarsi bene in campo.", per: "Per giocatori, allenatori e genitori" },
-    { href: "#/schede", nome: "Schede allenamento", frase: "Esercizi già pronti da usare in palestra: allenamento tecnico, sedute tipo, side out, break point ed esercizi fisici. Si cerca anche per parola.", per: "Per gli allenatori che preparano la seduta" },
+    { href: "/fondamentali", nome: "Tecnica", frase: "I sei fondamentali spiegati passo passo: battuta, ricezione, alzata, attacco, muro e difesa. Per ognuno trovi i tipi di gesto, gli esercizi e i consigli per migliorare.", per: "Per chi inizia e per chi vuole sistemare un gesto" },
+    { href: "/preparazione-fisica", nome: "Fisico", frase: "Prevenzione degli infortuni, riscaldamento e stretching, muscoli del pallavolista, forza e recupero. Si cerca per argomento.", per: "Per atlete, atleti e preparatori" },
+    { href: "/mental-coach", nome: "Mente", frase: "Gestire l'errore, restare concentrati, reggere la pressione dei punti decisivi e parlarsi bene in campo.", per: "Per giocatori, allenatori e genitori" },
+    { href: "/schede", nome: "Schede allenamento", frase: "Esercizi già pronti da usare in palestra: allenamento tecnico, sedute tipo, side out, break point ed esercizi fisici. Si cerca anche per parola.", per: "Per gli allenatori che preparano la seduta" },
   ];
   const percorsi = [
     { chi: "Sono un'atleta o un atleta", testo: "Parti dalla Tecnica per il gesto che vuoi migliorare, poi guarda il Fisico per non farti male e la Mente per giocare con più calma." },
@@ -2631,11 +2639,11 @@ function PalestraPage() {
         <h3 style={{ fontSize: "1.1rem", color: "var(--gold)", margin: "0 0 0.7rem" }}>Altro nella palestra</h3>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.7rem", maxWidth: "860px", marginBottom: "2.2rem" }}>
           {[
-            { href: "#/allenatore-virtuale", nome: "Allenatore virtuale", frase: "Fai una domanda, trovi la risposta" },
-            { href: "#/allenatori2", nome: "Allenatori umbri", frase: "Storie e notizie dei tecnici umbri" },
-            { href: "#/velasco", nome: "Julio Velasco", frase: "Idee e lezioni del maestro" },
-            { href: "#/glossario", nome: "Glossario", frase: "I termini della pallavolo dalla A alla Z" },
-            { href: "#/palloni", nome: "Palloni in ordine", frase: "Il gioco: vinci contro il tempo" },
+            { href: "/allenatore-virtuale", nome: "Allenatore virtuale", frase: "Fai una domanda, trovi la risposta" },
+            { href: "/allenatori2", nome: "Allenatori umbri", frase: "Storie e notizie dei tecnici umbri" },
+            { href: "/velasco", nome: "Julio Velasco", frase: "Idee e lezioni del maestro" },
+            { href: "/glossario", nome: "Glossario", frase: "I termini della pallavolo dalla A alla Z" },
+            { href: "/palloni", nome: "Palloni in ordine", frase: "Il gioco: vinci contro il tempo" },
           ].map((x) => (
             <a key={x.href} href={x.href} className="card-pva">
               <div style={{ color: "var(--gold)", fontWeight: 700, fontSize: "1rem" }}>{x.nome}</div>
@@ -2829,7 +2837,7 @@ function FiltriNotizie({ attiva }) {
       {FILTRI_NOTIZIE.map((f) => (
         <a
           key={f.slug}
-          href={"#/" + f.slug}
+          href={"/" + f.slug}
           role="tab"
           aria-selected={f.slug === attiva}
           className={"filter-btn" + (f.slug === attiva ? " filter-btn--active" : "")}
@@ -3647,7 +3655,7 @@ function InviaArticoloPage({ subscribed }) {
         {!subscribed ? (
           <div className="commenti-locked" style={{ marginTop: "1rem" }}>
             <p>Per inviare un articolo devi essere iscritto al sito.</p>
-            <a href="#/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>Iscriviti ora →</a>
+            <a href="/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>Iscriviti ora →</a>
           </div>
         ) : status === "done" ? (
           <p className="state" style={{ color: "var(--gold)", marginTop: "1rem" }}>
@@ -3684,7 +3692,7 @@ function InviaArticoloPage({ subscribed }) {
               </div>
               <label style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.78rem", cursor: "pointer" }}>
                 <input type="checkbox" checked={consensoArt} onChange={(e) => setConsensoArt(e.target.checked)} required style={{ marginTop: "0.2rem" }} />
-                <span>Accetto il trattamento dei miei dati secondo la <a href="#/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a></span>
+                <span>Accetto il trattamento dei miei dati secondo la <a href="/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a></span>
               </label>
               <button type="submit" className="coach-ai-btn" style={{ alignSelf: "flex-start" }} disabled={status === "sending" || !consensoArt}>
                 {status === "sending" ? "Invio..." : "Invia articolo"}
@@ -5261,7 +5269,7 @@ function NotFoundPage() {
         <p style={{ color: "var(--text-dim)", marginBottom: "1.5rem" }}>
           La pagina che cerchi non esiste o è stata spostata.
         </p>
-        <a href="#/" className="sponsor-cta" style={{ fontSize: "0.9rem" }}>
+        <a href="/" className="sponsor-cta" style={{ fontSize: "0.9rem" }}>
           Torna alla homepage →
         </a>
       </section>
@@ -5650,7 +5658,7 @@ fetch("https://formspree.io/f/xjgnwrwd", {
             {!subscribed ? (
               <div className="commenti-locked">
                 <p>Per pubblicare un annuncio devi essere iscritto al sito.</p>
-                <a href="#/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>
+                <a href="/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>
                   Iscriviti ora →
                 </a>
               </div>
@@ -5690,7 +5698,7 @@ fetch("https://formspree.io/f/xjgnwrwd", {
                     />
                     <span>
                       Accetto il trattamento dei miei dati secondo la{" "}
-                      <a href="#/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
+                      <a href="/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
                     </span>
                   </label>
                   <button type="submit" className="coach-ai-btn" style={{ alignSelf: "flex-start" }}
@@ -5780,7 +5788,7 @@ function CommentiPage({ subscribed }) {
           {!subscribed ? (
             <div className="commenti-locked">
               <p>Per lasciare un commento devi essere iscritto al sito.</p>
-              <a href="#/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>
+              <a href="/iscrizione" className="sponsor-cta" style={{ fontSize: "0.85rem", padding: "0.5rem 1rem" }}>
                 Iscriviti ora →
               </a>
             </div>
@@ -5869,7 +5877,7 @@ function NostriSponsorPage() {
 
         <div className="sponsor-vuoi-wrap">
           <p className="sponsor-vuoi__testo">Vuoi comparire qui?</p>
-          <a href="#/sponsor" className="sponsor-cta">
+          <a href="/sponsor" className="sponsor-cta">
              Diventa sponsor
           </a>
         </div>
@@ -6061,8 +6069,8 @@ function IscrizionePage({ subscribed, subscribe, unsubscribe }) {
               ].filter(Boolean);
               return (
                 <div className="iscr-fatto__azioni">
-                  {ritorno && <a className="continua-iscr__btn" href={"#/" + ritorno}>{ritorno === "pallavolo-umbria" ? "Torna a La Settimana Volley" : "Torna alla pagina"}</a>}
-                  {vai.map(([h, t]) => <a key={h} className="iscr-fatto__link" href={"#/" + h}>{t} →</a>)}
+                  {ritorno && <a className="continua-iscr__btn" href={"/" + ritorno}>{ritorno === "pallavolo-umbria" ? "Torna a La Settimana Volley" : "Torna alla pagina"}</a>}
+                  {vai.map(([h, t]) => <a key={h} className="iscr-fatto__link" href={"/" + h}>{t} →</a>)}
                 </div>
               );
             })()}
@@ -6120,7 +6128,7 @@ function IscrizionePage({ subscribed, subscribe, unsubscribe }) {
                 />
                 <span>
                   Accetto il trattamento dei miei dati secondo la{" "}
-                  <a href="#/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
+                  <a href="/privacy" style={{ color: "var(--gold)" }}>Privacy Policy</a>
                 </span>
               </label>
               <label style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem", fontSize: "0.82rem", margin: "0 0 0.75rem", cursor: "pointer" }}>
@@ -6245,7 +6253,7 @@ function SidebarRight() {
   return (
     <aside className="sidebar sidebar--right">
       <div className="sidebar__box sidebar__box--pillola">
-        <a href="#/pillole" className="pillola-sidebar-link">
+        <a href="/pillole" className="pillola-sidebar-link">
           <span className="pillola-sidebar-link__pulse" />
           <span className="pillola-sidebar-link__content">
             <span className="pillola-sidebar-link__label">Pillola del Giorno</span>
@@ -6286,10 +6294,10 @@ function SidebarRight() {
         <p style={{ fontSize: "0.72rem", color: "var(--text-dim)", marginBottom: "0.75rem", lineHeight: "1.4" }}>
           Porta il tuo brand nel volley umbro
         </p>
-        <a href="#/nostri-sponsor" className="sponsor__cta sponsor__cta--outline" style={{ display: "block", textAlign: "center", marginBottom: "0.5rem" }}>
+        <a href="/nostri-sponsor" className="sponsor__cta sponsor__cta--outline" style={{ display: "block", textAlign: "center", marginBottom: "0.5rem" }}>
           I nostri Sponsor
         </a>
-        <a href="#/sponsor" className="sponsor__cta" style={{ display: "block", textAlign: "center" }}>
+        <a href="/sponsor" className="sponsor__cta" style={{ display: "block", textAlign: "center" }}>
           Diventa sponsor →
         </a>
       </div>
@@ -6302,6 +6310,7 @@ function MappaPage() {
   const markersRef = React.useRef([]);
   const [selected, setSelected] = React.useState(null);
   const [filtro, setFiltro] = React.useState("Tutti");
+  const [mappaPronta, setMappaPronta] = React.useState(false);
 
   const societa = societaData.societa || [];
 
@@ -6335,9 +6344,12 @@ function MappaPage() {
 
   // Inizializza la mappa una sola volta
   React.useEffect(() => {
-    if (!mapRef.current || mapInstanceRef.current) return;
+    let annullato = false;
+    let map = null;
+    caricaLeaflet().then(() => {
+    if (annullato || !mapRef.current || mapInstanceRef.current) return;
 
-    const map = L.map(mapRef.current, {
+    map = L.map(mapRef.current, {
       zoomControl: true,
       attributionControl: true,
     }).setView([42.95, 12.65], 10);
@@ -6349,8 +6361,11 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
     mapInstanceRef.current = map;
     setTimeout(() => map.invalidateSize(), 100);
+    setMappaPronta(true);
+    });
     return () => {
-      map.remove();
+      annullato = true;
+      if (map) map.remove();
       mapInstanceRef.current = null;
     };
   }, []);
@@ -6388,7 +6403,7 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       marker.bindTooltip(s.nome, { direction: "top", offset: [0, -10] });
       markersRef.current.push(marker);
     });
-  }, [filtro, selected, societaFiltrate.length]);
+  }, [filtro, selected, societaFiltrate.length, mappaPronta]);
 
   return (
     <main>
@@ -6473,13 +6488,13 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }
 function Footer() {
   const link = [
-    { label: "Chi Siamo", href: "#/chi-siamo" },
-    { label: "Iscriviti", href: "#/iscrizione" },
-    { label: "Mappa Volley", href: "#/mappa" },
-    { label: "Invia il tuo articolo", href: "#/invia-articolo" },
-    { label: "Per le società", href: "#/per-le-societa" },
+    { label: "Chi Siamo", href: "/chi-siamo" },
+    { label: "Iscriviti", href: "/iscrizione" },
+    { label: "Mappa Volley", href: "/mappa" },
+    { label: "Invia il tuo articolo", href: "/invia-articolo" },
+    { label: "Per le società", href: "/per-le-societa" },
     { label: "HubVolley (demo)", href: "/hubvolley-demo/" },
-    { label: "Privacy Policy", href: "#/privacy" },
+    { label: "Privacy Policy", href: "/privacy" },
   ];
   return (
     <footer className="sito-footer">
@@ -6568,7 +6583,7 @@ function Breadcrumb({ route }) {
       borderBottom: "1px solid var(--border)",
       background: "rgba(212,175,55,0.05)",
     }}>
-      <a href="#/" style={{ color: "var(--text-dim)", textDecoration: "none" }}
+      <a href="/" style={{ color: "var(--text-dim)", textDecoration: "none" }}
         onMouseOver={e => e.target.style.color = "var(--gold)"}
         onMouseOut={e => e.target.style.color = "var(--text-dim)"}>
         Home
@@ -6607,77 +6622,93 @@ function SquadraLogoPlaceholder({ nome }) {
   );
 }
 
+// Squadre iscritte: l'elenco viene dal calendario FIPAV (sempre aggiornato),
+// la palestra dall'elenco delle societa' (data/societa.json), quando c'e'.
+const CAMPIONATI_ISCRITTE = [
+  { id: "c-m", nome: "Serie C Maschile", re: /^Serie C Maschile/i },
+  { id: "c-f", nome: "Serie C Femminile", re: /^Serie C Femminile/i },
+  { id: "d-m", nome: "Serie D Maschile", re: /^Serie D Maschile/i },
+  { id: "d-f", nome: "Serie D Femminile", re: /^Serie D Femminile/i },
+  { id: "1d-f", nome: "Prima Divisione Femminile", re: /^1 Divisione Femminile/i },
+];
+const normIscr = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  .replace(/\b(a\.?\s?s\.?\s?d\.?|s\.?s\.?d\.?|asd|ssd|arl|srl)\b/g, " ")
+  .replace(/\b(green|blu|bianca|gialla|rossa|indaco)\d*\b|\d+$/g, " ")
+  .replace(/[^a-z0-9]+/g, " ").trim();
+function palestraDi(nome) {
+  const n = normIscr(nome);
+  let migliore = null;
+  for (const s of societaData.societa || []) {
+    const k = normIscr(s.nome);
+    if (!k || !s.palazzetto) continue;
+    if (n === k || n.startsWith(k + " ") || n.endsWith(" " + k) || n.includes(" " + k + " ")) {
+      if (!migliore || k.length > normIscr(migliore.nome).length) migliore = s;
+    }
+  }
+  return migliore;
+}
+function squadreIscritte() {
+  const gruppi = CAMPIONATI_ISCRITTE.map((c) => ({ ...c, gironi: [] }));
+  for (const lista of Object.values(calendarioRegionaliData.partite || {})) {
+    if (!lista.length) continue;
+    const camp = lista[0].campionato || "";
+    const g = gruppi.find((x) => x.re.test(camp));
+    if (!g) continue;
+    const nomi = [...new Set(lista.flatMap((p) => [p.casa, p.ospite]).filter(Boolean).map((x) => x.replace(/\s+/g, " ").trim()))];
+    const girone = (camp.match(/Girone\s+(\w+)/i) || [])[1];
+    g.gironi.push({ girone: girone && !/unico/i.test(girone) ? "Girone " + girone : "", squadre: nomi.sort((x, y) => x.localeCompare(y, "it")) });
+  }
+  gruppi.forEach((g) => g.gironi.sort((x, y) => x.girone.localeCompare(y.girone)));
+  return gruppi.filter((g) => g.gironi.length);
+}
+
 function SquadreIscrittePage() {
   const stagione = squadreIscritteData.stagione || "";
-  const maschile = squadreIscritteData.maschile || [];
-  const femminile = squadreIscritteData.femminile || [];
-  const [selCat, setSelCat] = useState("maschile");
-
-  const squadre = selCat === "maschile" ? maschile : femminile;
+  const gruppi = squadreIscritte();
+  const [selCat, setSelCat] = useState(gruppi[0]?.id || "");
+  const scelto = gruppi.find((g) => g.id === selCat) || gruppi[0];
 
   return (
     <main>
       <CampionatiHero titolo="Squadre Iscritte" />
       <section className="section">
-        <h2 className="feed-heading">Serie C {stagione ? `— Stagione ${stagione}` : ""}</h2>
+        <h2 className="feed-heading">Campionati regionali {stagione ? `— Stagione ${stagione}` : ""}</h2>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginBottom: "1.5rem" }}>
-          <button
-            className={`filter-btn ${selCat === "maschile" ? "filter-btn--active" : ""}`}
-            onClick={() => setSelCat("maschile")}
-          >
-            Serie C Maschile
-            <span style={{ fontSize: "0.72rem", opacity: 0.7, marginLeft: 4 }}>({maschile.length})</span>
-          </button>
-          <button
-            className={`filter-btn ${selCat === "femminile" ? "filter-btn--active" : ""}`}
-            onClick={() => setSelCat("femminile")}
-          >
-            Serie C Femminile
-            <span style={{ fontSize: "0.72rem", opacity: 0.7, marginLeft: 4 }}>({femminile.length})</span>
-          </button>
+          {gruppi.map((g) => (
+            <button key={g.id} className={`filter-btn ${scelto?.id === g.id ? "filter-btn--active" : ""}`} onClick={() => setSelCat(g.id)}>
+              {g.nome}
+              <span style={{ fontSize: "0.72rem", opacity: 0.7, marginLeft: 4 }}>({g.gironi.reduce((n, x) => n + x.squadre.length, 0)})</span>
+            </button>
+          ))}
         </div>
 
-        {squadre.length === 0 ? (
+        {!scelto ? (
           <p className="state">Elenco squadre non ancora disponibile.</p>
-        ) : (
-          <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.1rem" }}>
-            {squadre.map((sq, i) => {
-              const nome = typeof sq === "string" ? sq : sq.nome;
-              const palazzetto = typeof sq === "string" ? null : sq.palazzetto;
-              const indirizzo = typeof sq === "string" ? null : sq.indirizzo;
-              const logo = typeof sq === "string" ? null : sq.logo;
-              return (
-               <li key={i} style={{
-                 border: "1px solid var(--border)",
-                 borderRadius: "10px",
-                 padding: "0.5rem 1rem",
-                 display: "flex",
-                 alignItems: "center",
-                gap: "0.85rem",
-             }}>
-                  <span style={{ color: "var(--gold)", fontWeight: 700, fontSize: "0.75rem", width: "1.3rem", flexShrink: 0 }}>{i + 1}.</span>
-                  {logo && (
-                  <img src={logo} alt="" style={{ width: "48px", height: "48px", borderRadius: "50%", objectFit: "cover", flexShrink: 0 }} />
-                  )}
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontWeight: 600, fontSize: "0.9rem", lineHeight: 1.3 }}>{nome}</div>
-                    {(palazzetto || indirizzo) ? (
-                      <div style={{ fontSize: "0.72rem", color: "var(--text-dim)", marginTop: "0.15rem" }}>
-                        {palazzetto && <span>{palazzetto}</span>}
-                        {palazzetto && indirizzo && <span> — </span>}
-                        {indirizzo && <span>{indirizzo}</span>}
-                      </div>
-                    ) : (
-                      <div style={{ fontSize: "0.72rem", color: "var(--text-dim)", marginTop: "0.15rem", fontStyle: "italic" }}>
-                        Indirizzo palestra da confermare
-                      </div>
-                    )}
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+        ) : scelto.gironi.map((gir) => (
+          <div key={gir.girone || "unico"} style={{ marginBottom: "1.5rem" }}>
+            {gir.girone && <h3 style={{ fontSize: "0.85rem", color: "var(--gold)", textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 0.6rem" }}>{gir.girone}</h3>}
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.1rem" }}>
+              {gir.squadre.map((nome, i) => {
+                const soc = palestraDi(nome);
+                return (
+                  <li key={nome} style={{ border: "1px solid var(--border)", borderRadius: "10px", padding: "0.5rem 1rem", display: "flex", alignItems: "center", gap: "0.85rem" }}>
+                    <span style={{ color: "var(--gold)", fontWeight: 700, fontSize: "0.75rem", width: "1.3rem", flexShrink: 0 }}>{i + 1}.</span>
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <a href={"/mia-squadra?squadra=" + encodeURIComponent(nome)} style={{ fontWeight: 600, fontSize: "0.9rem", lineHeight: 1.3, color: "var(--text)", textDecoration: "none" }}>{nomeBello(nome)}</a>
+                      {soc && (
+                        <div style={{ fontSize: "0.72rem", color: "var(--text-dim)", marginTop: "0.15rem" }}>
+                          {soc.gmaps ? <a href={soc.gmaps} target="_blank" rel="noreferrer" style={{ color: "var(--text-dim)" }}>{soc.palazzetto}</a> : soc.palazzetto}
+                          {soc.indirizzo && <span> — {soc.indirizzo}</span>}
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
+        <p className="state" style={{ fontSize: "0.75rem" }}>Elenco preso dal calendario FIPAV Umbria. Tocca una squadra per le sue partite.</p>
       </section>
     </main>
   );
@@ -6773,7 +6804,7 @@ function BannerIscrizione({ onClose }) {
         </div>
       </div>
       <div style={{ display: "flex", gap: "0.6rem" }}>
-        <a href="#/iscrizione" onClick={onClose} style={{
+        <a href="/iscrizione" onClick={onClose} style={{
           background: "var(--gold)",
           color: "#000",
           padding: "0.5rem 1.2rem",
@@ -7616,6 +7647,7 @@ function MiaSquadraPage() {
 // Riquadro con il riepilogo del weekend: visibile solo nel giorno indicato in "data" e il giorno dopo (lunedì e martedì)
 function RiepilogoWeekendHome() {
   const r = riepilogoWeekendData || {};
+  const [tutto, setTutto] = useState(false);
   if (!r.titolo || !r.testo || !r.data) return null;
   const iso = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const inizio = new Date(r.data + "T12:00:00");
@@ -7626,8 +7658,11 @@ function RiepilogoWeekendHome() {
     <section className="riepilogo-weekend">
       <p className="riepilogo-weekend__kicker">{r.etichetta || "Il weekend in sintesi"}</p>
       <h2 className="riepilogo-weekend__titolo">{r.titolo}</h2>
-      <p className="riepilogo-weekend__testo">{r.testo}</p>
-      <a href="#/weekend-umbria" className="riepilogo-weekend__link">{r.link_testo || "Tutti i risultati del weekend →"}</a>
+      <p className={"riepilogo-weekend__testo" + (tutto ? "" : " riepilogo-weekend__testo--corto")}>{r.testo}</p>
+      {!tutto && r.testo.length > 280 && (
+        <button type="button" className="riepilogo-weekend__altro" onClick={() => setTutto(true)}>Leggi tutto</button>
+      )}
+      <a href="/weekend-umbria" className="riepilogo-weekend__link">{r.link_testo || "Tutti i risultati del weekend →"}</a>
     </section>
   );
 }
@@ -7644,7 +7679,7 @@ function DirettaOggiHome() {
   return (
     <section className="section">
       {lista.map((d, i) => (
-        <a key={i} href="#/dirette" style={{ display: "block", textDecoration: "none", color: "inherit", border: "2px solid #e0443e", borderRadius: "12px", padding: "0.9rem 1.1rem", background: "rgba(224,68,62,0.08)", marginBottom: "0.6rem" }}>
+        <a key={i} href="/dirette" style={{ display: "block", textDecoration: "none", color: "inherit", border: "2px solid #e0443e", borderRadius: "12px", padding: "0.9rem 1.1rem", background: "rgba(224,68,62,0.08)", marginBottom: "0.6rem" }}>
           <div style={{ fontSize: "0.72rem", color: "#ff6b66", textTransform: "uppercase", fontWeight: 800, letterSpacing: "0.05em" }}>Oggi in diretta · ore {d.oraInizio}</div>
           <div style={{ marginTop: "0.3rem", fontSize: "1.05rem", fontWeight: 700 }}>{d.casa} <span style={{ color: "var(--text-dim)", fontWeight: 400 }}>vs</span> {d.ospite}</div>
           <div style={{ marginTop: "0.2rem", fontSize: "0.8rem", color: "var(--text-dim)" }}>{d.categoria}</div>
@@ -7659,49 +7694,38 @@ function InvitoIscrizione({ testo }) {
   const { subscribed } = useSubscribed();
   if (subscribed) return null;
   return (
-    <a href="#/iscrizione" style={{ display: "block", textDecoration: "none", color: "inherit", marginTop: "0.7rem", border: "1px dashed var(--gold)", borderRadius: "10px", padding: "0.7rem 1rem", fontSize: "0.88rem" }}>
+    <a href="/iscrizione" style={{ display: "block", textDecoration: "none", color: "inherit", marginTop: "0.7rem", border: "1px dashed var(--gold)", borderRadius: "10px", padding: "0.7rem 1rem", fontSize: "0.88rem" }}>
       {testo} <strong style={{ color: "var(--gold)" }}>Iscriviti gratis in 10 secondi</strong>
     </a>
   );
 }
 
-function MiaSquadraHome() {
+// Fascia "In un clic" in cima alla homepage: risultati, classifiche, la tua squadra e notizie
+function InUnClic({ ultimo, tc }) {
   const nome = leggiMiaSquadra();
-  if (!nome) {
-    return (
-      <section className="section" style={{ textAlign: "center", marginTop: "1.4rem", marginBottom: "2rem" }}>
-        <a href="#/mia-squadra" className="filter-btn filter-btn--active" style={{ display: "inline-block", textDecoration: "none", fontSize: "0.95rem", padding: "0.65rem 1.4rem" }}>Scegli la tua squadra e segui le sue partite</a>
-      </section>
-    );
+  let squadra = "Scegli la tua squadra e segui le sue partite";
+  if (nome) {
+    const mie = tuttePartiteSquadre().filter((p) => squadraMia(p.casa, nome) || squadraMia(p.ospite, nome));
+    const prossima = mie.filter((p) => ancoraDaGiocare(p) && !inCorso(p)).sort((x, y) => (x.data + x.ora).localeCompare(y.data + y.ora))[0];
+    squadra = prossima
+      ? `${dataBreve(prossima.data)}${prossima.ora ? " ore " + prossima.ora : ""}: ${tc(prossima.casa)} – ${tc(prossima.ospite)}`
+      : nomeMostrato(nome) + ": nessuna partita in programma";
   }
-  // La prossima e l'ultima partita della squadra, qualunque sia la categoria; si scrive di quale categoria sono
-  const tutteMie = tuttePartiteSquadre().filter((p) => squadraMia(p.casa, nome) || squadraMia(p.ospite, nome));
-  const prossima = tutteMie.filter((p) => ancoraDaGiocare(p) && !inCorso(p)).sort((x, y) => (x.data + x.ora).localeCompare(y.data + y.ora))[0];
-  const ultima = tutteMie.filter((p) => p.ris && esitoPartita(p, nome)).sort((x, y) => (y.data + (y.ora || "")).localeCompare(x.data + (x.ora || "")))[0];
-  const esitoUltima = ultima ? esitoPartita(ultima, nome) : null;
-  const Cat = ({ p }) => <span style={{ fontSize: "0.7rem", fontWeight: 700, color: "var(--gold)", textTransform: "uppercase", letterSpacing: "0.03em", marginRight: "0.4rem" }}>{categoriaBreve(p.camp)}</span>;
+  const voci = [
+    { href: "/risultati", titolo: "Risultati", testo: ultimo ? `${tc(ultimo.home)} ${String(ultimo.score).replace("-", "–")} ${tc(ultimo.away)}` : "Tutti i campionati umbri" },
+    { href: "/classifica", titolo: "Classifiche", testo: "Serie C, D e giovanili" },
+    { href: "/mia-squadra", titolo: nome ? "La mia squadra" : "La tua squadra", testo: squadra },
+    { href: "/notizie", titolo: "Notizie", testo: "Umbria, Terni, Perugia e Italia" },
+  ];
   return (
-    <section className="section">
-      <a href="#/mia-squadra" style={{ display: "block", textDecoration: "none", color: "inherit", border: "2px solid var(--gold)", borderRadius: "12px", padding: "0.9rem 1.1rem", background: "rgba(212,175,55,0.07)" }}>
-        <div style={{ fontSize: "0.72rem", color: "var(--gold)", textTransform: "uppercase", fontWeight: 700 }}>La mia squadra · {nomeMostrato(nome)}</div>
-        {prossima ? (
-          <div style={{ marginTop: "0.3rem", fontSize: "0.92rem" }}>
-            <Cat p={prossima} />{prossima.casa} vs {prossima.ospite} — <strong>{dataBreve(prossima.data)}{prossima.ora ? ` ore ${prossima.ora}` : ""}</strong>
-          </div>
-        ) : (
-          <div style={{ marginTop: "0.3rem", fontSize: "0.85rem", color: "var(--text-dim)" }}>Nessuna partita in programma. Tocca per vedere i risultati.</div>
-        )}
-        {ultima && (
-          <div style={{ marginTop: "0.35rem", fontSize: "0.88rem" }}>
-            <Cat p={ultima} />
-            <span style={{ color: "var(--text-dim)" }}>Ultimo risultato ({dataBreve(ultima.data)}): </span>
-            {ultima.casa} <strong>{ultima.ris}</strong> {ultima.ospite} <ParzialiSet parziali={ultima.parziali} />
-            {esitoUltima && <span style={{ marginLeft: "0.4rem", fontWeight: 700, color: esitoUltima === "V" ? "#4caf50" : "#e57373" }}>{esitoUltima === "V" ? "Vinta" : "Persa"}</span>}
-          </div>
-        )}
-      </a>
-      <InvitoIscrizione testo="Segui la tua squadra e leggi tutte le notizie." />
-    </section>
+    <nav className="in-un-clic" aria-label="In un clic">
+      {voci.map((v) => (
+        <a key={v.href} href={v.href} className="in-un-clic__voce">
+          <span className="in-un-clic__titolo">{v.titolo}</span>
+          <span className="in-un-clic__testo">{v.testo}</span>
+        </a>
+      ))}
+    </nav>
   );
 }
 
@@ -7988,15 +8012,15 @@ function CercaPage({ subscribed }) {
   const trGloss = (glossarioData.glossario || []).filter((g) => ok(g.termine)).slice(0, 5);
   const qPag = (q || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
   const PAGINE_EXTRA = [
-    { re: /classific/, label: "Classifiche", sub: "Tutti i campionati", href: "#/classifica" },
-    { re: /dirett|live/, label: "Dirette live", sub: "Le partite in corso", href: "#/dirette" },
-    { re: /settimana volley|commento/, label: "La Settimana Volley", sub: "Il commento della settimana", href: "#/pallavolo-umbria" },
-    { re: /iscritt|partecip/, label: "Squadre iscritte", sub: "Chi partecipa ai campionati", href: "#/squadre-iscritte" },
-    { re: /head|confront|contro/, label: "Head to Head", sub: "Confronta due squadre", href: "#/headtohead" },
-    { re: /velasco/, label: "Julio Velasco", sub: "Idee e lezioni del maestro", href: "#/velasco" },
-    { re: /sched|eserciz/, label: "Schede Allenamento", sub: "Esercizi pronti da usare", href: "#/schede" },
+    { re: /classific/, label: "Classifiche", sub: "Tutti i campionati", href: "/classifica" },
+    { re: /dirett|live/, label: "Dirette live", sub: "Le partite in corso", href: "/dirette" },
+    { re: /settimana volley|commento/, label: "La Settimana Volley", sub: "Il commento della settimana", href: "/pallavolo-umbria" },
+    { re: /iscritt|partecip/, label: "Squadre iscritte", sub: "Chi partecipa ai campionati", href: "/squadre-iscritte" },
+    { re: /head|confront|contro/, label: "Head to Head", sub: "Confronta due squadre", href: "/headtohead" },
+    { re: /velasco/, label: "Julio Velasco", sub: "Idee e lezioni del maestro", href: "/velasco" },
+    { re: /sched|eserciz/, label: "Schede Allenamento", sub: "Esercizi pronti da usare", href: "/schede" },
     { re: /hubvolley|gestional/, label: "HubVolley", sub: "Il gestionale per la tua società", href: "/hubvolley-demo/" },
-    { re: /sponsor|pubblicit/, label: "Sponsor", sub: "Porta il tuo brand nel volley umbro", href: "#/sponsor" },
+    { re: /sponsor|pubblicit/, label: "Sponsor", sub: "Porta il tuo brand nel volley umbro", href: "/sponsor" },
   ];
   const trPagine = qPag.length >= 3
     ? [...PAGINE_EXTRA, ...AV_PAGINE].filter((pg, i, arr) => pg.re.test(qPag) && arr.findIndex((x) => x.href === pg.href) === i).slice(0, 4)
@@ -8086,7 +8110,7 @@ function CercaPage({ subscribed }) {
             <h3 style={titoloSez}>Società e palazzetti</h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
               {trSocieta.map((s) => (
-                <a key={s.id} href="#/mappa" style={box}>
+                <a key={s.id} href="/mappa" style={box}>
                   <div><div style={{ fontWeight: 700 }}>{s.nome}</div>
                     <div style={{ fontSize: "0.75rem", color: "var(--text-dim)" }}>{[s.citta, s.palazzetto].filter(Boolean).join(" · ")}</div></div>
                   <span style={{ color: "var(--gold)", fontSize: "0.8rem" }}>Mappa →</span>
@@ -8101,7 +8125,7 @@ function CercaPage({ subscribed }) {
             <h3 style={titoloSez}>Allenatori</h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
               {trAllenatori.map((c) => (
-                <a key={c.id} href="#/allenatori" style={box}>
+                <a key={c.id} href="/allenatori" style={box}>
                   <div><div style={{ fontWeight: 700 }}>{c.name}</div><div style={{ fontSize: "0.75rem", color: "var(--text-dim)" }}>{c.team}</div></div>
                   <span style={{ color: "var(--gold)", fontSize: "0.8rem" }}>Vai →</span>
                 </a>
@@ -8118,7 +8142,7 @@ function CercaPage({ subscribed }) {
                 const anteprima = (p.excerpt || "").replace(/<[^>]*>/g, "").trim();
                 const mostra = anteprima && !/^Fonte:/i.test(anteprima);
                 return (
-                  <a key={(p.id || p.permalink || "") + i} href={p.interno ? p.permalink : (subscribed ? p.permalink : "#/iscrizione")} target={!p.interno && subscribed ? "_blank" : undefined} rel="noopener noreferrer" onClick={p.interno ? (e) => { e.preventDefault(); navigateTo(p.permalink.replace(/^\//, "")); window.scrollTo(0, 0); } : undefined} style={{ ...box, flexWrap: "nowrap", alignItems: "flex-start", justifyContent: "flex-start" }}>
+                  <a key={(p.id || p.permalink || "") + i} href={p.interno ? p.permalink : (subscribed ? p.permalink : "/iscrizione")} target={!p.interno && subscribed ? "_blank" : undefined} rel="noopener noreferrer" onClick={p.interno ? (e) => { e.preventDefault(); navigateTo(p.permalink.replace(/^\//, "")); window.scrollTo(0, 0); } : undefined} style={{ ...box, flexWrap: "nowrap", alignItems: "flex-start", justifyContent: "flex-start" }}>
                     {fotoPropria(p.image) ? <img src={fotoPropria(p.image)} alt="" loading="lazy" style={{ width: "96px", height: "72px", objectFit: "cover", borderRadius: "8px", flex: "0 0 auto" }} /> : <div style={{ width: "96px", height: "72px", borderRadius: "8px", background: "var(--border)", flex: "0 0 auto" }} />}
                     <div style={{ minWidth: 0 }}>
                       <div style={{ fontSize: "0.7rem", color: "var(--gold)", fontWeight: 700, textTransform: "uppercase" }}>{p.source || p.fonte}{dataNews(p) ? " · " + new Date(dataNews(p)).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" }) : ""}</div>
@@ -8137,7 +8161,7 @@ function CercaPage({ subscribed }) {
             <h3 style={titoloSez}>Glossario</h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
               {trGloss.map((g) => (
-                <a key={g.termine} href="#/glossario" style={{ ...box, display: "block" }}>
+                <a key={g.termine} href="/glossario" style={{ ...box, display: "block" }}>
                   <div style={{ fontWeight: 700 }}>{g.termine}</div>
                   <div style={{ fontSize: "0.8rem", color: "var(--text-dim)" }}>{truncate(g.definizione, 140)}</div>
                 </a>
@@ -8472,7 +8496,7 @@ function ContinuaConIscrizione({ titolo, testo, ritorno }) {
       <div className="continua-iscr__box">
         <p className="continua-iscr__titolo">{titolo}</p>
         <p className="continua-iscr__testo">{testo}</p>
-        <a className="continua-iscr__btn" href="#/iscrizione"
+        <a className="continua-iscr__btn" href="/iscrizione"
           onClick={() => { try { sessionStorage.setItem("pva_dopo_iscrizione", ritorno || ""); } catch (e) {} }}>
           Iscriviti gratis e continua a leggere
         </a>
@@ -8750,6 +8774,12 @@ useEffect(() => {
     "mia-squadra": ["La mia squadra: partite e risultati | PallaVolleyAmo", "Scegli la tua squadra di pallavolo: prossime partite, risultati e calendario da salvare sul telefono."],
     "cerca": ["Cerca nel sito | PallaVolleyAmo", "Cerca squadre, società, allenatori, notizie e termini della pallavolo umbra."],
     "home": ["PallaVolleyAmo — Volley Umbria", "Il sito di riferimento per la pallavolo in Umbria: risultati, classifiche, notizie e campionati FIPAV aggiornati ogni giorno."],
+    "squadre-iscritte": ["Squadre iscritte ai campionati di pallavolo in Umbria | PallaVolleyAmo", "Le squadre iscritte ai campionati FIPAV Umbria di Serie C, Serie D e Prima Divisione, con le palestre dove giocano."],
+    "headtohead": ["Testa a testa tra squadre di pallavolo umbre | PallaVolleyAmo", "Confronta due squadre umbre: precedenti, risultati e classifica."],
+    "mental-coach": ["Mental coach per la pallavolo | PallaVolleyAmo", "Allenare la mente nella pallavolo: concentrazione, gestione della pressione e fiducia."],
+    "rosa": ["Invia la rosa della squadra | PallaVolleyAmo", "Le società umbre possono inviare la rosa delle loro squadre di pallavolo."],
+    "sponsor": ["Diventa sponsor di PallaVolleyAmo | PallaVolleyAmo", "Come sostenere PallaVolleyAmo, il portale della pallavolo umbra, e farsi vedere da squadre, atleti e famiglie."],
+    "iscrizione": ["Iscriviti gratis a PallaVolleyAmo | PallaVolleyAmo", "Iscriviti gratis: tutte le notizie della pallavolo umbra, La Settimana Volley completa e il calendario della tua squadra."],
     "il-punto": ["Il Punto di PallaVolleyAmo: i commenti sul volley umbro | PallaVolleyAmo", "I commenti della redazione di PallaVolleyAmo sulle notizie della pallavolo umbra e nazionale."],
     "pallavolo-umbria": ["La Settimana Volley — commenti e notizie | PallaVolleyAmo", "Il commento settimanale sulla pallavolo umbra: squadre, derby, campionati nazionali e regionali, con le partite da non perdere."],
     "regionali": ["Campionati regionali di pallavolo in Umbria | PallaVolleyAmo", "Serie C, Serie D e campionati giovanili FIPAV Umbria: calendari, risultati e classifiche aggiornati."],
@@ -8804,12 +8834,18 @@ useEffect(() => {
   link.setAttribute("href", route === "home" ? SITO + "/" : SITO + "/" + route);
 }, [route]);
 useEffect(() => {
+  // Link interni normali ("/risultati"): si cambia pagina senza ricaricare il sito.
+  // Le pagine statiche (/squadra/..., /s/..., /hubvolley-demo/) e i file si aprono normalmente.
   function handleClick(e) {
-    const link = e.target.closest('a[href^="#/"]');
-    if (!link) return;
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const link = e.target.closest("a[href]");
+    if (!link || (link.target && link.target !== "_self") || link.hasAttribute("download")) return;
+    let href = link.getAttribute("href");
+    if (href.startsWith("#/")) href = href.slice(1);
+    const m = href.match(/^\/([a-z0-9-]*)(\?[^#]*)?$/i);
+    if (!m) return;
     e.preventDefault();
-    const path = link.getAttribute("href").replace(/^#\/?/, "");
-    navigateTo(path || "home");
+    navigateTo((m[1] || "home") + (m[2] || ""));
   }
   document.addEventListener("click", handleClick);
   return () => document.removeEventListener("click", handleClick);
