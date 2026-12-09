@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:27:53.902474+00:00",
+  "generatedAt": "2026-12-09T18:40:32.811963+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -10613,20 +10613,20 @@
       "status": "in programma"
     },
     {
-      "id": "131658289",
-      "competition": "2 Divisione Femminile Girone D",
-      "giornata": "Giornata 6",
-      "home": "CASCIANELLI LORENA TUDER VOLLEI",
-      "away": "SANGEMINI COLLELUNA VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131658288",
       "competition": "2 Divisione Femminile Girone D",
       "giornata": "Giornata 6",
       "home": "PMU MARSCIANO BLU",
       "away": "NARNI SPORT ACADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131658289",
+      "competition": "2 Divisione Femminile Girone D",
+      "giornata": "Giornata 6",
+      "home": "CASCIANELLI LORENA TUDER VOLLEI",
+      "away": "SANGEMINI COLLELUNA VOLLEY",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -11374,8 +11374,8 @@
       "giornata": "Giornata 7",
       "home": "PALLAVOLO GUBBIO",
       "away": "CITTA DI CASTELLO PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131644072",
@@ -11383,8 +11383,8 @@
       "giornata": "Giornata 7",
       "home": "SCHOOL VOLLEY PERUGIA",
       "away": "UMBERTIDE-COLOMBELLA VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131644076",
@@ -13795,8 +13795,8 @@
       "giornata": "Giornata 9",
       "home": "FOLIGNO VOLLEY ASD",
       "away": "REBELS MARCONI MONINI ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131641232",
@@ -14866,8 +14866,8 @@
       "giornata": "Giornata 9",
       "home": "UMBRIA VOLLEY ACADEMY DERUTA 17",
       "away": "REVISIONANDO VITT CHIUSI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641547",
@@ -15856,8 +15856,8 @@
       "giornata": "Giornata 6",
       "home": "MARCONI MONINI-TERNI VA",
       "away": "SIR MERICAT ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131660221",
@@ -17656,8 +17656,8 @@
       "giornata": "Giornata 6",
       "home": "MARCONI MONINI PALLAVOLO",
       "away": "BOSICO GIOIELLERIE BARTOCCINI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131660641",
@@ -17903,20 +17903,20 @@
       "status": "in programma"
     },
     {
-      "id": "131664976",
-      "competition": "Under 14 Maschile Girone Unico",
-      "giornata": "Giornata 5",
-      "home": "CITTA DI CASTELLO PALLAVOLO",
-      "away": "STRIKE TEAM MONTELUCE U14M",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131664977",
       "competition": "Under 14 Maschile Girone Unico",
       "giornata": "Giornata 5",
       "home": "SIR MERICAT PERUGIA",
       "away": "V. NARNI S.A.",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131664976",
+      "competition": "Under 14 Maschile Girone Unico",
+      "giornata": "Giornata 5",
+      "home": "CITTA DI CASTELLO PALLAVOLO",
+      "away": "STRIKE TEAM MONTELUCE U14M",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -20104,8 +20104,8 @@
       "giornata": "Giornata 2",
       "home": "TRESTINA VOLLEY",
       "away": "PALLAVOLO CITTA' DI CASTELLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131672933",
@@ -20410,8 +20410,8 @@
       "giornata": "Giornata 4",
       "home": "MENCHETTI SCHOOL VOLLEY PERUGIA ROSSO",
       "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131672964",
@@ -20419,8 +20419,8 @@
       "giornata": "Giornata 4",
       "home": "SIRIO PALLAVOLO VERDE",
       "away": "TIBER VOLLEY BIANCA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131672965",
@@ -20680,8 +20680,8 @@
       "giornata": "Giornata 4",
       "home": "TECNO.MEC. SCHOOL VOLLEY PERUGIA AZZURRA",
       "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131672994",

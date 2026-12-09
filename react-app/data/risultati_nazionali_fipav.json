@@ -1,41 +1,17 @@
 {
-  "generatedAt": "2026-12-08T16:12:50.850371+00:00",
+  "generatedAt": "2026-12-09T18:41:31.185234+00:00",
   "matches": [
-    {
-      "id": "lva2-3202",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "ERRECI BUSTO ARSIZIO",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "03/10/2026 ore 17:00",
-      "dataIso": "2026-10-03",
-      "ora": "17:00",
-      "score": "3-1",
-      "status": "disputata"
-    },
     {
       "id": "fp3212",
       "competition": "Serie A2 Femminile Girone Unico",
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "PANBISCO' LEONESSA ALTAMURA",
-      "score": "3-0",
-      "status": "disputata",
+      "score": "da disputare",
+      "status": "in programma",
       "data": "11/10/2026 ore 17:00",
       "dataIso": "2026-10-11",
       "ora": "17:00"
-    },
-    {
-      "id": "lva2-3224",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "TENAGLIA ALTINO AVASTESE VOLLEY",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "14/10/2026 ore 20:30",
-      "dataIso": "2026-10-14",
-      "ora": "20:30",
-      "score": "0-3",
-      "status": "disputata"
     },
     {
       "id": "fp7802",
@@ -67,8 +43,8 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "NUVOLI' ALTAFRATTE PADOVA",
-      "score": "3-0",
-      "status": "disputata",
+      "score": "da disputare",
+      "status": "in programma",
       "data": "18/10/2026 ore 17:00",
       "dataIso": "2026-10-18",
       "ora": "17:00"
@@ -134,18 +110,6 @@
       "ora": "21:00"
     },
     {
-      "id": "lva2-3252",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "TRASPORTI BRESSAN OFFANENGO",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "01/11/2026 ore 17:00",
-      "dataIso": "2026-11-01",
-      "ora": "17:00",
-      "score": "0-3",
-      "status": "disputata"
-    },
-    {
       "id": "fp7826",
       "competition": "Serie B Girone E",
       "giornata": "Giornata",
@@ -182,18 +146,6 @@
       "ora": "21:00"
     },
     {
-      "id": "lva2-3262",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "CLAI IMOLA VOLLEY",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "08/11/2026 ore 17:00",
-      "dataIso": "2026-11-08",
-      "ora": "17:00",
-      "score": "0-3",
-      "status": "disputata"
-    },
-    {
       "id": "fp11234",
       "competition": "Serie B2 Girone G",
       "giornata": "Giornata",
@@ -223,23 +175,11 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "CLUB ITALIA",
-      "score": "3-1",
-      "status": "disputata",
+      "score": "da disputare",
+      "status": "in programma",
       "data": "15/11/2026 ore 17:00",
       "dataIso": "2026-11-15",
       "ora": "17:00"
-    },
-    {
-      "id": "lva2-3279",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "ITAS TRENTINO",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "18/11/2026 ore 20:30",
-      "dataIso": "2026-11-18",
-      "ora": "20:30",
-      "score": "1-3",
-      "status": "disputata"
     },
     {
       "id": "fp7841",
@@ -283,8 +223,8 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "OLIO PANTALEO VOLLEY FASANO",
-      "score": "3-1",
-      "status": "disputata",
+      "score": "da disputare",
+      "status": "in programma",
       "data": "22/11/2026 ore 17:00",
       "dataIso": "2026-11-22",
       "ora": "17:00"
@@ -307,8 +247,8 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "NARCONON VOLLEY MELENDUGNO",
-      "score": "3-1",
-      "status": "disputata",
+      "score": "da disputare",
+      "status": "in programma",
       "data": "28/11/2026 ore 20:30",
       "dataIso": "2026-11-28",
       "ora": "20:30"
@@ -360,18 +300,6 @@
       "data": "05/12/2026 ore 21:00",
       "dataIso": "2026-12-05",
       "ora": "21:00"
-    },
-    {
-      "id": "lva2-3308",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "WASH4GREEN MONVISO VOLLEY",
-      "away": "BARTOCCINI +ENERGIA PERUGIA",
-      "data": "06/12/2026 ore 17:00",
-      "dataIso": "2026-12-06",
-      "ora": "17:00",
-      "score": "3-0",
-      "status": "disputata"
     },
     {
       "id": "fp11260",
@@ -438,7 +366,7 @@
       "competition": "Serie A2 Femminile Girone Unico",
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
-      "away": "ROMA VOLLEY CLUB SSD ARL",
+      "away": "FERRARO SMI ROMA VOLLEY",
       "score": "da disputare",
       "status": "in programma",
       "data": "27/12/2026 ore 17:00",
