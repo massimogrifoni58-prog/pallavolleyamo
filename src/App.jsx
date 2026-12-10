@@ -913,7 +913,6 @@ function BannerHubVolley({ compatto }) {
   );
 }
 
-// Carosello in homepage: le 3 notizie umbre piu' recenti con foto, che scorrono da sole
 // Riquadro "Metti PallaVolleyAmo sul telefono": solo da telefono, chiudibile, mai se il sito e' gia' aperto come app
 function AvvisoApp() {
   const [visibile, setVisibile] = React.useState(false);
@@ -976,6 +975,7 @@ function AvvisoApp() {
   );
 }
 
+// Carosello in homepage: le 3 notizie umbre piu' recenti, che scorrono da sole
 function CaroselloNotizie() {
   const [indice, setIndice] = useState(0);
   const [pausa, setPausa] = useState(false);
@@ -993,24 +993,32 @@ function CaroselloNotizie() {
         foto: fotoPropria(a.foto), createdTime: a.data, fonte: a.societa, interna: true,
       })),
     ];
-    const fonti = [...(regionaliData.posts || []), ...(terniData.posts || []), ...(perugiaData.posts || [])].map((p) => ({
+    // Il feed "regionali" contiene anche notizie di altre regioni (es. pallavolo.it): nel carosello solo quelle umbre
+    const umbra = (p) => /umbri|perugia|terni|foligno|spolet|bastia|narni|orviet|assisi|gubbio|castello|san giustino|sangiustin|marsciano|\btodi\b|deruta|trevi|spello|amelia|amerin|san gemini|sangemini|montefalco|magione|corciano|torgiano|valleceppi|felcino|bartoccini|\bsir\b|altotevere|monini|volleyumbria|ternilife|sporterni|ternitoday|orvietonews/i
+      .test([p.title, p.excerpt, p.permalink].join(" "));
+    const fonti = [...(regionaliData.posts || []).filter(umbra), ...(terniData.posts || []), ...(perugiaData.posts || [])].map((p) => ({
       id: "n-" + (p.id || p.permalink), titolo: p.title, estratto: p.excerpt || "", foto: fotoPropria(p.image),
-      createdTime: p.createdTime, link: p.permalink, fonte: (p.excerpt || "").startsWith("Fonte:") ? p.excerpt.replace("Fonte:", "").trim() : "",
+      createdTime: p.createdTime, link: p.permalink, fonte: (p.excerpt || "").startsWith("Fonte:") ? p.excerpt.replace("Fonte:", "").trim() : ((/^https?:\/\/(?:www\.)?([^/]+)/.exec(p.permalink || "") || [])[1] || "").replace(/^news\.google\.com$/, ""),
     }));
     const adesso = Date.now();
     const visti = new Set();
-    // Prima le notizie con foto propria; se non bastano, le altre con il riquadro PallaVolleyAmo
-    const recenti = (lista) => lista
+    const nomiVisti = new Set();
+    const comuni = /^(perugia|umbria|umbra|umbro|terni|foligno|spoleto|assisi|orvieto|gubbio|narni|volley|pallavolo|serie|coppa|campionato|nazionale|italia|femminile|maschile|under|vittoria|sconfitta|successo|partita|domenica|sabato)$/;
+    const nomiTitolo = (t) => (t.match(/\b[A-ZÀ-Ý][a-zà-ÿ]{5,}/g) || []).map((x) => x.toLowerCase()).filter((x) => !comuni.test(x));
+    // Le piu' recenti per data, con o senza foto propria: chi non ce l'ha prende l'immagine PVA del suo tema.
+    // (Prima venivano sempre avanti le notizie con foto propria, cosi' le notizie nuove dei giornali non entravano mai.)
+    const ordinate = [...proprie, ...fonti]
       .filter((n) => n.titolo && parseDate(n) && parseDate(n) <= adesso + 86400000)
-      .sort((a, b) => parseDate(b) - parseDate(a));
-    const ordinate = [
-      ...recenti([...proprie, ...fonti].filter((n) => n.foto)),
-      ...recenti(fonti.filter((n) => !n.foto)).slice(0, 3).map((n) => ({ ...n, foto: temaNotizia(n.titolo + " " + n.estratto) })),
-    ]
+      .sort((a, b) => parseDate(b) - parseDate(a))
+      .map((n) => (n.foto ? n : { ...n, foto: temaNotizia(n.titolo + " " + n.estratto) }))
       .filter((n) => {
         const k = n.titolo.trim().toLowerCase().slice(0, 60);
         if (visti.has(k)) return false;
+        // stessa persona o squadra nel titolo (es. due articoli su Michieletto): si tiene solo la piu' recente
+        const nomi = nomiTitolo(n.titolo);
+        if (nomi.some((x) => nomiVisti.has(x))) return false;
         visti.add(k);
+        nomi.forEach((x) => nomiVisti.add(x));
         return true;
       });
     // La prima e' sempre l'ultima notizia inserita dalla pagina riservata (l'ultimo articolo aggiunto agli Articoli Societa')
@@ -1030,7 +1038,9 @@ function CaroselloNotizie() {
     const dellaSquadra = scelta
       ? (piuRecente(validi.filter((n) => contiene(n.titolo + " " + n.fonte))) || piuRecente(validi.filter((n) => contiene([n.estratto, n.testo].join(" ")))))
       : null;
-    const ultimoArt = articoli.reduce((m, a) => (!m || Number(a.id) > Number(m.id) ? a : m), null);
+    const ultimoArtTutti = articoli.reduce((m, a) => (!m || Number(a.id) > Number(m.id) ? a : m), null);
+    // l'ultimo articolo inserito resta in prima posizione solo per 3 giorni, poi segue l'ordine per data
+    const ultimoArt = ultimoArtTutti && parseDate({ createdTime: ultimoArtTutti.data }) >= adesso - 3 * 86400000 ? ultimoArtTutti : null;
     const mia = dellaSquadra
       ? { ...dellaSquadra, foto: dellaSquadra.foto || temaNotizia(dellaSquadra.titolo + " " + (dellaSquadra.estratto || "")) }
       : (ultimoArt && ultimoArt.titolo ? daArt(ultimoArt) : null);
