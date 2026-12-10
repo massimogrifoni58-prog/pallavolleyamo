@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:43:15.258424+00:00",
+  "generatedAt": "2026-12-10T09:19:38.353680+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -984,8 +984,13 @@
         "ora": "21:00",
         "casa": "ITALCHIMICI",
         "ospite": "PROMOVIDEO STRIKE TEAM MONTELUCE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "19-25",
+          "25-23",
+          "25-17",
+          "25-18"
+        ]
       },
       {
         "id": "serie-c-maschile-50",
@@ -10021,8 +10026,13 @@
         "ora": "19:15",
         "casa": "POLIS. DON BOSCO  GUBBIO VERDE",
         "ospite": "PALLAVOLO GUBBIO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-19",
+          "19-25",
+          "25-14",
+          "25-22"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-a-25",
@@ -10472,8 +10482,14 @@
         "ora": "19:00",
         "casa": "SIRIO PALLAVOLO ROSSA",
         "ospite": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "25-18",
+          "22-25",
+          "25-10",
+          "24-26",
+          "16-14"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-b-27",
@@ -10914,8 +10930,12 @@
         "ora": "19:30",
         "casa": "VOLLEY 86 PETRIGNANO",
         "ospite": "VIANDER ACTON BASTIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "11-25",
+          "8-25",
+          "12-25"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-c-27",
@@ -11349,8 +11369,13 @@
         "ora": "20:00",
         "casa": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
         "ospite": "ELLERA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "26-28",
+          "25-18",
+          "25-13",
+          "25-22"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-b-26",
@@ -12091,8 +12116,13 @@
         "ora": "20:00",
         "casa": "TRESTINA VOLLEY",
         "ospite": "UISP VOLLEY UMBERTIDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "18-25",
+          "25-23",
+          "25-21",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-a-26",
@@ -12561,8 +12591,12 @@
         "ora": "19:30",
         "casa": "SIRIO PALLAVOLO ARANCIO",
         "ospite": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-11",
+          "25-9",
+          "25-19"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-d-27",
@@ -13459,8 +13493,14 @@
         "ora": "19:30",
         "casa": "LYNX ACQUASPARTA VOLLEY",
         "ospite": "POLISPORTIVA CLT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-22",
+          "26-28",
+          "25-20",
+          "20-25",
+          "11-15"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-g-17",
@@ -14434,8 +14474,12 @@
         "ora": "18:45",
         "casa": "PMU MARSCIANO",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-21",
+          "26-24",
+          "25-15"
+        ]
       },
       {
         "id": "giov-under-19-femminile-elite-26",
@@ -14445,8 +14489,13 @@
         "ora": "19:45",
         "casa": "MENCHETTI SCHOOL VOLLEY PERUGIA",
         "ospite": "PALLAVOLO CITTA' DI CASTELLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "14-25",
+          "16-25",
+          "25-17",
+          "18-25"
+        ]
       },
       {
         "id": "giov-under-19-femminile-elite-27",
@@ -14456,8 +14505,13 @@
         "ora": "18:00",
         "casa": "A.S. FOSSATO VOLLEY",
         "ospite": "SAN MARIANO VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "20-25",
+          "25-11",
+          "23-25",
+          "16-25"
+        ]
       },
       {
         "id": "giov-under-19-femminile-elite-28",
@@ -17092,8 +17146,12 @@
         "ora": "20:00",
         "casa": "SIR GIOVANILE MERICAT",
         "ospite": "TERNI VOLLEY ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-15",
+          "25-13",
+          "25-16"
+        ]
       },
       {
         "id": "giov-under-19-maschile-girone-b-10",
@@ -22494,7 +22552,7 @@
         "campionato": "Under 15 Femminile Girone B",
         "giornata": "8",
         "data": "2027-01-12",
-        "ora": "19:45",
+        "ora": "20:15",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
         "ospite": "BARTOCCINI SCHOOL VOLLEY",
         "risultato": null,
@@ -22951,8 +23009,8 @@
         "id": "giov-under-15-femminile-girone-c-28",
         "campionato": "Under 15 Femminile Girone C",
         "giornata": "10",
-        "data": "2027-01-31",
-        "ora": "11:00",
+        "data": "2027-01-30",
+        "ora": "16:00",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
         "ospite": "VOLLEY PONTE FELCINO",
         "risultato": null,
@@ -23948,8 +24006,13 @@
         "ora": "19:00",
         "casa": "FREE GAS & LUCE NARNI",
         "ospite": "PMU MARSCIANO BIANCA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "26-24",
+          "25-16",
+          "23-25",
+          "25-23"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-f-12",
@@ -24749,8 +24812,12 @@
         "ora": "18:45",
         "casa": "SIR MERICAT PERUGIA",
         "ospite": "STRIKE TEAM MONTELUCE UNDER 17",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-13",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-b-20",
@@ -25784,8 +25851,14 @@
         "ora": "17:30",
         "casa": "CITTA DI CASTELLO PALLAVOLO",
         "ospite": "POLISPORTIVA DELFINO - PELLICANO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "21-25",
+          "25-18",
+          "25-20",
+          "8-25",
+          "4-15"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-a-19",
@@ -25814,7 +25887,7 @@
         "campionato": "Under 17 Maschile Girone A",
         "giornata": "8",
         "data": "2026-12-14",
-        "ora": "17:00",
+        "ora": "19:00",
         "casa": "MARCHETTI PRO VITT CHIUSI",
         "ospite": "POLISPORTIVA DELFINO - PELLICANO",
         "risultato": null,
@@ -26708,8 +26781,12 @@
         "ora": "19:00",
         "casa": "REBELS ASSISI U15",
         "ospite": "INTER VOLLEY FOLIGNO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-14",
+          "25-12",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-e-18",
@@ -27489,8 +27566,12 @@
         "ora": "19:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO BIANCA",
         "ospite": "TIBER VOLLEY FUCSIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "14-25",
+          "17-25",
+          "19-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-b-17",
@@ -28030,7 +28111,7 @@
         "campionato": "Under 14 Femminile Girone C",
         "giornata": "10",
         "data": "2027-01-26",
-        "ora": "19:45",
+        "ora": "20:15",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
         "ospite": "BARTOCCINI SCHOOL VOLLEY",
         "risultato": null,
