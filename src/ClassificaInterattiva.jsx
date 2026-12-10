@@ -157,7 +157,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
             </tr>
           </thead>
           <tbody>
-            {ordinate.map((s) => {
+            {ordinate.map((s, idx) => {
               const mia = evidenzia && evidenzia(s.nome);
               const evid = (q && nomeSq(s.nome).toLowerCase().includes(q)) || mia;
               const spenta = q && !evid;
@@ -172,6 +172,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                     tabIndex={0}
                     onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setAperta(isOpen ? null : s.nome); } }}
                     aria-expanded={isOpen}
+                    style={{ "--i": idx }}
                   >
                     <td className="classifica-table__pos">
                       <span className={"classifica-pos" + (s.pos <= 3 ? " classifica-pos--" + s.pos : "")}>{s.pos}</span>
@@ -195,7 +196,10 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                     <td className="ci-nomob">{s.sv}</td>
                     <td className="ci-nomob">{s.sp}</td>
                     <td className="ci-qs ci-nomob">{fmtQs(s.qs)}</td>
-                    <td className="classifica-table__pts">{s.pts}</td>
+                    <td className="classifica-table__pts ci-pts">
+                      <span className="ci-pts__barra" style={{ "--w": (s.pts / maxPts) * 100 + "%" }} aria-hidden="true" />
+                      <span className="ci-pts__num">{s.pts}</span>
+                    </td>
                     <td className="ci-nomob">
                       <span className="ci-forma">
                         {ultime.map((p, i) => (

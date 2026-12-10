@@ -31,6 +31,7 @@ import VicinoATe from "./VicinoATe.jsx";
 import ClassificaInterattiva from "./ClassificaInterattiva.jsx";
 // I grafici animati delle classifiche si scaricano solo quando si apre la pagina Classifiche
 const GraficiClassifica = lazy(() => import("./GraficiClassifica.jsx"));
+const AndamentoAnimato = lazy(() => import("./AndamentoAnimato.jsx"));
 import MiaSquadraInterattiva from "./MiaSquadraInterattiva.jsx";
 import RisultatiCalendario from "./RisultatiCalendario.jsx";
 import pallavoloUmbriaData from "../data/pallavolo-umbria.json";
@@ -4956,20 +4957,6 @@ function AndamentoPage() {
     });
   });
 
-  // Grafico SVG basato sulla posizione in classifica
-  const W = 560, H = 200, PAD = 30;
-  const maxPos = Math.max(...puntiCumulativi.map((p) => p.totSquadre), 1);
-  const n = puntiCumulativi.length;
-
-  function xPos(i) { return PAD + (i / Math.max(n - 1, 1)) * (W - PAD * 2); }
-  // Y invertito: posizione 1 = in alto
-  function yPos(pos) { return PAD + ((pos - 1) / Math.max(maxPos - 1, 1)) * (H - PAD * 2); }
-
-  const polyline = puntiCumulativi.map((p, i) => `${xPos(i)},${yPos(p.posizione)}`).join(" ");
-  const area = n > 0
-    ? `${xPos(0)},${H - PAD} ` + puntiCumulativi.map((p, i) => `${xPos(i)},${yPos(p.posizione)}`).join(" ") + ` ${xPos(n - 1)},${H - PAD}`
-    : "";
-
   return (
     <main>
       <CampionatiHero titolo="Andamento Stagione" />
@@ -4999,35 +4986,10 @@ function AndamentoPage() {
 
         {puntiCumulativi.length > 0 && (
           <>
-            {/* Grafico SVG */}
-            <div className="andamento-chart-wrap">
-              <svg viewBox={`0 0 ${W} ${H}`} className="andamento-chart">
-                {/* Griglia orizzontale */}
-                {[1, Math.ceil(maxPos / 2), maxPos].map((pos) => {
-                  const y = yPos(pos);
-                  return (
-                    <g key={pos}>
-                      <line x1={PAD} y1={y} x2={W - PAD} y2={y} stroke="#333" strokeWidth="0.5" />
-                      <text x={PAD - 5} y={y + 4} fontSize="8" fill="#888" textAnchor="end">{pos}°</text>
-                    </g>
-                  );
-                })}
-
-                {/* Area */}
-                {area && <polygon points={area} fill="rgba(212,175,55,0.12)" />}
-
-                {/* Linea */}
-                <polyline points={polyline} fill="none" stroke="#d4af37" strokeWidth="2" strokeLinejoin="round" />
-
-                {/* Punti */}
-                {puntiCumulativi.map((p, i) => (
-                  <circle key={i} cx={xPos(i)} cy={yPos(p.posizione)}
-                    r="4" fill={p.vinta ? "#d4af37" : "#555"} stroke="#0b0b0c" strokeWidth="1.5">
-                    <title>{p.label} vs {p.avversario} ({p.risultato}) → {p.posizione}° su {p.totSquadre}</title>
-                  </circle>
-                ))}
-              </svg>
-            </div>
+            {/* Grafico animato (caricato solo in questa pagina) */}
+            <Suspense fallback={<div className="andamento-chart-wrap" style={{ minHeight: 320 }} />}>
+              <AndamentoAnimato dati={puntiCumulativi} squadra={selSquadra} />
+            </Suspense>
 
             {/* Elenco partite */}
             <table className="classifica-table" style={{ marginTop: "1.25rem" }}>
