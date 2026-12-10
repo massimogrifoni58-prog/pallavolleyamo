@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import nazionaleRaw from "../data/nazionale.json";
 import nazionaliRaw from "../data/nazionali.json";
 import regionaliRaw from "../data/regionali.json";
@@ -29,6 +29,8 @@ import { cronaca as cronacaPartita, leggiSet, nomeBello } from "./cronaca.js";
 import { PulsanteGrafica, PulsanteGraficaWeekend, PulsanteGraficaSquadra } from "./GraficaRisultato.jsx";
 import VicinoATe from "./VicinoATe.jsx";
 import ClassificaInterattiva from "./ClassificaInterattiva.jsx";
+// I grafici animati delle classifiche si scaricano solo quando si apre la pagina Classifiche
+const GraficiClassifica = lazy(() => import("./GraficiClassifica.jsx"));
 import MiaSquadraInterattiva from "./MiaSquadraInterattiva.jsx";
 import RisultatiCalendario from "./RisultatiCalendario.jsx";
 import pallavoloUmbriaData from "../data/pallavolo-umbria.json";
@@ -5089,6 +5091,7 @@ function ClassificaPage() {
           score: p.risultato,
           status: "disputata",
           data: p.data,
+          giornata: p.giornata,
         });
       });
     });
@@ -5178,6 +5181,9 @@ function ClassificaPage() {
               nomeSq={nomeSq}
               onApriSquadra={(nome) => navigateTo("mia-squadra?squadra=" + encodeURIComponent(nome))}
             />
+            <Suspense fallback={null}>
+              <GraficiClassifica partite={gironiDaMostrare[girone] || []} nomeSq={nomeSq} />
+            </Suspense>
           </div>
         ))}
       </section>
