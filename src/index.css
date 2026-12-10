@@ -5998,7 +5998,7 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
   .gc-titolo::before, .gc-giornata { animation: none; }
 }
 
-/* === HOMEPAGE: apertura animata (scritta PALLAVOLLEYAMO, foto e logo) ===
+/* === HOMEPAGE: intestazione animata (foto, logo e scritta PALLAVOLLEYAMO) ===
    Si gioca una volta all'apertura, circa 2,5 secondi. Con "riduci movimento" resta tutto fermo. */
 .hero-grafico .hero-foto {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -6006,29 +6006,50 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
   transform-origin: 50% 40%;
   animation: hero-foto-entra 2.6s ease-out both;
 }
+.hero-grafico .hero-inner { gap: 1.6rem; padding: 0 1rem; }
 .hero-grafico .hero-logo-laterale {
+  width: 180px; height: 180px; flex: 0 0 auto;
   animation: hero-logo-rotola 1s cubic-bezier(.2,.8,.25,1.15) 0.15s both;
 }
-.masthead__title--anima { position: relative; display: inline-block; overflow: hidden; padding: 0.04em 0.05em; }
-.masthead__title--anima .mt-l {
-  display: inline-block;
-  font-style: normal;
-  color: inherit;
-  animation: hero-lettera 0.5s cubic-bezier(.2,.8,.3,1.2) both;
-  animation-delay: calc(0.35s + var(--i) * 0.06s);
+.hero-grafico .hero-testi { text-align: left; }
+.hero-marchio {
+  position: relative;
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 5rem;
+  line-height: 0.95;
+  letter-spacing: 0.04em;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  padding: 0.05em 0;
 }
-.masthead__title--anima .mt-l--oro { color: #d4af37; }
+.hero-marchio__l {
+  display: inline-block;
+  animation: hero-lettera 0.5s cubic-bezier(.2,.8,.3,1.2) both;
+  animation-delay: calc(0.75s + var(--i) * 0.06s);
+}
+.hero-marchio__l--oro { color: #d4af37; }
 /* riflesso dorato che passa sulla scritta alla fine */
-.masthead__title--anima::after {
+.hero-marchio::after {
   content: "";
   position: absolute; top: 0; bottom: 0; left: 0;
   width: 35%;
-  background: linear-gradient(100deg, transparent 0%, rgba(255,236,170,0.6) 50%, transparent 100%);
+  background: linear-gradient(100deg, transparent 0%, rgba(255,236,170,0.55) 50%, transparent 100%);
   mix-blend-mode: overlay;
-  opacity: 0;
-  animation: hero-riflesso 0.9s ease-in-out 1.6s both;
+  transform: translateX(-120%) skewX(-15deg);
+  animation: hero-riflesso 0.9s ease-in-out 1.9s both;
   pointer-events: none;
 }
+.hero-marchio__riga {
+  display: block;
+  height: 3px;
+  margin-top: 0.35rem;
+  background: linear-gradient(90deg, #d4af37, rgba(212,175,55,0));
+  transform-origin: left center;
+  animation: hero-riga 0.7s ease-out 1.6s both;
+}
+
 @keyframes hero-foto-entra {
   from { opacity: 0; transform: scale(1.12); }
   to   { opacity: 0.2; transform: scale(1); }
@@ -6048,11 +6069,32 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
   85%  { opacity: 1; }
   100% { transform: translateX(320%) skewX(-15deg); opacity: 0; }
 }
+@keyframes hero-riga {
+  from { transform: scaleX(0); opacity: 0; }
+  to   { transform: scaleX(1); opacity: 1; }
+}
+
+@media (max-width: 900px) {
+  .hero-marchio { font-size: 3.6rem; }
+  .hero-grafico .hero-logo-laterale { width: 150px; height: 150px; }
+}
+@media (max-width: 600px) {
+  .hero-grafico .hero-inner { gap: 0.7rem; }
+  .hero-grafico .hero-logo-laterale { width: 104px; height: 104px; }
+  .hero-marchio { font-size: 2.15rem; }
+  .hero-marchio__riga { height: 2px; margin-top: 0.2rem; }
+}
+@media (max-width: 360px) {
+  .hero-grafico .hero-logo-laterale { width: 90px; height: 90px; }
+  .hero-marchio { font-size: 2rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-grafico .hero-foto,
   .hero-grafico .hero-logo-laterale,
-  .masthead__title--anima .mt-l { animation: none; }
-  .masthead__title--anima::after { display: none; }
+  .hero-marchio__l,
+  .hero-marchio__riga { animation: none; }
+  .hero-marchio::after { display: none; }
 }
 
 /* Grafico animato della pagina Andamento Stagione (src/AndamentoAnimato.jsx) */

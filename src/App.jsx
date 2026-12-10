@@ -670,8 +670,6 @@ function LiveClock() {
 }
 
 function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
-  // Scritta animata solo quando il sito si apre dalla homepage (insieme a foto e logo)
-  const [animaTitolo] = useState(() => typeof window !== "undefined" && window.location.pathname === "/");
   const [menuOpen, setMenuOpen] = useState(false);
   return (
     <header className="masthead">
@@ -699,17 +697,9 @@ function Masthead({ latestFive, darkMode, toggleDark, subscribed }) {
         </div>
       </div>
       <a href="/" className="masthead__title-link">
-        {animaTitolo ? (
-          <h1 className="masthead__title masthead__title--anima" aria-label="PallaVolleyAmo">
-            {"PALLAVOLLEYAMO".split("").map((c, i) => (
-              <i key={i} aria-hidden="true" className={"mt-l" + (i >= 5 && i < 11 ? " mt-l--oro" : "")} style={{ "--i": i }}>{c}</i>
-            ))}
-          </h1>
-        ) : (
-          <h1 className="masthead__title">
-            PALLA<span>VOLLEY</span>AMO
-          </h1>
-        )}
+        <h1 className="masthead__title">
+          PALLA<span>VOLLEY</span>AMO
+        </h1>
       </a>
       <p className="masthead__tagline">Il portale del volley umbro</p>
       <Ticker posts={latestFive} />
@@ -1279,6 +1269,12 @@ function HomePage({ latestNews = [] }) {
   <div className="hero-inner">
   <img src="/logo-pva.svg" alt="Logo PallaVolleyAmo" className="hero-logo-laterale" />
   <div className="hero-testi">
+    <p className="hero-marchio" aria-label="PallaVolleyAmo">
+      {"PALLAVOLLEYAMO".split("").map((c, i) => (
+        <span key={i} aria-hidden="true" className={"hero-marchio__l" + (i >= 5 && i < 11 ? " hero-marchio__l--oro" : "")} style={{ "--i": i }}>{c}</span>
+      ))}
+    </p>
+    <span className="hero-marchio__riga" aria-hidden="true" />
   </div>
 </div>
 
