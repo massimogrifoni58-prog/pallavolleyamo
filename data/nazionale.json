@@ -1,24 +1,32 @@
 {
-  "generatedAt": "2026-12-09T18:38:39.043480+00:00",
+  "generatedAt": "2026-12-10T20:31:17.173191+00:00",
   "posts": [
     {
-      "id": "5",
-      "title": "Volley maschile, a Firenze nasce il progetto per riportare la città ai vertici nazionali",
-      "excerpt": "Fonte: intoscana.it",
-      "createdTime": "Wed, 09 Dec 2026 05:21:00 GMT",
-      "image": "https://www.intoscana.it/wp-content/uploads/9_4.jpg.webp",
-      "permalink": "https://www.intoscana.it/it/volley-maschile-a-firenze-nasce-il-progetto-per-riportare-la-citta-ai-vertici-nazionali/"
+      "id": "1",
+      "title": "Rocco Pugliano premiato tra i tecnici che hanno fatto la storia della pallavolo cosentina",
+      "excerpt": "Fonte: calabriadirettanews.com",
+      "createdTime": "Thu, 10 Dec 2026 09:17:00 GMT",
+      "image": "https://www.calabriadirettanews.com/wp-content/uploads/2026/12/Premiazione-commemorativa-della-pallavolo-italiana-1.jpg",
+      "permalink": "https://www.calabriadirettanews.com/2026/12/10/rocco-pugliano-premiato-tra-i-tecnici-che-hanno-fatto-la-storia-della-pallavolo-cosentina/"
     },
     {
       "id": "4",
-      "title": "Pallavolo, B2 Femminile: l’Edilizia Futura perde l’imbattibilità casalinga con la Covei",
-      "excerpt": "Fonte: 98zero.com",
-      "createdTime": "Wed, 09 Dec 2026 01:03:00 GMT",
-      "image": "https://98zero.com/wp-content/uploads/2026/12/Edilizia-Futura-Volley-1.jpg",
-      "permalink": "https://98zero.com/1633121-pallavolo-b2-femminile-ledilizia-futura-perde-limbattibilita-casalinga-con-la-covei"
+      "title": "Amantea, oltre 40 anni dedicati alla pallavolo: prestigioso riconoscimento per mister Rocco Pugliano",
+      "excerpt": "Fonte: strettoweb.com",
+      "createdTime": "Thu, 10 Dec 2026 05:14:00 GMT",
+      "image": "https://www.strettoweb.com/wp-content/uploads/2026/12/Premiazione-commemorativa-della-pallavolo-italiana-1-1200x900.png",
+      "permalink": "https://www.strettoweb.com/2026/12/amantea-oltre-40-anni-dedicati-alla-pallavolo-prestigioso-riconoscimento-per-mister-rocco-pugliano/2192694/"
     },
     {
-      "id": "1",
+      "id": "9",
+      "title": "Impavida Pallavolo Ortona: doppia vittoria in Serie C e D",
+      "excerpt": "Fonte: abruzzonews.eu",
+      "createdTime": "Tue, 08 Dec 2026 13:30:00 GMT",
+      "image": "https://www.abruzzonews.eu/wp-content/uploads/2026/12/immagine-compressa1398.jpg",
+      "permalink": "https://www.abruzzonews.eu/impavida-pallavolo-ortona-doppia-vittoria-in-serie-c-e-d-698660.html"
+    },
+    {
+      "id": "2",
       "title": "Pallavolo Iran – Alberto Giuliani è il nuovo allenatore della Nazionale iraniana maschile",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Mon, 07 Dec 2026 16:00:00 GMT",
@@ -26,7 +34,7 @@
       "permalink": "https://www.ivolleymagazine.it/2026/12/08/pallavolo-iran-alberto-giuliani-e-il-nuovo-allenatore-della-nazionale-iraniana-maschile/"
     },
     {
-      "id": "7",
+      "id": "10",
       "title": "Mario Di Pietro è il nuovo allenatore di Pallavolo Padova",
       "excerpt": "Fonte: padovanews.it",
       "createdTime": "Mon, 07 Dec 2026 16:00:00 GMT",
@@ -34,20 +42,12 @@
       "permalink": "https://www.padovanews.it/2026/12/08/mario-di-pietro-e-il-nuovo-allenatore-di-pallavolo-padova/"
     },
     {
-      "id": "2",
+      "id": "3",
       "title": "Sara Caruso: “Sono stata spinta dal popolo di Niscemi. Estate di esperienza con la Nazionale”",
       "excerpt": "Fonte: oasport.it",
       "createdTime": "Mon, 07 Dec 2026 11:00:00 GMT",
       "image": "https://www.oasport.it/wp-content/uploads/2026/12/volley-sara-caruso-firenze-ipa-agency.jpg",
       "permalink": "https://www.oasport.it/2026/12/sara-caruso-sono-stata-spinta-dal-popolo-di-niscemi-estate-di-esperienza-con-la-nazionale/"
-    },
-    {
-      "id": "10",
-      "title": "Gas Sales insieme a Fipav: 80 anni di storia della pallavolo a Piacenza",
-      "excerpt": "Fonte: piacenzasera.it",
-      "createdTime": "Fri, 04 Dec 2026 15:06:00 GMT",
-      "image": "https://cdn.piacenzasera.it/photogallery_new/images/2026/12/gas-sales-80-anni-fipav-299680.jpg",
-      "permalink": "https://www.piacenzasera.it/2026/12/gas-sales-insieme-a-fipav-80-anni-di-storia-della-pallavolo-a-piacenza/673671/"
     },
     {
       "id": "mondiali2027italiaadanzicaagli",
@@ -66,20 +66,20 @@
       "permalink": "https://www.volleyball.it/2026/12/03/notizie/argomenti/mondiali/articolo/mondiali-2027-i-sorteggi-gli-avversari-degli-azzurri.html"
     },
     {
-      "id": "9",
-      "title": "Pallavolo in festa: anche a Piacenza la Fipav soffia su 80 candeline",
-      "excerpt": "Fonte: sportpiacenza.it",
-      "createdTime": "Thu, 03 Dec 2026 01:37:00 GMT",
-      "image": null,
-      "permalink": "https://www.sportpiacenza.it/pallavolo/volley-provinciale/festa-80-anni-fipav-piacenza-dicembre-2026.html"
-    },
-    {
       "id": "6",
       "title": "Quote vincente Mondiali Pallavolo maschile 2025",
       "excerpt": "Fonte: calciomercato.com",
       "createdTime": "Wed, 02 Dec 2026 05:13:00 GMT",
       "image": "https://assets.calciomercato.com/images/v3/blt25ed25bff979d534/CM-quote-male-volley-wc.webp",
       "permalink": "https://www.calciomercato.com/scommesse/quote-vincente-mondiali-pallavolo-maschile/blt8fde4101531d07de"
+    },
+    {
+      "id": "11",
+      "title": "Pallavolo Usa – NCAA: Anna Bardaro e Wisconsin all’assalto del titolo nazionale, dopo una regular season da protagonista",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Wed, 02 Dec 2026 03:11:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Anna-Bardaro.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/12/02/pallavolo-usa-ncaa-anna-bardaro-e-wisconsin-allassalto-del-titolo-nazionale-dopo-una-regular-season-da-protagonista/"
     },
     {
       "id": "mondiali2027gromkailpalloneuff",
@@ -90,10 +90,10 @@
       "permalink": "https://www.volleyball.it/2026/12/01/notizie/argomenti/mondiali/articolo/mondiali-2027-gromka-il-pallone-ufficiale-ispirato-al-boato-dei-tifosi-polacchi.html"
     },
     {
-      "id": "3",
+      "id": "5",
       "title": "Pallavolo, il C.t. De Giorgi: \"Dobbiamo ripartire dopo l'Europeo, stiamo creando una progettualità verso le Olimpiadi\"",
       "excerpt": "Fonte: napolimagazine.com",
-      "createdTime": "Mon, 30 Nov 2026 22:19:00 GMT",
+      "createdTime": "Tue, 01 Dec 2026 04:27:00 GMT",
       "image": "https://napolimagazine.blob.core.windows.net/locandine/8ebff8a8-ad87-4fc1-8864-5de2ba7198b2.jpg",
       "permalink": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-il-c-t-de-giorgi-dobbiamo-ripartire-dopo-l-europeo-stiamo-creando-una-progettualit-verso-01-12-2026"
     },
@@ -114,7 +114,7 @@
       "permalink": "https://www.volleyball.it/2026/11/27/notizie/argomenti/vnl-maschile/articolo/repubblica-ceca-la-cvs-valuta-la-rinuncia-a-vnl-e-mondiale-per-il-ritorno-della-russia.html"
     },
     {
-      "id": "8",
+      "id": "7",
       "title": "Pallavolo: Emma Politano allo stage nazionale",
       "excerpt": "Fonte: provinciagranda.it",
       "createdTime": "Thu, 26 Nov 2026 16:00:00 GMT",
@@ -486,7 +486,7 @@
       "title": "Eurovolley: L'All Star Team. Vargas MVP. Le azzurre Orro e Sylla nel sestetto",
       "excerpt": "ISTANBUL (Turchia) - Il dream team dell'Europeo. \nMVP: Melissa Vargas (Turchia)\nMiglior Opposto:...",
       "createdTime": "Sun, 06 Sep 2026 22:22:39 GMT",
-      "image": null,
+      "image": "http://www.volleyball.it/",
       "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-lall-star-team-vargas-mvp-le-azzurre-orro-e-sylla-nel-sestetto.html"
     },
     {
