@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:50:40.256821+00:00",
+  "generatedAt": "2026-12-11T21:47:57.067202+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -11369,8 +11369,14 @@
         "ora": "18:30",
         "casa": "REBELS ASSISI U19",
         "ospite": "COLLELUNA VOLLEY SAN GEMINI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-21",
+          "23-25",
+          "18-25",
+          "25-22",
+          "8-15"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-b-25",
@@ -11396,8 +11402,13 @@
         "ora": "20:30",
         "casa": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
         "ospite": "FOLIGNO - SPELLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "17-25",
+          "25-27",
+          "25-17",
+          "19-25"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-b-27",
@@ -13535,8 +13546,12 @@
         "ora": "18:15",
         "casa": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
         "ospite": "NARNI SPORT ACADEMY DENIM",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-13",
+          "25-13",
+          "25-13"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-g-18",
@@ -21721,8 +21736,13 @@
         "ora": "16:45",
         "casa": "SIR MERICAT RED",
         "ospite": "POLISPORTIVA CLT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-20",
+          "25-15",
+          "23-25",
+          "25-21"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-b-16",
@@ -22520,8 +22540,12 @@
         "ora": "17:00",
         "casa": "PMU MARSCIANO BLU",
         "ospite": "SIRIO PALLAVOLO ROSSA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-3",
+          "25-8",
+          "25-8"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-b-16",
@@ -22546,8 +22570,12 @@
         "ora": "18:00",
         "casa": "FOLIGNO U15 ROSA",
         "ospite": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "16-25",
+          "3-25",
+          "10-25"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-b-18",
@@ -23734,8 +23762,12 @@
         "ora": "18:45",
         "casa": "BOSICO VOLLEY RED GIOIELLERIE BARTOCCINI",
         "ospite": "POLISPORTIVA CLT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "11-25",
+          "3-25",
+          "7-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-e-17",
@@ -24427,8 +24459,12 @@
         "ora": "17:30",
         "casa": "ASD CASCIA PALLAVOLO",
         "ospite": "VALNERINA CAFFE' ARRONE PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "13-25",
+          "18-25",
+          "15-25"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-g-18",
@@ -25272,8 +25308,12 @@
         "ora": "17:30",
         "casa": "INTER VOLLEY FOLIGNO",
         "ospite": "CITTA DI CASTELLO PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "16-25",
+          "21-25",
+          "17-25"
+        ]
       },
       {
         "id": "giov-under-14-maschile-girone-unico-10",
@@ -25934,8 +25974,14 @@
         "ora": "17:00",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U17M",
         "ospite": "SIR GIOVANILE MERICAT",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-15",
+          "18-25",
+          "25-13",
+          "16-25",
+          "14-16"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-a-21",
@@ -28035,8 +28081,12 @@
         "ora": "18:15",
         "casa": "BARTOCCINI SCHOOL VOLLEY",
         "ospite": "REBELS ASSISI U14 BLU",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-15",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-c-16",
@@ -28046,8 +28096,12 @@
         "ora": "16:30",
         "casa": "STRIKE TEAM MONTELUCE U14 F",
         "ospite": "PELLICANO  VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "14-25",
+          "21-25",
+          "22-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-c-17",

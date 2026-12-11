@@ -1,8 +1,64 @@
 {
-  "generatedAt": "2026-12-10T20:31:17.173191+00:00",
+  "generatedAt": "2026-12-11T21:39:28.071319+00:00",
   "posts": [
     {
+      "id": "2",
+      "title": "Pallavolo, Alberto Giuliani alla guida dell'Iran: nuova prestigiosa sfida per l'allenatore marchigiano",
+      "excerpt": "Fonte: picchionews.it",
+      "createdTime": "Fri, 11 Dec 2026 05:17:00 GMT",
+      "image": "https://picchionews.it/tmp/tt/1200x628x1/img_post/1796992659_044021152fb661b3690a40401a522f8f.jpg/giuliani_san_severino.jpg",
+      "permalink": "https://picchionews.it/eventi/alberto-giuliani-nuovo-ct-iran-pallavolo-2028"
+    },
+    {
       "id": "1",
+      "title": "Pallavolo Grecia – Joel Banks è il nuovo allenatore del PAOK",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Fri, 11 Dec 2026 05:08:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Joel-Banks-Paok.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/12/11/pallavolo-grecia-joel-banks-e-il-nuovo-allenatore-del-paok/"
+    },
+    {
+      "id": "calendarifivbderoolafederazion",
+      "title": "Calendari FIVB, Deroo: \"La Federazione mondiale non ha ancora deciso. Ci hanno ascoltato\"",
+      "excerpt": "Lo schiacciatore belga dell’Halkbank Ankara, uno dei dieci membri della Commissione atleti FIVB,...",
+      "createdTime": "Fri, 11 Dec 2026 02:27:22 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/12/volleyball-44d0d5ae-1e7e-4cd1-ba87-d4a234d6b150.jpg",
+      "permalink": "https://www.volleyball.it/2026/12/11/notizie/argomenti/coppe/articolo/calendari-fivb-deroo-la-federazione-mondiale-non-ha-ancora-deciso-ci-hanno-ascoltato.html"
+    },
+    {
+      "id": "mondovolleylealtrenewsdel10dic",
+      "title": "Mondo Volley: Le altre news del 10 dicembre 2026. Giani resta allo ZAKSA, VakıfBank chiude al comando",
+      "excerpt": "Andrea Giani confermato allo ZAKSA, Ziraat blinda Clévenot e Ishikawa e VakıfBank completa da...",
+      "createdTime": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/12/Rallycrest_pallone_mondiali.jpg",
+      "permalink": "https://www.volleyball.it/2026/12/11/notizie/argomenti/mondiali/articolo/mondo-volley-le-altre-news-del-10-dicembre-2026-giani-resta-allo-zaksa-vakifbank-chiude-al-coman.html"
+    },
+    {
+      "id": "5",
+      "title": "Pallavolo, svelato il pallone ufficiale della Coppa del Mondo Femminile FIVB 2027",
+      "excerpt": "Fonte: napolimagazine.com",
+      "createdTime": "Thu, 10 Dec 2026 20:14:00 GMT",
+      "image": "https://napolimagazine.blob.core.windows.net/locandine/8fd27258-17db-4814-b02b-633360afcaea.jpg",
+      "permalink": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-svelato-il-pallone-ufficiale-della-coppa-del-mondo-femminile-fivb-2027-11-12-2026"
+    },
+    {
+      "id": "3",
+      "title": "Pallavolo, Mondiale per Club maschile FIVB 2026: dal 15 al 20 dicembre tutte le partite su VBTV",
+      "excerpt": "Fonte: napolimagazine.com",
+      "createdTime": "Thu, 10 Dec 2026 19:49:00 GMT",
+      "image": "https://napolimagazine.blob.core.windows.net/locandine/0098bfe5-7edc-43ae-a1a8-2fe6afd973d1.jpg",
+      "permalink": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
+    },
+    {
+      "id": "8",
+      "title": "Pallavolo Padova e Confapi, al via una nuova partnership",
+      "excerpt": "Fonte: padovanews.it",
+      "createdTime": "Thu, 10 Dec 2026 16:00:00 GMT",
+      "image": null,
+      "permalink": "https://www.padovanews.it/2026/12/11/pallavolo-padova-e-confapi-al-via-una-nuova-partnership/"
+    },
+    {
+      "id": "7",
       "title": "Rocco Pugliano premiato tra i tecnici che hanno fatto la storia della pallavolo cosentina",
       "excerpt": "Fonte: calabriadirettanews.com",
       "createdTime": "Thu, 10 Dec 2026 09:17:00 GMT",
@@ -10,7 +66,7 @@
       "permalink": "https://www.calabriadirettanews.com/2026/12/10/rocco-pugliano-premiato-tra-i-tecnici-che-hanno-fatto-la-storia-della-pallavolo-cosentina/"
     },
     {
-      "id": "4",
+      "id": "9",
       "title": "Amantea, oltre 40 anni dedicati alla pallavolo: prestigioso riconoscimento per mister Rocco Pugliano",
       "excerpt": "Fonte: strettoweb.com",
       "createdTime": "Thu, 10 Dec 2026 05:14:00 GMT",
@@ -18,31 +74,7 @@
       "permalink": "https://www.strettoweb.com/2026/12/amantea-oltre-40-anni-dedicati-alla-pallavolo-prestigioso-riconoscimento-per-mister-rocco-pugliano/2192694/"
     },
     {
-      "id": "9",
-      "title": "Impavida Pallavolo Ortona: doppia vittoria in Serie C e D",
-      "excerpt": "Fonte: abruzzonews.eu",
-      "createdTime": "Tue, 08 Dec 2026 13:30:00 GMT",
-      "image": "https://www.abruzzonews.eu/wp-content/uploads/2026/12/immagine-compressa1398.jpg",
-      "permalink": "https://www.abruzzonews.eu/impavida-pallavolo-ortona-doppia-vittoria-in-serie-c-e-d-698660.html"
-    },
-    {
-      "id": "2",
-      "title": "Pallavolo Iran – Alberto Giuliani è il nuovo allenatore della Nazionale iraniana maschile",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Mon, 07 Dec 2026 16:00:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Alberto-Giuliani.webp",
-      "permalink": "https://www.ivolleymagazine.it/2026/12/08/pallavolo-iran-alberto-giuliani-e-il-nuovo-allenatore-della-nazionale-iraniana-maschile/"
-    },
-    {
-      "id": "10",
-      "title": "Mario Di Pietro è il nuovo allenatore di Pallavolo Padova",
-      "excerpt": "Fonte: padovanews.it",
-      "createdTime": "Mon, 07 Dec 2026 16:00:00 GMT",
-      "image": null,
-      "permalink": "https://www.padovanews.it/2026/12/08/mario-di-pietro-e-il-nuovo-allenatore-di-pallavolo-padova/"
-    },
-    {
-      "id": "3",
+      "id": "4",
       "title": "Sara Caruso: “Sono stata spinta dal popolo di Niscemi. Estate di esperienza con la Nazionale”",
       "excerpt": "Fonte: oasport.it",
       "createdTime": "Mon, 07 Dec 2026 11:00:00 GMT",
@@ -74,28 +106,12 @@
       "permalink": "https://www.calciomercato.com/scommesse/quote-vincente-mondiali-pallavolo-maschile/blt8fde4101531d07de"
     },
     {
-      "id": "11",
-      "title": "Pallavolo Usa – NCAA: Anna Bardaro e Wisconsin all’assalto del titolo nazionale, dopo una regular season da protagonista",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Wed, 02 Dec 2026 03:11:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Anna-Bardaro.jpg",
-      "permalink": "https://www.ivolleymagazine.it/2026/12/02/pallavolo-usa-ncaa-anna-bardaro-e-wisconsin-allassalto-del-titolo-nazionale-dopo-una-regular-season-da-protagonista/"
-    },
-    {
       "id": "mondiali2027gromkailpalloneuff",
       "title": "Mondiali 2027: \"Gromka\", il pallone ufficiale ispirato al boato dei tifosi polacchi",
       "excerpt": "Mikasa e Volleyball World presentano il pallone biancorosso del Mondiale maschile 2027. Giovedì 3...",
       "createdTime": "Tue, 01 Dec 2026 13:29:09 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/12/Gromka_Mikasa.jpg",
       "permalink": "https://www.volleyball.it/2026/12/01/notizie/argomenti/mondiali/articolo/mondiali-2027-gromka-il-pallone-ufficiale-ispirato-al-boato-dei-tifosi-polacchi.html"
-    },
-    {
-      "id": "5",
-      "title": "Pallavolo, il C.t. De Giorgi: \"Dobbiamo ripartire dopo l'Europeo, stiamo creando una progettualità verso le Olimpiadi\"",
-      "excerpt": "Fonte: napolimagazine.com",
-      "createdTime": "Tue, 01 Dec 2026 04:27:00 GMT",
-      "image": "https://napolimagazine.blob.core.windows.net/locandine/8ebff8a8-ad87-4fc1-8864-5de2ba7198b2.jpg",
-      "permalink": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-il-c-t-de-giorgi-dobbiamo-ripartire-dopo-l-europeo-stiamo-creando-una-progettualit-verso-01-12-2026"
     },
     {
       "id": "coppadelmondo2027sorteggioil3d",
@@ -112,14 +128,6 @@
       "createdTime": "Fri, 27 Nov 2026 12:25:32 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/11/nazionale-femminile-ceca-tabor-2026.jpg",
       "permalink": "https://www.volleyball.it/2026/11/27/notizie/argomenti/vnl-maschile/articolo/repubblica-ceca-la-cvs-valuta-la-rinuncia-a-vnl-e-mondiale-per-il-ritorno-della-russia.html"
-    },
-    {
-      "id": "7",
-      "title": "Pallavolo: Emma Politano allo stage nazionale",
-      "excerpt": "Fonte: provinciagranda.it",
-      "createdTime": "Thu, 26 Nov 2026 16:00:00 GMT",
-      "image": null,
-      "permalink": "https://provinciagranda.it/sport/pallavolo-emma-politano-allo-stage-nazionale"
     },
     {
       "id": "vnl2027azzurrealviainbrasileaz",
@@ -394,14 +402,6 @@
       "permalink": "https://www.volleyball.it/2026/09/18/notizie/argomenti/europei-femminili/articolo/eurovolley-nikolov-re-dei-punti-plotnytskyi-degli-ace-e-colson-dei-muri.html"
     },
     {
-      "id": "succedevaoggi17settembreilprim",
-      "title": "Succedeva oggi, 17 settembre: Il primo Europeo femminile, Gioli e Nwakalor, il beach azzurro",
-      "excerpt": "Dal primo titolo continentale femminile alle nuove generazioni azzurre, il 17 settembre attraversa...",
-      "createdTime": "Thu, 17 Sep 2026 10:02:15 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Linda_Nwakalor.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/17/notizie/argomenti/vnl-femminile/articolo/succedeva-oggi-17-settembre-il-primo-europeo-femminile-gioli-e-nwakalor-il-beach-azzurro.html"
-    },
-    {
       "id": "antropovaraccontailsuoeuropeoh",
       "title": "Antropova racconta il suo Europeo: “Ho scelto il coraggio, questa estate è storia”",
       "excerpt": "Ekaterina Antropova affida a Instagram una lunga riflessione sul percorso vissuto con l’Italia agli...",
@@ -570,44 +570,12 @@
       "permalink": "https://www.volleyball.it/2026/08/30/notizie/argomenti/internazionale-under/articolo/succedeva-oggi-30-agosto-il-record-di-varsavia-loro-under-19-e-gli-scudetti-di-caorle.html"
     },
     {
-      "id": "mondovolleylealtrenewsdel28ago",
-      "title": "Mondo Volley: Le altre news del 28 agosto 2026: Polonia regina! Cuneo si presenta, Vissotto riparte",
-      "excerpt": "La Polonia di Lavarini ridisegna il tabellone europeo. Club e nazionali entrano nel vivo della...",
-      "createdTime": "Fri, 28 Aug 2026 23:55:00 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Lavarini_Polonia.jpeg",
-      "permalink": "https://www.volleyball.it/2026/08/28/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-del-28-agosto-2026-polonia-regina-cuneo-si-presenta-vissotto-riparte.html"
-    },
-    {
-      "id": "succedevaoggi24agostolitaliamo",
-      "title": "Succedeva oggi, 24 agosto: L’Italia mondiale travolge Cuba, la notte Under 21 col Brasile e il tie-break di Atene",
-      "excerpt": "Il 24 agosto attraversa epoche e generazioni della pallavolo italiana: dalle future campionesse del...",
-      "createdTime": "Mon, 24 Aug 2026 10:30:00 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Egonu_vs_Cuba.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/24/notizie/argomenti/beach-volley/articolo/succedeva-oggi-24-agosto-litalia-mondiale-travolge-cuba-la-notte-under-21-col-brasile-e-il-tie.html"
-    },
-    {
-      "id": "succedevaoggi22agostolavviodel",
-      "title": "Succedeva oggi, 22 agosto: L’avvio del trionfo mondiale, gli Ingrosso campioni e la semifinale olimpica di Pechino",
-      "excerpt": "Il 22 agosto attraversa diverse generazioni della pallavolo italiana. È la data dalla quale prese...",
-      "createdTime": "Sat, 22 Aug 2026 10:00:00 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Italia_festa_vs_Slovacchia_Mondiale_2025.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/22/notizie/argomenti/internazionale/articolo/succedeva-oggi-22-agosto-lavvio-del-trionfo-mondiale-gli-ingrosso-campioni-e-la-semifinale-oli.html"
-    },
-    {
       "id": "eurovolley2026invenditaibiglie",
       "title": "EuroVolley 2026: In vendita i biglietti per semifinali e finali di Milano",
       "excerpt": "Il 25 e 26 settembre l'Unipol Forum ospiterà le quattro gare decisive. Disponibili anche...",
       "createdTime": "Fri, 14 Aug 2026 12:02:44 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/eurovolley-2026-milano-semifinali-finali.jpg",
       "permalink": "https://www.volleyball.it/2026/08/14/notizie/argomenti/vnl-maschile/articolo/eurovolley-2026-in-vendita-i-biglietti-per-semifinali-e-finali-di-milano.html"
-    },
-    {
-      "id": "slovenialimpresadioreficedalla",
-      "title": "Slovenia: L'impresa di Orefice, dalla 30ª posizione alla VNL. \"Trust in the process, abbiamo costruito qualcosa di storico\"",
-      "excerpt": "Che corsa: in appena 26 mesi. Il tecnico italiano racconta la crescita della piccola nazionale...",
-      "createdTime": "Tue, 11 Aug 2026 17:26:13 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Orefice_e_ipad.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/11/notizie/argomenti/a1-femminile/articolo/slovenia-limpresa-di-orefice-dalla-30a-posizione-alla-vnl-trust-in-the-process-abbiamo-costru.html"
     },
     {
       "id": "mondovolleylealtrenewsdel9agos",
@@ -626,20 +594,52 @@
       "permalink": "https://www.volleyball.it/2026/08/08/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-dell8-agosto-2026-michieletto-torna-in-azzurro-vallefoglia-riparte-i.html"
     },
     {
-      "id": "turchiaebrarkarakurtnonancorap",
-      "title": "Turchia, Ebrar Karakurt non è ancora pronta: resta fuori dal roster della Nazionale",
-      "excerpt": "La Federazione Turca ha aggiornato sulle condizioni di Ebrar Karakurt. Gli esami hanno evidenziato...",
-      "createdTime": "Fri, 07 Aug 2026 18:08:06 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/Karakurt_01.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/07/notizie/argomenti/vnl-femminile/articolo/turchia-ebrar-karakurt-non-e-ancora-pronta-resta-fuori-dal-roster-della-nazionale.html"
-    },
-    {
       "id": "vnllesquadrealvianelledizione2",
       "title": "VNL: Le squadre al via nell'edizione 2027",
       "excerpt": "MODENA - Con l'annuncio odierno della FIVB sono decise le squadre della VNL 2027.Torneo...",
       "createdTime": "Wed, 05 Aug 2026 00:27:00 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Squadre_al_via_in_VNL_2027.png",
       "permalink": "https://www.volleyball.it/2026/08/05/notizie/argomenti/vnl-femminile/articolo/vnl-le-squadre-al-via-nelledizione-2027.html"
+    },
+    {
+      "id": "russiafuoridaimondiali2027inpo",
+      "title": "Russia fuori dai Mondiali 2027 in Polonia: \"Ci sarà pochissimo sport e molta politica\" dice il presidente russo Stanislav Shevchenko",
+      "excerpt": "Secondo quanto riportato da BO Sport, la Federazione russa ha scelto di rinunciare...",
+      "createdTime": "Tue, 04 Aug 2026 18:48:49 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Collage_BO_Sport.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-fuori-dai-mondiali-2027-in-polonia-ci-sara-pochissimo-sport-e-molta-politica-dice-il-pres.html"
+    },
+    {
+      "id": "russiainvnl2027lafivballargape",
+      "title": "Russia in VNL 2027: la FIVB allarga però il torneo a 19 squadre",
+      "excerpt": "La FIVB conferma il ritorno delle nazionali russe maschile e femminile nella Volleyball Nations...",
+      "createdTime": "Tue, 04 Aug 2026 13:06:19 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Russia_femminile.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-in-vnl-2027-la-fivb-allarga-pero-il-torneo-a-19-squadre.html"
+    },
+    {
+      "id": "vnlfinalsvinceancoralapolonia3",
+      "title": "VNL Finals: Vince ancora la Polonia. 3-2 agli USA. Slovenia di bronzo",
+      "excerpt": "2 AgostoFinale 1 ° postoUSA - Polonia 2-3 (21-25, 25-23, 27-25, 23-25, 10-15)Durata 2h08'Pubblico:...",
+      "createdTime": "Sun, 02 Aug 2026 16:14:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_campione.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/vnl-maschile/articolo/vnl-finals-vince-ancora-la-polonia-3-2-agli-usa-slovenia-di-bronzo.html"
+    },
+    {
+      "id": "internazionaleipotesidinuovoca",
+      "title": "Internazionale: Ipotesi di nuovo calendario internazionale FIVB dal 2028... 9 mesi per i campionati",
+      "excerpt": "A dicembre e gennaio mondiali e continentali. Più tempo per i campionati?",
+      "createdTime": "Sun, 02 Aug 2026 11:45:36 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/grafica_-_planning_fivb.png",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/superlega/articolo/internazionale-ipotesi-di-nuovo-calendario-internazionale-fivb-dal-2028-9-mesi-per-i-campionati.html"
+    },
+    {
+      "id": "vnllapoloniadinikolagrbicvince",
+      "title": "VNL:  La Polonia di Nikola Grbic vince la VNL 2026. Fornal MVP.  Tutti i risultati, le statistiche, le classifiche",
+      "excerpt": "Tutte le partite degli azzurri e del torneo. Italia chiude al 5° posto",
+      "createdTime": "Sun, 02 Aug 2026 10:23:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_win_VNL.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/risultati/articolo/vnl-il-calendario-completo-della-prima-fase-finali-in-cina.html"
     }
   ]
 }
