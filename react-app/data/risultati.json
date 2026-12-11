@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:33:23.609059+00:00",
+  "generatedAt": "2026-12-11T10:51:39.848291+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -12589,8 +12589,8 @@
       "giornata": "Giornata 9",
       "home": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
       "away": "PALLAVOLO GUBBIO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131639447",
@@ -13088,20 +13088,20 @@
       "status": "in programma"
     },
     {
-      "id": "131644308",
-      "competition": "Under 17 Maschile Girone A",
-      "giornata": "Giornata 8",
-      "home": "SIR MERICAT OLMO",
-      "away": "SIR GIOVANILE MERICAT",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131644307",
       "competition": "Under 17 Maschile Girone A",
       "giornata": "Giornata 8",
       "home": "CITTA DI CASTELLO PALLAVOLO",
       "away": "SCHOOL VOLLEY PERUGIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131644308",
+      "competition": "Under 17 Maschile Girone A",
+      "giornata": "Giornata 8",
+      "home": "SIR MERICAT OLMO",
+      "away": "SIR GIOVANILE MERICAT",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -14339,20 +14339,20 @@
       "status": "disputata"
     },
     {
-      "id": "131641480",
-      "competition": "Under 17 Femminile Girone B",
-      "giornata": "Giornata 10",
-      "home": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
-      "away": "STRIKE TEAM MONTELUCE U17",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131641478",
       "competition": "Under 17 Femminile Girone B",
       "giornata": "Giornata 10",
       "home": "BARTOCCINI SCHOOL VOLLEY",
       "away": "SIRIO PALLAVOLO ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131641480",
+      "competition": "Under 17 Femminile Girone B",
+      "giornata": "Giornata 10",
+      "home": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "away": "STRIKE TEAM MONTELUCE U17",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21425,8 +21425,8 @@
       "id": "131688121",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 1",
-      "home": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
-      "away": "PALLAVOLO CITTA' DI CASTELLO",
+      "home": "PALLAVOLO CITTA' DI CASTELLO",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21452,8 +21452,8 @@
       "id": "131688124",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 2",
-      "home": "TIBER VOLLEY",
-      "away": "UISP VOLLEY UMBERTIDE",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "TIBER VOLLEY",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21470,8 +21470,8 @@
       "id": "131688126",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 3",
-      "home": "UISP VOLLEY UMBERTIDE",
-      "away": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
+      "away": "UISP VOLLEY UMBERTIDE",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21497,8 +21497,8 @@
       "id": "131688129",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 4",
-      "home": "PALLAVOLO CITTA' DI CASTELLO",
-      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "PALLAVOLO CITTA' DI CASTELLO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21506,8 +21506,8 @@
       "id": "131688130",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 4",
-      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "away": "TIBER VOLLEY",
+      "home": "TIBER VOLLEY",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21533,8 +21533,8 @@
       "id": "131688133",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 5",
-      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "away": "POLISPORTIVA DON BOSCO GUBBIO",
+      "home": "POLISPORTIVA DON BOSCO GUBBIO",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21560,8 +21560,8 @@
       "id": "131688136",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 6",
-      "home": "UISP VOLLEY UMBERTIDE",
-      "away": "PALLAVOLO CITTA' DI CASTELLO",
+      "home": "PALLAVOLO CITTA' DI CASTELLO",
+      "away": "UISP VOLLEY UMBERTIDE",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21587,8 +21587,8 @@
       "id": "131688139",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 7",
-      "home": "UISP VOLLEY UMBERTIDE",
-      "away": "TIBER VOLLEY",
+      "home": "TIBER VOLLEY",
+      "away": "UISP VOLLEY UMBERTIDE",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21614,8 +21614,8 @@
       "id": "131688142",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 8",
-      "home": "TIBER VOLLEY",
-      "away": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO GIALLA",
+      "away": "TIBER VOLLEY",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21632,8 +21632,8 @@
       "id": "131688144",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 9",
-      "home": "TIBER VOLLEY",
-      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "TIBER VOLLEY",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21641,8 +21641,8 @@
       "id": "131688145",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 9",
-      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "away": "POLISPORTIVA DON BOSCO GUBBIO",
+      "home": "POLISPORTIVA DON BOSCO GUBBIO",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -21668,8 +21668,8 @@
       "id": "131688148",
       "competition": "Under 12 Femminile Girone A",
       "giornata": "Giornata 10",
-      "home": "PALLAVOLO CITTA' DI CASTELLO",
-      "away": "UISP VOLLEY UMBERTIDE",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "PALLAVOLO CITTA' DI CASTELLO",
       "score": "da disputare",
       "status": "in programma"
     },

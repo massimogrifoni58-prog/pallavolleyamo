@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:36:32.022363+00:00",
+  "generatedAt": "2026-12-11T10:50:40.256821+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -10529,7 +10529,7 @@
         "campionato": "Under 17 Femminile Girone B",
         "giornata": "10",
         "data": "2026-12-14",
-        "ora": "17:00",
+        "ora": "19:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
         "ospite": "STRIKE TEAM MONTELUCE U17",
         "risultato": null,
@@ -12122,8 +12122,12 @@
         "ora": "20:30",
         "casa": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
         "ospite": "PALLAVOLO GUBBIO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-16",
+          "25-20"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-a-25",
@@ -25959,8 +25963,8 @@
         "id": "giov-under-17-maschile-girone-a-23",
         "campionato": "Under 17 Maschile Girone A",
         "giornata": "8",
-        "data": "2026-12-15",
-        "ora": "18:30",
+        "data": "2027-02-03",
+        "ora": "20:00",
         "casa": "SIR MERICAT OLMO",
         "ospite": "SIR GIOVANILE MERICAT",
         "risultato": null,
@@ -27040,8 +27044,8 @@
         "id": "giov-under-14-femminile-girone-a-4",
         "campionato": "Under 14 Femminile Girone A",
         "giornata": "2",
-        "data": "2027-01-07",
-        "ora": "16:30",
+        "data": "2027-01-08",
+        "ora": "17:30",
         "casa": "TRESTINA VOLLEY",
         "ospite": "TIBER VOLLEY",
         "risultato": null,
