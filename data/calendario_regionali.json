@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:26:56.418837+00:00",
+  "generatedAt": "2026-12-12T21:24:10.237541+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -1006,8 +1006,12 @@
         "ora": "21:00",
         "casa": "VOLLEY BORGO ALTOTEVERE",
         "ospite": "VOLLEY CASCIA SPOLETO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "17-25",
+          "19-25",
+          "18-25"
+        ]
       },
       {
         "id": "serie-c-maschile-51",
@@ -8369,8 +8373,12 @@
         "ora": "21:00",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "SIR ITS UMBRIA ACADEMY ASSISI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-19",
+          "25-22"
+        ]
       },
       {
         "id": "serie-d-maschile-61",
@@ -18681,8 +18689,12 @@
         "ora": "20:45",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO 2D",
         "ospite": "ELLERA VOLLEY BLU",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "22-25",
+          "21-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-19",
@@ -20469,8 +20481,12 @@
         "ora": "20:30",
         "casa": "UMBRIA VOLLEY ACADEMY SECONDA",
         "ospite": "PMU MARSCIANO BLU",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "23-25",
+          "12-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-d-21",
