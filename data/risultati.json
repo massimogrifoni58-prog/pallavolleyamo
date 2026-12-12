@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:42:04.826737+00:00",
+  "generatedAt": "2026-12-12T10:57:23.373219+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -1843,8 +1843,8 @@
       "giornata": "Giornata 9",
       "home": "SAN MARIANO VOLLEY",
       "away": "UISP VOLLEY UMBERTIDE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-1",
+      "status": "disputata"
     },
     {
       "id": "131626993",
@@ -16418,11 +16418,11 @@
       "status": "disputata"
     },
     {
-      "id": "131659145",
+      "id": "131659147",
       "competition": "Under 15 Femminile Girone B",
       "giornata": "Giornata 7",
-      "home": "BARTOCCINI SCHOOL VOLLEY",
-      "away": "FOLIGNO U15 ROSA",
+      "home": "SIR PERUGIA",
+      "away": "SIRIO PALLAVOLO ROSSA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -16436,11 +16436,11 @@
       "status": "in programma"
     },
     {
-      "id": "131659147",
+      "id": "131659145",
       "competition": "Under 15 Femminile Girone B",
       "giornata": "Giornata 7",
-      "home": "SIR PERUGIA",
-      "away": "SIRIO PALLAVOLO ROSSA",
+      "home": "BARTOCCINI SCHOOL VOLLEY",
+      "away": "FOLIGNO U15 ROSA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -22010,8 +22010,8 @@
       "id": "131688186",
       "competition": "Under 12 Femminile Girone C",
       "giornata": "Giornata 3",
-      "home": "TRESTINA VOLLEY",
-      "away": "SIR ASSISI",
+      "home": "SIR ASSISI",
+      "away": "TRESTINA VOLLEY",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -22037,8 +22037,8 @@
       "id": "131688189",
       "competition": "Under 12 Femminile Girone C",
       "giornata": "Giornata 4",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SPELLO VOLLEY",
+      "home": "SPELLO VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -22145,8 +22145,8 @@
       "id": "131688201",
       "competition": "Under 12 Femminile Girone C",
       "giornata": "Giornata 8",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "SPELLO VOLLEY",
+      "home": "SPELLO VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -22172,8 +22172,8 @@
       "id": "131688204",
       "competition": "Under 12 Femminile Girone C",
       "giornata": "Giornata 9",
-      "home": "VIANDER ACTON BASTIA",
-      "away": "TRESTINA VOLLEY",
+      "home": "TRESTINA VOLLEY",
+      "away": "VIANDER ACTON BASTIA",
       "score": "da disputare",
       "status": "in programma"
     },

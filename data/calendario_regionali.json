@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:47:57.067202+00:00",
+  "generatedAt": "2026-12-12T10:55:57.866483+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -2934,8 +2934,13 @@
         "ora": "20:45",
         "casa": "SAN MARIANO VOLLEY",
         "ospite": "UISP VOLLEY UMBERTIDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-23",
+          "25-15",
+          "22-25",
+          "25-9"
+        ]
       },
       {
         "id": "serie-c-femminile-51",
@@ -19405,7 +19410,7 @@
         "campionato": "2 Divisione Femminile Girone C",
         "giornata": "5",
         "data": "2026-12-21",
-        "ora": "18:15",
+        "ora": "17:30",
         "casa": "PMU MARSCIANO",
         "ospite": "REBELS ASSISI 2D PEACH",
         "risultato": null,
@@ -22581,8 +22586,8 @@
         "id": "giov-under-15-femminile-girone-b-18",
         "campionato": "Under 15 Femminile Girone B",
         "giornata": "7",
-        "data": "2026-12-17",
-        "ora": "18:00",
+        "data": "2026-12-18",
+        "ora": "18:15",
         "casa": "BARTOCCINI SCHOOL VOLLEY",
         "ospite": "FOLIGNO U15 ROSA",
         "risultato": null,
@@ -22603,8 +22608,8 @@
         "id": "giov-under-15-femminile-girone-b-20",
         "campionato": "Under 15 Femminile Girone B",
         "giornata": "7",
-        "data": "2026-12-17",
-        "ora": "20:00",
+        "data": "2026-12-15",
+        "ora": "17:15",
         "casa": "SIR PERUGIA",
         "ospite": "SIRIO PALLAVOLO ROSSA",
         "risultato": null,
