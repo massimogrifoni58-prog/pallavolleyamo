@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:46:23.258699+00:00",
+  "generatedAt": "2026-12-13T20:42:56.632284+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -8387,8 +8387,13 @@
         "ora": "19:00",
         "casa": "STRIKE TEAM MONTELUCE",
         "ospite": "UNILAB  PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-23",
+          "14-25",
+          "25-17",
+          "26-24"
+        ]
       },
       {
         "id": "serie-d-maschile-59",
