@@ -156,7 +156,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
               <th className="ci-nomob" title="Ultime 5 partite, la più recente a destra">Forma</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody key={vista + "|" + righe.length} className="ci-corpo">
             {ordinate.map((s, idx) => {
               const mia = evidenzia && evidenzia(s.nome);
               const evid = (q && nomeSq(s.nome).toLowerCase().includes(q)) || mia;
@@ -172,7 +172,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                     tabIndex={0}
                     onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setAperta(isOpen ? null : s.nome); } }}
                     aria-expanded={isOpen}
-                    style={{ "--i": idx }}
+                    style={{ "--i": idx, "--w": Math.max(4, (s.pts / maxPts) * 100) + "%" }}
                   >
                     <td className="classifica-table__pos">
                       <span className={"classifica-pos" + (s.pos <= 3 ? " classifica-pos--" + s.pos : "")}>{s.pos}</span>
@@ -183,10 +183,11 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                       ) : null}
                     </td>
                     <td className="classifica-table__nome">
+                      <span className="ci-riemp" aria-hidden="true" />
                       <span className="ci-nome">{nomeSq(s.nome)}</span>
                       <span className="ci-forma ci-forma--mob" aria-hidden="true">
                         {ultime.map((p, i) => (
-                          <span key={i} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}>{p.vinti > p.persi ? "V" : "P"}</span>
+                          <span key={i} style={{ "--k": i }} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}>{p.vinti > p.persi ? "V" : "P"}</span>
                         ))}
                       </span>
                     </td>
@@ -197,13 +198,12 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                     <td className="ci-nomob">{s.sp}</td>
                     <td className="ci-qs ci-nomob">{fmtQs(s.qs)}</td>
                     <td className="classifica-table__pts ci-pts">
-                      <span className="ci-pts__barra" style={{ "--w": (s.pts / maxPts) * 100 + "%" }} aria-hidden="true" />
                       <span className="ci-pts__num">{s.pts}</span>
                     </td>
                     <td className="ci-nomob">
                       <span className="ci-forma">
                         {ultime.map((p, i) => (
-                          <span key={i} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}
+                          <span key={i} style={{ "--k": i }} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}
                             title={`${p.vinti > p.persi ? "Vinta" : "Persa"} ${p.vinti}-${p.persi} ${p.casa ? "contro" : "a casa di"} ${nomeSq(p.avv)}`}>
                             {p.vinti > p.persi ? "V" : "P"}
                           </span>
