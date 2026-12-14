@@ -1,72 +1,139 @@
 {
-  "punti": [
-    {
-      "id": "2026-12-07-1",
-      "pagina": "nazionali",
-      "data": "2026-12-07",
-      "categoria": "Superlega",
-      "titolo": "Perugia chiude l'andata in testa, ma il primo set ha fatto tremare",
-      "commento": "Domenica al PalaBarton Energy la Sir Susa Scai ha battuto Verona 3-1 davanti a 4305 spettatori e chiude l'andata in testa. Il primo set l'ha buttato via, 19-25, con Verona sul 7-13 e Lorenzetti già al secondo time out. Poi due ace di fila di Plotnytskyi in apertura di secondo e nessuna storia fino in fondo (25-14, 25-17, 25-15). Verona ha giocato un bel set e basta, dal secondo in poi la differenza di qualità si è vista tutta. Ora c'è il Mondiale per Club in Polonia, dal 15 al 20 dicembre."
-    },
-    {
-      "id": "2026-12-07-2",
-      "pagina": "terni",
-      "data": "2026-12-07",
-      "categoria": "A3 maschile",
-      "squadra": "Terni Volley Academy",
-      "titolo": "Dragons battuti a Corigliano, la partita era da chiudere prima",
-      "commento": "A Corigliano la Terni Volley Academy ha perso 3-2 contro una squadra che non aveva ancora vinto in campionato. Primo set perso ai vantaggi (26-24), secondo vinto sempre ai vantaggi (25-27), terzo gestito con ordine (22-25). Poi nel quarto i Dragons hanno mollato e nel quinto sono partiti sotto 5-0. Rimonta fino al 14-13, poi l'errore in battuta di Caporossi e 15-13 per i padroni di casa. Il punto porta Terni a quota 10, ma è la terza sconfitta di fila e dopo essere stati avanti 2-1 il rammarico è tutto lì."
-    },
-    {
-      "id": "2026-12-08-1",
-      "pagina": "nazionali",
-      "data": "2026-12-08",
-      "categoria": "A2 femminile",
-      "titolo": "La Bartoccini cade a Monviso e perde il primo posto",
-      "commento": "La Bartoccini +energia ha perso 3-0 a Monviso (25-18, 25-22, 25-22) e ora è seconda, a due punti. Si ferma a nove la serie di vittorie, contro una squadra che ha trovato 17 punti da Enneking e 16 da Pistolesi. Nei due set finali Perugia è rimasta lì, sul 20 pari e sul 18 pari, ma gli ultimi punti li ha sempre fatti Monviso. La partita è finita nel primo set: sotto 17-11 non c'è stata più storia. Prossima trasferta a Cremona, contro la Cremonese."
-    },
-    {
-      "id": "2026-12-08-2",
-      "pagina": "regionali",
-      "data": "2026-12-08",
-      "categoria": "Serie C femminile",
-      "squadra": "Amerina",
-      "titolo": "Amerina, a Ellera un set vinto e poi la rimonta delle padrone di casa",
-      "commento": "Sabato a Ellera l'Amerina è partita bene e il primo set l'ha portato a casa, 22-25. Poi la partita è girata: 25-21, 25-16, 25-17 e un 3-1 che lascia la squadra di Amelia in fondo alla Serie C femminile, con 2 punti in otto gare. L'unica vittoria resta il tie-break sul campo della School Volley a metà novembre. Il 19 dicembre c'è la trasferta di Fossato, anche loro nelle ultime posizioni: è la partita da non sbagliare."
-    },
-    {
-      "id": "2026-12-09-1",
-      "pagina": "regionali",
-      "data": "2026-12-09",
-      "categoria": "Settore giovanile",
-      "squadra": "Colleluna San Gemini",
-      "titolo": "San Gemini punta sui giovani e nell'ultimo turno incassa tre vittorie",
-      "commento": "In agosto il San Gemini aveva deciso di non iscriversi alla Serie C per puntare sul vivaio, e l'ultimo turno gli dà ragione. L'Under 15 di Moroni ha battuto l'Arrone 3-2 dopo una partita lunghissima e sta da sola al terzo posto con 10 punti. L'Under 14 di Montineri ha vinto 3-1 a Orvieto, in casa della capolista, e ora comanda con 12 punti, due più delle orvietane. Tris con l'Under 13 di Arbuatti, 3-0 sul Narni, prima vittoria dopo due tie-break persi. La scelta sta già pagando."
-    },
-    {
-      "id": "2026-12-09-2",
-      "pagina": "perugia",
-      "data": "2026-12-09",
-      "categoria": "Serie C maschile",
-      "titolo": "Marsciano a punteggio pieno, la School Volley resta a un passo",
-      "commento": "Otto partite e otto vittorie per l'Energy Pmu Marsciano in Serie C maschile. Sabato con l'Orte è finita 3-0, ma il primo set è andato ai vantaggi, 27-25, prima del 25-17 e del 25-22. Dietro la Menchetti School Volley Perugia tiene il passo: 3-1 alla Sir Its Umbria Academy Perugia e un punto di distanza con una gara in meno. Lo scontro diretto è il 16 gennaio a Perugia."
-    },
-    {
-      "id": "2026-12-10-1",
-      "pagina": "terni",
-      "data": "2026-12-10",
-      "categoria": "Serie D femminile",
-      "squadra": "Narni Sport Academy",
-      "titolo": "Narni Sport Academy, a Cannara i punti pieni non sono arrivati",
-      "commento": "A Cannara servivano punti pieni, e invece è arrivato un altro 0-3. Il Narni Sport Academy ha perso con la terza del girone B di Serie D femminile, dopo lo stesso risultato in casa con il Tuder. La squadra era sesta con 11 punti dopo sei giornate, ma due partite senza vincere un set cambiano il discorso. La zona alta adesso è più lontana di quanto sembrasse, e contro chi sta sotto non si può più sbagliare."
-    },
-    {
-      "id": "2026-12-10-2",
-      "pagina": "perugia",
-      "data": "2026-12-10",
-      "categoria": "Serie D femminile",
-      "titolo": "Girone A di Serie D, tre perugine in testa a quota 15",
-      "commento": "Dopo sei giornate nel girone A di Serie D femminile comandano in tre a 15 punti, tutte del perugino. L'OMG Ponte Valleceppi ha vinto a Gubbio al tie-break dopo essere stata sotto 2-0. Anche la Sirio Perugia ha chiuso al quinto set, 3-2 sul campo delle Blue Panthers. L'Emmepi Group Ponte Felcino ha fatto prima, 0-3 a Gualdo Tadino con un terzo set da 10-25. La più solida sembra Ponte Felcino, l'unica che non ha sofferto."
-    }
-  ]
+ "punti": [
+  {
+   "id": "2026-12-07-1",
+   "pagina": "nazionali",
+   "data": "2026-12-07",
+   "categoria": "Superlega",
+   "titolo": "Perugia chiude l'andata in testa, ma il primo set ha fatto tremare",
+   "commento": "Domenica al PalaBarton Energy la Sir Susa Scai ha battuto Verona 3-1 davanti a 4305 spettatori e chiude l'andata in testa. Il primo set l'ha buttato via, 19-25, con Verona sul 7-13 e Lorenzetti già al secondo time out. Poi due ace di fila di Plotnytskyi in apertura di secondo e nessuna storia fino in fondo (25-14, 25-17, 25-15). Verona ha giocato un bel set e basta, dal secondo in poi la differenza di qualità si è vista tutta. Ora c'è il Mondiale per Club in Polonia, dal 15 al 20 dicembre."
+  },
+  {
+   "id": "2026-12-07-2",
+   "pagina": "terni",
+   "data": "2026-12-07",
+   "categoria": "A3 maschile",
+   "squadra": "Terni Volley Academy",
+   "titolo": "Dragons battuti a Corigliano, la partita era da chiudere prima",
+   "commento": "A Corigliano la Terni Volley Academy ha perso 3-2 contro una squadra che non aveva ancora vinto in campionato. Primo set perso ai vantaggi (26-24), secondo vinto sempre ai vantaggi (25-27), terzo gestito con ordine (22-25). Poi nel quarto i Dragons hanno mollato e nel quinto sono partiti sotto 5-0. Rimonta fino al 14-13, poi l'errore in battuta di Caporossi e 15-13 per i padroni di casa. Il punto porta Terni a quota 10, ma è la terza sconfitta di fila e dopo essere stati avanti 2-1 il rammarico è tutto lì."
+  },
+  {
+   "id": "2026-12-08-1",
+   "pagina": "nazionali",
+   "data": "2026-12-08",
+   "categoria": "A2 femminile",
+   "titolo": "La Bartoccini cade a Monviso e perde il primo posto",
+   "commento": "La Bartoccini +energia ha perso 3-0 a Monviso (25-18, 25-22, 25-22) e ora è seconda, a due punti. Si ferma a nove la serie di vittorie, contro una squadra che ha trovato 17 punti da Enneking e 16 da Pistolesi. Nei due set finali Perugia è rimasta lì, sul 20 pari e sul 18 pari, ma gli ultimi punti li ha sempre fatti Monviso. La partita è finita nel primo set: sotto 17-11 non c'è stata più storia. Prossima trasferta a Cremona, contro la Cremonese."
+  },
+  {
+   "id": "2026-12-08-2",
+   "pagina": "regionali",
+   "data": "2026-12-08",
+   "categoria": "Serie C femminile",
+   "squadra": "Amerina",
+   "titolo": "Amerina, a Ellera un set vinto e poi la rimonta delle padrone di casa",
+   "commento": "Sabato a Ellera l'Amerina è partita bene e il primo set l'ha portato a casa, 22-25. Poi la partita è girata: 25-21, 25-16, 25-17 e un 3-1 che lascia la squadra di Amelia in fondo alla Serie C femminile, con 2 punti in otto gare. L'unica vittoria resta il tie-break sul campo della School Volley a metà novembre. Il 19 dicembre c'è la trasferta di Fossato, anche loro nelle ultime posizioni: è la partita da non sbagliare."
+  },
+  {
+   "id": "2026-12-09-1",
+   "pagina": "regionali",
+   "data": "2026-12-09",
+   "categoria": "Settore giovanile",
+   "squadra": "Colleluna San Gemini",
+   "titolo": "San Gemini punta sui giovani e nell'ultimo turno incassa tre vittorie",
+   "commento": "In agosto il San Gemini aveva deciso di non iscriversi alla Serie C per puntare sul vivaio, e l'ultimo turno gli dà ragione. L'Under 15 di Moroni ha battuto l'Arrone 3-2 dopo una partita lunghissima e sta da sola al terzo posto con 10 punti. L'Under 14 di Montineri ha vinto 3-1 a Orvieto, in casa della capolista, e ora comanda con 12 punti, due più delle orvietane. Tris con l'Under 13 di Arbuatti, 3-0 sul Narni, prima vittoria dopo due tie-break persi. La scelta sta già pagando."
+  },
+  {
+   "id": "2026-12-09-2",
+   "pagina": "perugia",
+   "data": "2026-12-09",
+   "categoria": "Serie C maschile",
+   "titolo": "Marsciano a punteggio pieno, la School Volley resta a un passo",
+   "commento": "Otto partite e otto vittorie per l'Energy Pmu Marsciano in Serie C maschile. Sabato con l'Orte è finita 3-0, ma il primo set è andato ai vantaggi, 27-25, prima del 25-17 e del 25-22. Dietro la Menchetti School Volley Perugia tiene il passo: 3-1 alla Sir Its Umbria Academy Perugia e un punto di distanza con una gara in meno. Lo scontro diretto è il 16 gennaio a Perugia."
+  },
+  {
+   "id": "2026-12-10-1",
+   "pagina": "terni",
+   "data": "2026-12-10",
+   "categoria": "Serie D femminile",
+   "squadra": "Narni Sport Academy",
+   "titolo": "Narni Sport Academy, a Cannara i punti pieni non sono arrivati",
+   "commento": "A Cannara servivano punti pieni, e invece è arrivato un altro 0-3. Il Narni Sport Academy ha perso con la terza del girone B di Serie D femminile, dopo lo stesso risultato in casa con il Tuder. La squadra era sesta con 11 punti dopo sei giornate, ma due partite senza vincere un set cambiano il discorso. La zona alta adesso è più lontana di quanto sembrasse, e contro chi sta sotto non si può più sbagliare."
+  },
+  {
+   "id": "2026-12-10-2",
+   "pagina": "perugia",
+   "data": "2026-12-10",
+   "categoria": "Serie D femminile",
+   "titolo": "Girone A di Serie D, tre perugine in testa a quota 15",
+   "commento": "Dopo sei giornate nel girone A di Serie D femminile comandano in tre a 15 punti, tutte del perugino. L'OMG Ponte Valleceppi ha vinto a Gubbio al tie-break dopo essere stata sotto 2-0. Anche la Sirio Perugia ha chiuso al quinto set, 3-2 sul campo delle Blue Panthers. L'Emmepi Group Ponte Felcino ha fatto prima, 0-3 a Gualdo Tadino con un terzo set da 10-25. La più solida sembra Ponte Felcino, l'unica che non ha sofferto."
+  },
+  {
+   "id": "2026-12-14-1",
+   "pagina": "nazionali",
+   "data": "2026-12-14",
+   "categoria": "Superlega",
+   "titolo": "Sir Perugia in Polonia, si parte subito col Sada Cruzeiro",
+   "commento": "I Block Devils sono a Katowice per il Mondiale per Club e lo giocano da campioni in carica. Martedì alle 20:30 c'è subito il Sada Cruzeiro, poi Al Ahly mercoledì e Jakarta giovedì, sempre alle 20:30. Il girone è a quattro e la prima sera pesa più delle altre due messe insieme. In campionato la squadra di Lorenzetti ha chiuso l'andata con 11 vittorie su 11 e 30 punti, quindi la testa è libera. Semifinali e finali a Częstochowa, il 19 e il 20 dicembre."
+  },
+  {
+   "id": "2026-12-14-2",
+   "pagina": "terni",
+   "data": "2026-12-14",
+   "categoria": "A3 maschile",
+   "squadra": "Terni Volley Academy",
+   "titolo": "Terni Volley Academy, contro Taviano vince la testa",
+   "commento": "Al tie-break, 15-13, con Taviano che per due volte aveva rimesso in pari la partita. Il quarto set lasciato 17-25 poteva essere l'inizio della fine e invece la Terni Volley Academy ha tenuto nel quinto. Sono 2 punti che portano la squadra a quota 12, sesta nel girone Blu di A3, con 4 vittorie e 5 sconfitte. Contro chi sta dietro in classifica bisogna vincere sempre, anche soffrendo. Così è andata."
+  },
+  {
+   "id": "2026-12-15-1",
+   "pagina": "nazionali",
+   "data": "2026-12-15",
+   "categoria": "A2 femminile",
+   "titolo": "Bartoccini, a Cremona due set facili e poi la fatica",
+   "commento": "25-18 e 25-16, poi la Bartoccini +energia si è spenta e Cremona, penultima, è arrivata al tie-break vincendo anche un quarto set ai vantaggi, 28-26. Il quinto è finito 16-14 per Perugia. Due punti invece di tre, e la classifica dice seconda a 29, appaiata a Busto Arsizio, con Monviso a 32. Mercoledì sera al palazzetto arriva Messina, quattordicesima. Con le prime così vicine, un altro set regalato costerebbe caro."
+  },
+  {
+   "id": "2026-12-15-2",
+   "pagina": "regionali",
+   "data": "2026-12-15",
+   "categoria": "Serie C maschile",
+   "titolo": "Serie C, la Menchetti passa ad Assisi e resta da sola",
+   "commento": "Ad Assisi la Menchetti School Volley Perugia ha perso il primo set, ha vinto i due dopo, si è fatta riprendere 25-23 nel quarto e ha chiuso 15-11 al quinto. Otto partite, otto vittorie, 23 punti. Lo stesso pomeriggio Marsciano ha perso la prima, 3-2 sul campo della SIR ITS Umbria Academy Perugia con un tie-break senza storia (15-4). Ora Marsciano ha gli stessi 23 punti ma una gara in più. Italchimici è terza a 22. Il campionato, per adesso, lo decide la capolista."
+  },
+  {
+   "id": "2026-12-16-1",
+   "pagina": "perugia",
+   "data": "2026-12-16",
+   "categoria": "Serie D femminile",
+   "titolo": "Valleceppi-Ponte Felcino, una partita che ne valeva due",
+   "commento": "Prima contro seconda nel girone A di Serie D, e la OMG Volley Ponte Valleceppi l'ha vinta 3-2 dopo averla quasi buttata. Avanti 2-0 (28-26, 25-22), ha preso 11-25 e 10-25 da Ponte Felcino, poi si è ripresa nel quinto, 15-11. Valleceppi resta imbattuta, 8 su 8 e 20 punti. Ponte Felcino è a 19, a un punto. Due set persi così male, in una sfida da primato, non si dimenticano in fretta."
+  },
+  {
+   "id": "2026-12-16-2",
+   "pagina": "terni",
+   "data": "2026-12-16",
+   "categoria": "Serie D femminile",
+   "squadra": "Narni Sport Academy",
+   "titolo": "Narni Sport Academy, due set ai vantaggi contro la capolista",
+   "commento": "Il 3-0 della Lynx Acquasparta a Narni racconta poco. I primi due set sono finiti 27-25 tutti e due, e lì la Narni Sport Academy c'era. Nel terzo (17-25) la differenza si è vista. Lynx è prima nel girone B con 8 vittorie su 8, 23 punti e appena 4 set persi in tutto il campionato. Narni è settima con 11 punti, metà classifica. Contro una squadra così, giocarsela per due set non è poco."
+  },
+  {
+   "id": "2026-12-17-1",
+   "pagina": "regionali",
+   "data": "2026-12-17",
+   "categoria": "Prima Divisione femminile",
+   "squadra": "Colleluna San Gemini",
+   "titolo": "Prima Divisione, Colleluna e Arrone fanno 3-0",
+   "commento": "Sabato pomeriggio pulito per le ternane del girone B. Colleluna Volley San Gemini ha battuto Spello 3-0 (25-22, 25-21, 25-15), con l'ultimo set chiuso in scioltezza. Arrone ha fatto lo stesso contro Foligno, tre set tutti finiti 25-21. Colleluna è quarta a 11 punti, Arrone quinta a 10. Davanti c'è Marconi Monini, 5 su 5 e 15 punti. Sono solo 5 giornate, ma il gruppo dietro la prima è stretto e le due ternane ci sono dentro."
+  },
+  {
+   "id": "2026-12-17-2",
+   "pagina": "perugia",
+   "data": "2026-12-17",
+   "categoria": "A3 maschile",
+   "titolo": "ErmGroup Altotevere, la rimonta su Mantova vale un punto",
+   "commento": "Sotto 0-2 contro Mantova, la capolista del girone Bianco, l'ErmGroup Altotevere ha vinto il terzo 25-14 e il quarto 25-17. Poi il tie-break, perso 11-15. Un punto solo, ma contro la squadra che in 9 giornate ha perso una volta sola. Altotevere è terza con 18 punti, Mantova prima a 23, Acqui Terme in mezzo a 20. Domenica 20 dicembre si va a Ciriè, che ne ha 11."
+  }
+ ]
 }
