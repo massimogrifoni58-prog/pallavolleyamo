@@ -1,7 +1,7 @@
 {
-  "aggiornamento": "2026-12-07",
-  "settimana": "7 – 13 dicembre 2026",
-  "commento": "Weekend del 5 e 6 dicembre: 30 gare tra campionati nazionali e Serie C e D, 5 decise al quinto set.",
+  "aggiornamento": "2026-12-14",
+  "settimana": "14 – 20 dicembre 2026",
+  "commento": "Weekend del 12 e 13 dicembre: 31 gare tra campionati nazionali e Serie C e D, 3 decise al quinto set.",
   "derby": {
     "titolo": "Derby Città di Castello – Marsciano",
     "nota": "Serie B2 femminile, girone G. All'andata ha vinto Marsciano 3-0.",
@@ -96,6 +96,10 @@
   },
   "archivio": [
     {
+      "settimana": "7 – 13 dicembre 2026",
+      "commento": "Weekend del 5 e 6 dicembre: 30 gare tra campionati nazionali e Serie C e D, 5 decise al quinto set."
+    },
+    {
       "settimana": "30 novembre – 6 dicembre 2026",
       "commento": "Weekend del 28 e 29 novembre: 35 gare tra campionati nazionali e Serie C e D, 5 decise al quinto set."
     },
@@ -128,35 +132,29 @@
       "commento": "Settimana di avvio per il volley umbro. Tra le donne la Bartoccini ha perso 3-1 a Busto Arsizio e domenica 11 ottobre torna al PalaBarton Energy contro Leonessa Altamura; in B2 si comincia il 17 e 18 ottobre e Città di Castello si è presentata in piazza il 5 ottobre. Tra gli uomini il campionato parte il 18 ottobre, con Sir Susa Scai Perugia a Cuneo e Terni Volley Academy a Sorrento."
     }
   ],
-  "titolo": "Il volley umbro nel weekend del 5 e 6 dicembre: risultati e partite da segnare",
-  "occhiello": "La Settimana Volley · Umbria, 7 – 13 dicembre 2026",
+  "titolo": "Il volley umbro nel weekend del 12 e 13 dicembre: risultati e partite da segnare",
+  "occhiello": "La Settimana Volley · Umbria, 14 – 20 dicembre 2026",
   "sezioni": [
     {
       "titolo": "",
       "testo": [
-        "Il weekend del 5 e 6 dicembre in breve: 30 gare giocate tra campionati nazionali e Serie C e D, 5 delle quali decise al quinto set.",
-        "La settimana che inizia ha già un appuntamento da segnare: lunedì 7 dicembre, ore 18:30, V. Narni S.A. – Marconi Monini-Terni Volley Accademy (Under 17 maschile)."
-      ]
-    },
-    {
-      "titolo": "Superlega",
-      "testo": [
-        "Sir Susa Scai Perugia ha avuto la meglio su Rana Verona per 3-1."
+        "Il weekend del 12 e 13 dicembre in breve: 31 gare giocate tra campionati nazionali e Serie C e D, 3 delle quali decise al quinto set.",
+        "La settimana che inizia ha già un appuntamento da segnare: lunedì 14 dicembre, ore 18:45, Pgs Bosico Volley Green Bartoccini Gioiellerie – G.R Impianti E Thai - Narni (Under 17 femminile)."
       ]
     },
     {
       "titolo": "A2 femminile, A3 e Serie B",
       "testo": [
-        "Serie A2 femminile: Wash4Green Monviso Volley ha superato Bartoccini +Energia Perugia senza concedere set.",
-        "Serie A3 maschile: Sav Trebaseleghe ha vinto in trasferta al tie-break contro Ermgroup Altotevere e Maricor Corigliano ha vinto al tie-break contro Terni Volley Academy."
+        "Serie A2 femminile: Bartoccini +Energia Perugia ha vinto in trasferta al tie-break contro Caldaie Melgari Vbc Cremonese.",
+        "Serie A3 maschile: Gabbiano Farmamed Mantova ha vinto in trasferta al tie-break contro Ermgroup Altotevere e Terni Volley Academy ha vinto al tie-break contro Pag Volley Taviano."
       ],
       "foto": "/articoli/campionato-nazionale-serie-b-m-gir-e-mvnk58q3.jpg"
     },
     {
       "titolo": "Serie C",
       "testo": [
-        "Serie C maschile: 6 gare, 3 vittorie in casa e 2 successi per 3-0. Da ricordare: Volley Borgo Altotevere ha vinto in trasferta al tie-break contro Città di Castello Pallavolo (quinto set 15-10); Promovideo Strike Team Monteluce ha rimontato un set di svantaggio e ha battuto Sir ITS Umbria Academy Assisi per 3-1.",
-        "Serie C femminile: 5 gare, 3 vittorie in casa e 1 successi per 3-0. Da ricordare: Uisp Volley Umbertide ha vinto al tie-break contro The Galleon Pub Marsciano (quinto set 15-13); Ellera Volley ha rimontato un set di svantaggio e ha battuto Amerina Pallavolo per 3-1.",
+        "Serie C maschile: 5 gare, 2 vittorie in casa e 3 successi per 3-0. Da ricordare: Menchetti School Volley Perugia ha vinto in trasferta al tie-break contro Sir ITS Umbria Academy Assisi (quinto set 15-11); Sir ITS Umbria Academy Perugia ha vinto al tie-break contro Energy Pmu Marsciano (quinto set 15-4).",
+        "Serie C femminile: 5 gare, 3 vittorie in casa e 3 successi per 3-0. Da ricordare: Trevi Volley ha rimontato un set di svantaggio e ha battuto The Galleon Pub Marsciano per 3-1.",
         "Tutti i risultati sono nella pagina \"Il weekend in Umbria\"."
       ],
       "foto": "/articoli/serie-c-femminile-spello-foligno-conquis-mvnj0m7f.jpg"
@@ -164,8 +162,8 @@
     {
       "titolo": "Serie D",
       "testo": [
-        "Serie D femminile: 10 gare, 9 vittorie in casa e 5 successi per 3-0. Da ricordare: Ed.I.Tec. Cannara Volley ha superato Narni Sport Academy senza concedere set; Orvieto Volley Academy ha vinto al tie-break contro Foligno Volley (quinto set 18-16).",
-        "Serie D maschile: 5 gare, 2 vittorie in casa e 5 successi per 3-0. Da ricordare: Sir ITS Umbria Academy Perugia ha superato Sigillo Volley senza concedere set; Marchetti Pro Vitt Chiusi ha vinto in trasferta contro Volley Borgo Altotevere senza perdere set.",
+        "Serie D femminile: 11 gare, 5 vittorie in casa e 9 successi per 3-0. Da ricordare: Menchetti School Volley Perugia ha superato Sirio Perugia senza concedere set; Lynx Acquasparta Volley ha vinto in trasferta contro Narni Sport Academy senza perdere set.",
+        "Serie D maschile: 7 gare, 4 vittorie in casa e 4 successi per 3-0. Da ricordare: Sir ITS Umbria Academy Perugia ha vinto in trasferta contro Volley Castiglione del Lago senza perdere set; Orvieto Volley Academy ha chiuso i conti con Sir ITS Umbria Academy Assisi in tre set.",
         "Tutti i risultati sono nella pagina \"Il weekend in Umbria\"."
       ],
       "foto": "/news/fb122294509094086532.jpg"
@@ -173,33 +171,33 @@
     {
       "titolo": "La settimana che inizia",
       "testo": [
-        "Da lunedì 7 a domenica 13 dicembre sono in programma almeno 138 partite tra campionati nazionali e Serie C e D.",
-        "Da tenere d'occhio: lunedì 7 dicembre alle 18:30, V. Narni S.A. – Marconi Monini-Terni Volley Accademy (Under 17 maschile); mercoledì 9 dicembre alle 18:00, Colleluna Volley San Gemini – Amerina Pallavolo (Under 14 femminile); mercoledì 9 dicembre alle 19:00, Free Gas & Luce Narni – Pmu Marsciano Bianca (Under 15 femminile)."
+        "Da lunedì 14 a domenica 20 dicembre sono in programma almeno 141 partite tra campionati nazionali e Serie C e D.",
+        "Da tenere d'occhio: lunedì 14 dicembre alle 18:45, Pgs Bosico Volley Green Bartoccini Gioiellerie – G.R Impianti E Thai - Narni (Under 17 femminile); lunedì 14 dicembre alle 19:00, Farmacia Angelici Arrone – Marconi Monini Pallavolo Blu (Under 17 femminile); martedì 15 dicembre alle 16:30, Narni Sport Academy – Marconi Monini Pallavolo (Under 14 femminile)."
       ]
     },
     {
       "titolo": "Da segnare in calendario",
       "elenco": [
-        "Lunedì 7 dicembre, ore 18:30: V. Narni S.A. – Marconi Monini-Terni Volley Accademy (Under 17 maschile)",
-        "Mercoledì 9 dicembre, ore 18:00: Colleluna Volley San Gemini – Amerina Pallavolo (Under 14 femminile)",
-        "Mercoledì 9 dicembre, ore 19:00: Free Gas & Luce Narni – Pmu Marsciano Bianca (Under 15 femminile)",
-        "Giovedì 10 dicembre, ore 18:00: Orvieto Volley Academy – Falasca C.D.A. Narni (Under 14 femminile)",
-        "Giovedì 10 dicembre, ore 18:45: Narni Sport Academy Rubino – Amerina Pallavolo (Under 17 femminile)",
-        "Giovedì 10 dicembre, ore 19:30: Inter Volley Foligno – V. Narni S.A. (Under 15 maschile)",
-        "Venerdì 11 dicembre, ore 17:30: Cascia Pallavolo – Valnerina Caffe' Arrone Pallavolo (Under 15 femminile)",
-        "Venerdì 11 dicembre, ore 18:15: Pgs Bosico Volley Red Bartoccini Gioiellerie – Narni Sport Academy Denim (Under 17 femminile)",
-        "Venerdì 11 dicembre, ore 18:30: Rebels Assisi U19 – Colleluna Volley San Gemini (Under 19 femminile)",
-        "Sabato 12 dicembre, ore 16:30: Sir ITS Umbria Academy Perugia – Energy Pmu Marsciano (Serie C maschile)",
-        "Sabato 12 dicembre, ore 17:00: Colleluna Volley San Gemini – Spello Volley (1 Divisione femminile)",
-        "Sabato 12 dicembre, ore 17:00: The Galleon Pub Marsciano – Trevi Volley (Serie C femminile)",
-        "Sabato 12 dicembre, ore 17:30: Arronepallavolo – Foligno Volley (1 Divisione femminile)",
-        "Sabato 12 dicembre, ore 17:30: Sir ITS Umbria Academy Assisi – Menchetti School Volley Perugia (Serie C maschile)"
+        "Lunedì 14 dicembre, ore 18:45: Pgs Bosico Volley Green Bartoccini Gioiellerie – G.R Impianti E Thai - Narni (Under 17 femminile)",
+        "Lunedì 14 dicembre, ore 19:00: Farmacia Angelici Arrone – Marconi Monini Pallavolo Blu (Under 17 femminile)",
+        "Martedì 15 dicembre, ore 16:30: Narni Sport Academy – Marconi Monini Pallavolo (Under 14 femminile)",
+        "Martedì 15 dicembre, ore 19:30: Valnerina Caffe' Arrone Pallavolo – Polisportiva Clt (Under 15 femminile)",
+        "Mercoledì 16 dicembre, ore 16:30: Amerina Pallavolo – Orvieto Volley Academy (Under 14 femminile)",
+        "Mercoledì 16 dicembre, ore 18:00: Colleluna Volley San Gemini – Bosico Volley-Terni Va Red Bartoccini (Under 19 femminile)",
+        "Mercoledì 16 dicembre, ore 18:30: Foligno Volley Rossa – Farmacia Angelici Arrone (Under 17 femminile)",
+        "Mercoledì 16 dicembre, ore 19:00: Falasca C.D.A. Narni – Bosico Volley Red Gioiellerie Bartoccini (Under 14 femminile)",
+        "Mercoledì 16 dicembre, ore 20:00: Polisportiva Clt – Colleluna Volley San Gemini (Under 14 femminile)",
+        "Mercoledì 16 dicembre, ore 20:30: Bartoccini +Energia Perugia – Akademia Sant'Anna Messina (Serie A2 femminile)",
+        "Giovedì 17 dicembre, ore 18:00: G.R Impianti E Thai - Narni – Narni Sport Academy Rubino (Under 17 femminile)",
+        "Giovedì 17 dicembre, ore 18:30: Colleluna Volley San Gemini Gialla – Marconi Monini Pallavolo (Under 15 femminile)",
+        "Giovedì 17 dicembre, ore 18:45: Narni Sport Academy Denim – Lynx Acquasparta Volley (Under 17 femminile)",
+        "Venerdì 18 dicembre, ore 16:45: Sir Mericat Perugia – V. Narni S.A. (Under 14 maschile)"
       ]
     }
   ],
   "seo": {
-    "metaTitle": "Pallavolo Umbria 7-13 dic 2026: risultati e calendario | PallaVolleyAmo",
-    "metaDescription": "La Settimana Volley in Umbria: com'è andato il weekend del 5 e 6 dicembre e le partite da segnare dal 7 al 13 dicembre.",
+    "metaTitle": "Pallavolo Umbria 14-20 dic 2026: risultati e calendario | PallaVolleyAmo",
+    "metaDescription": "La Settimana Volley in Umbria: com'è andato il weekend del 12 e 13 dicembre e le partite da segnare dal 14 al 20 dicembre.",
     "tag": [
       "pallavolo umbria",
       "serie c pallavolo umbria",
