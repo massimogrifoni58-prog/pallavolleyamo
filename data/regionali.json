@@ -1,21 +1,29 @@
 {
-  "generatedAt": "2026-12-16T00:53:56.962276+00:00",
+  "generatedAt": "2026-12-16T06:02:30.725974+00:00",
   "posts": [
     {
+      "id": "esordiomondialeokperugiabattes",
+      "title": "Esordio mondiale ok, Perugia batte Sada Cruzeiro",
+      "excerpt": "La Sir Sicoma Monini Perugia inaugura nel migliore dei modi la difesa del titolo al Mondiale per Club, superando con un netto tre a zero i brasiliani del Sada Cruzeiro Belo Horizonte in poco più di un",
+      "createdTime": "Tue, 15 Dec 2026 22:00:12 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2025/12/Sole-Semeniuk-muro-e1766358979666.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/12/esordio-mondiale-ok-perugia-batte-sada-cruzeiro/"
+    },
+    {
       "id": "news-0",
+      "title": "LIVE Perugia-Al Ahly, Mondiale per club volley 2026 in DIRETTA: serve una vittoria netta",
+      "excerpt": "Fonte: oasport.it",
+      "createdTime": "Tue, 15 Dec 2026 16:00:00 GMT",
+      "image": "https://www.oasport.it/wp-content/uploads/2026/12/5092b08a-a651-4d95-b098-e5ef363136d9-e1797370555109.webp",
+      "permalink": "https://www.oasport.it/2026/12/live-perugia-al-ahly-mondiale-per-club-volley-2026-in-diretta-serve-una-vittoria-netta/"
+    },
+    {
+      "id": "news-3",
       "title": "Pallavolo Mondiale Club M – Perugia detta subito legge: Sada Cruzeiro travolto, 14 vittorie in 14 partite nella storia iridata",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Tue, 15 Dec 2026 14:17:00 GMT",
       "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Perugia-buona-la-prima.webp",
       "permalink": "https://www.ivolleymagazine.it/2026/12/15/pallavolo-mondiale-club-m-perugia-detta-subito-legge-sada-cruzeiro-travolto-14-vittorie-in-14-partite-nella-storia-iridata/"
-    },
-    {
-      "id": "news-3",
-      "title": "Volley, Perugia apre il Mondiale con il piede giusto: travolto il Sada Cruzeiro nel big match",
-      "excerpt": "Fonte: oasport.it",
-      "createdTime": "Tue, 15 Dec 2026 13:04:00 GMT",
-      "image": "https://www.oasport.it/wp-content/uploads/2026/12/perugia-volley-e1797368622302.webp",
-      "permalink": "https://www.oasport.it/2026/12/volley-perugia-apre-il-mondiale-con-il-piede-giusto-travolto-il-sada-cruzeiro-nel-big-match/"
     },
     {
       "id": "news-5",
@@ -40,14 +48,6 @@
       "createdTime": "Tue, 15 Dec 2026 10:00:25 GMT",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Radici-Alberto.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/alberto-radici-citta-di-castello-non-si-demoralizza/"
-    },
-    {
-      "id": "news-7",
-      "title": "Viander Acton Bastia vince a Perugia e conferma in vetta alla classifica",
-      "excerpt": "Fonte: terrenostre.info",
-      "createdTime": "Tue, 15 Dec 2026 10:00:00 GMT",
-      "image": "https://terrenostre.info/wp-content/uploads/2026/12/Viander-Acton-Bastia-9.jpg",
-      "permalink": "https://terrenostre.info/2026/12/viander-acton-bastia-vince-perugia/"
     },
     {
       "id": "tommasobaldinibellareazionedis",
@@ -114,6 +114,14 @@
       "permalink": "https://sport2u.tv/volley-maschile-mondiale-per-club-2026-perugia-travolge-il-sada-cruzeiro-3-0-allesordio-a-katowice-e-ipoteca-il-primo-posto-nella-pool-b/"
     },
     {
+      "id": "news-7",
+      "title": "Cosedil F3 Motors Akademia Messina, esame Perugia: le SuperGirls a caccia di punti nella tana delle Black Angels",
+      "excerpt": "Fonte: legavolleyfemminile.it",
+      "createdTime": "Mon, 14 Dec 2026 16:00:00 GMT",
+      "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/12/Aka-14-b.jpg",
+      "permalink": "https://www.legavolleyfemminile.it/cosedil-f3-motors-akademia-messina-esame-perugia-le-supergirls-a-caccia-di-punti-nella-tana-delle-black-angels/"
+    },
+    {
       "id": "acittdicastelloledonnefermanov",
       "title": "A Città di Castello le donne fermano Viterbo",
       "excerpt": "Servono oltre due ore e mezza di battaglia e cinque set ad alta tensione alla Pallavolo Città di Castello per imporsi. Le biancorosse rompono il digiuno e tornare al successo in serie B2 femminile, re",
@@ -136,14 +144,6 @@
       "createdTime": "Mon, 14 Dec 2026 08:00:31 GMT",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Bartolini-Marco-rete.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/marco-bartolini-partita-nervosa-per-citta-di-castello/"
-    },
-    {
-      "id": "bastiaumbrasbancaperugiaesicon",
-      "title": "Bastia Umbra sbanca Perugia e si conferma in vetta",
-      "excerpt": "Nella nona giornata del girone di andata del campionato di serie C femminile, la Viander Acton Bastia vince in trasferta e conferma il pronostico. La capolista, tra le favorite per la vittoria del cam",
-      "createdTime": "Mon, 14 Dec 2026 06:00:05 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Viander-Acton-Bastia-affermazione.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/12/bastia-umbra-sbanca-perugia-e-si-conferma-in-vetta/"
     },
     {
       "id": "news-6",
@@ -170,7 +170,7 @@
       "permalink": "https://www.umbriaon.it/la-terni-volley-academy-riparte-e-vince-3-a-2-contro-taviano-la-fotogallery-di-mirimao/"
     },
     {
-      "id": "news-3",
+      "id": "news-2",
       "title": "’13 per sempre’: Massimo Colaci racconta in un libro il suo viaggio nella pallavolo",
       "excerpt": "Fonte: umbria24.it",
       "createdTime": "Sat, 12 Dec 2026 16:00:00 GMT",
@@ -178,7 +178,7 @@
       "permalink": "https://www.umbria24.it/video/13-per-sempre-massimo-colaci-racconta-in-un-libro-il-suo-viaggio-nella-pallavolo/"
     },
     {
-      "id": "news-4",
+      "id": "news-7",
       "title": "Pallavolo, segni di vitalità per Tortoreto: ma non bastano. Sconfitta 3-1 in Umbria",
       "excerpt": "Fonte: cityrumorsabruzzo.it",
       "createdTime": "Sat, 12 Dec 2026 14:09:00 GMT",
@@ -242,7 +242,7 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/seconda-convocazione-cqt-femminile-trofeo-dei-territori-2027/"
     },
     {
-      "id": "news-5",
+      "id": "news-4",
       "title": "Leadership e gioco di squadra, Sala dei Notari gremita per Ferdinando De Giorgi",
       "excerpt": "Fonte: umbrianotizieweb.it",
       "createdTime": "Mon, 07 Dec 2026 07:09:00 GMT",
@@ -258,7 +258,7 @@
       "permalink": "https://www.ternilife.com/2026/12/05/fipav-80-anni-di-pallavolo-perugia-celebra-i-protagonisti-del-volley-umbro/"
     },
     {
-      "id": "news-5",
+      "id": "news-7",
       "title": "La Fipav convoca la selezione maschile",
       "excerpt": "Fonte: pianetavolley.net",
       "createdTime": "Wed, 02 Dec 2026 16:00:00 GMT",
@@ -282,12 +282,20 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/lunedi-30-novembre-a-perugia-in-scena-i-festeggiamenti-per-gli-80-anni-della-federazione-italiana-pallavolo/"
     },
     {
-      "id": "news-2",
+      "id": "news-3",
       "title": "Gli 80 anni della Fipav: premiati i dirigenti che hanno fatto crescere la pallavolo",
       "excerpt": "Fonte: rainews.it",
       "createdTime": "Tue, 01 Dec 2026 02:59:00 GMT",
       "image": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/01/1796133495993_dirigenti_FIPAV_premiati.jpg",
       "permalink": "https://www.rainews.it/tgr/umbria/video/2026/12/gli-80-anni-della-fipav-premiati-sei-dirigenti-che-hanno-fatto-crescere-la-pallavolo-in-umbria-43f19fe9-df2c-4652-aa52-1e1bf2353d5c.html"
+    },
+    {
+      "id": "news-6",
+      "title": "80 anni Fipav: alla Sala dei Notari la cerimonia dell’Umbria",
+      "excerpt": "Fonte: sportperugia.it",
+      "createdTime": "Mon, 30 Nov 2026 23:30:00 GMT",
+      "image": "https://www.sportperugia.it/wp-content/uploads/2026/12/gruppo2-Oreste-Testa-scaled.jpg",
+      "permalink": "https://www.sportperugia.it/80-anni-fipav-alla-sala-dei-notari-la-cerimonia-dellumbria/"
     },
     {
       "id": "fipav-18248",
@@ -298,12 +306,12 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/convocazione-cqt-femminile-trofeo-dei-territori-2027/"
     },
     {
-      "id": "news-2",
+      "id": "news-3",
       "title": "Festa per gli ottant’anni di Fipav. Anche i videomessaggi dei ct",
-      "excerpt": "Fonte: sport.quotidiano.net",
+      "excerpt": "Fonte: msn.com",
       "createdTime": "Tue, 24 Nov 2026 00:24:00 GMT",
-      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/ZjkwODE1YzEtZGM4MC00/0/festa-per-gli-ottantanni-di-fipav-anche-i-videomessaggi-dei-ct.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
-      "permalink": "https://sport.quotidiano.net/locale/volley/festa-per-gli-ottantanni-di-b20fbbbc"
+      "image": null,
+      "permalink": "https://www.msn.com/it-it/news/other/festa-per-gli-ottant-anni-di-fipav-anche-i-videomessaggi-dei-ct/ar-AA2i5U4C"
     },
     {
       "id": "fipav-18235",
@@ -314,7 +322,7 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/seconda-convocazione-cqr-femminile-allenamento-di-preparazione-al-prossimo-trofeo-delle-regioni/"
     },
     {
-      "id": "news-1",
+      "id": "news-2",
       "title": "Giannelli: “Il volley e l’olio, la mia è una vita di passioni”",
       "excerpt": "Fonte: repubblica.it",
       "createdTime": "Mon, 16 Nov 2026 17:00:00 GMT",
@@ -370,6 +378,30 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/corso-di-aggiornamento-per-smart-coach-2026-2027/"
     },
     {
+      "id": "news-4",
+      "title": "Confcooperative Umbria e Sir Volley insieme per valorizzare il Made in Umbria: le novità della rinnovata hospitality del PalaBarton",
+      "excerpt": "Fonte: corrieredellumbria.it",
+      "createdTime": "Sun, 25 Oct 2026 09:27:00 GMT",
+      "image": "https://corrieredellumbria.cdn.m33cloud.com/resizer/600/315/true/2026_10_25/COPERTINA_ARTICOLI_WEB_-_2026-10-25T154516.536-1792939518805.jpg--confcooperative_umbria_e_sir_volley_insieme_per_valorizzare_il_made_in_umbria__le_novita_della_rinnovata_hospitality_del_palabarton.jpg?1792939519088",
+      "permalink": "https://corrieredellumbria.it/news/attualita/468016/confcooperative-umbria-e-sir-volley-insieme-per-valorizzare-il-made-in-umbria-le-novita-della-rinnovata-hospitality-del-palabarton.html"
+    },
+    {
+      "id": "news-5",
+      "title": "FIPAV, presentate a Deruta le nuove regole sperimentali per la prossima stagione sportiva 2026/2027",
+      "excerpt": "Fonte: assisisport.it",
+      "createdTime": "Mon, 12 Oct 2026 05:34:00 GMT",
+      "image": null,
+      "permalink": "https://www.assisisport.it/volley/fipav-presentate-a-deruta-le-nuove-regole-sperimentali-per-la-prossima-stagione-sportiva-2026-2027/"
+    },
+    {
+      "id": "news-6",
+      "title": "Orvieto Volley Academy, al via il campionato regionale Under 15: 42 squadre in campo in Umbria",
+      "excerpt": "Fonte: maremmanews.it",
+      "createdTime": "Sat, 10 Oct 2026 10:14:00 GMT",
+      "image": null,
+      "permalink": "https://maremmanews.it/sport/2026-10-10/orvieto-volley-academy-al-via-il-campionato-regionale-under-15-42-squadre-in-campo-in-umbria"
+    },
+    {
       "id": "fipav-18155",
       "title": "SPERIMENTAZIONI REGOLAMENTARI STAGIONE 2026/2027",
       "excerpt": "",
@@ -386,7 +418,7 @@
       "permalink": "https://www.umbriatv.com/notizie/attualita/its-next-gen-volley-cup-studenti-in-campo-con-la-sir/"
     },
     {
-      "id": "news-6",
+      "id": "news-7",
       "title": "ITS Next Gen Volley Cup, studenti in campo con la Sir: collegamento UT",
       "excerpt": "Fonte: umbriatv.com",
       "createdTime": "Tue, 06 Oct 2026 04:32:00 GMT",
@@ -394,15 +426,7 @@
       "permalink": "https://www.umbriatv.com/notizie/attualita/its-next-gen-volley-cup-studenti-in-campo-con-la-sir-collegamento-ut/"
     },
     {
-      "id": "news-5",
-      "title": "Beach volley, settimo posto per l’Umbria al Trofeo delle Regioni",
-      "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Tue, 08 Sep 2026 22:35:00 GMT",
-      "image": "https://i0.wp.com/www.umbria24.it/wp-content/uploads/2026/09/TDR-26-rapp-femminile-settimo-posto-e1788932040310.jpeg?fit=1536%2C1297&ssl=1",
-      "permalink": "https://www.umbria24.it/sport24/beach-volley-settimo-posto-per-lumbria-al-trofeo-delle-regioni/"
-    },
-    {
-      "id": "news-7",
+      "id": "news-6",
       "title": "Pallavolo – Terni ufficializza due novità: da Lecce arrivano Luciano Zornetta e Andrea Santangelo",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Wed, 03 Jun 2026 05:47:00 GMT",
@@ -410,7 +434,7 @@
       "permalink": "https://www.ivolleymagazine.it/2026/06/03/pallavolo-terni-ufficializza-due-novita-da-lecce-arrivano-luciano-zornetta-e-andrea-santangelo/"
     },
     {
-      "id": "news-7",
+      "id": "news-6",
       "title": "Giocatore, arbitro e dirigente Il volley si inchina a Benito Montesi che taglia il traguardo dei 90 anni",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Thu, 28 May 2026 04:45:00 GMT",
@@ -426,44 +450,20 @@
       "permalink": "https://www2.saturnonotizie.it/news/read/205680/pallavolo-citta-di-castello.html"
     },
     {
-      "id": "news-6",
+      "id": "news-7",
+      "title": "Terni Volley Academy, grande pallavolo e fucina di futuri campioni",
+      "excerpt": "Fonte: tuttoggi.info",
+      "createdTime": "Thu, 26 Jun 2025 11:47:00 GMT",
+      "image": null,
+      "permalink": "https://tuttoggi.info/terni-volley-academy-grande-pallavolo-e-fucina-di-futuri-campioni/919797/"
+    },
+    {
+      "id": "news-4",
       "title": "Pallavolo News – Il 26 giugno la presentazione della neonata Terni Volley Academy : giocherà in A3 maschile",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Thu, 19 Jun 2025 03:29:00 GMT",
       "image": "https://www.ivolleymagazine.it/wp-content/uploads/2022/02/news-nuovo.jpg",
       "permalink": "https://www.ivolleymagazine.it/2025/06/19/pallavolo-news-il-26-giugno-la-presentazione-della-neonata-terni-volley-academy-giochera-in-a3-maschile/"
-    },
-    {
-      "id": "news-7",
-      "title": "Convocata la rappresentativa femminile Fipav Umbria per il 5 maggio",
-      "excerpt": "Fonte: sport.quotidiano.net",
-      "createdTime": "Wed, 30 Apr 2025 01:30:00 GMT",
-      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/MTllOTY2MWUtZWI1Mi00/0/un-campo-da-pallavolo-con-il-pubblico.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
-      "permalink": "https://sport.quotidiano.net/volley/convocata-la-rappresentativa-femminile-fipav-5dee1306"
-    },
-    {
-      "id": "news-7",
-      "title": "Nova Volley cade in casa: Sir Umbria Academy Assisi vince 3-1",
-      "excerpt": "Fonte: ilrestodelcarlino.it",
-      "createdTime": "Tue, 29 Apr 2025 23:12:00 GMT",
-      "image": "https://www.ilrestodelcarlino.it/image-service/view/acePublic/alias/contentid/ZGIwMWY5OGItYmEwMi00/0/lenergia-del-pubblico-in-una-partita-di-pallavolo.jpg?f=16:9&amp;w=1200&amp;h=675",
-      "permalink": "https://www.ilrestodelcarlino.it/ancona/sport/nova-volley-cade-in-casa-f142f098"
-    },
-    {
-      "id": "news-6",
-      "title": "Volley, Fipav Umbria: c’è un corso gratuito per diventare arbitri",
-      "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Wed, 02 Oct 2024 07:49:00 GMT",
-      "image": "https://i0.wp.com/www.umbria24.it/wp-content/uploads/2024/10/arbitro-pallavolo-fipav.png?fit=1370%2C796&ssl=1",
-      "permalink": "https://www.umbria24.it/attualita/volley-fipav-umbria-ce-un-corso-gratuito-per-diventare-arbitri/"
-    },
-    {
-      "id": "news-2",
-      "title": "Boom volley dopo le olimpiadi, ma a Terni mancano le strutture",
-      "excerpt": "Fonte: ilmessaggero.it",
-      "createdTime": "Wed, 21 Aug 2024 18:01:00 GMT",
-      "image": "https://statics.cedscdn.it/photos/MED_HIGH/94/44/8309444_pckg_20240822_15046658.jpg",
-      "permalink": "https://www.ilmessaggero.it/umbria/volley_terni_mancano_le_strutture-8309444.html"
     },
     {
       "id": "news-1",
@@ -482,7 +482,15 @@
       "permalink": "https://sport.quotidiano.net/volley/volley-serie-b-ce-foligno-sansepolcro-4fb3de06"
     },
     {
-      "id": "news-6",
+      "id": "news-1",
+      "title": "Ecco gli Europei di volley, un punto per il turismo e PalaBarton tirato a lucido",
+      "excerpt": "Fonte: ilmessaggero.it",
+      "createdTime": "Tue, 29 Aug 2023 09:14:00 GMT",
+      "image": "https://statics.cedscdn.it/photos/MED_HIGH/90/40/7599040_29161352_110737485.jpg",
+      "permalink": "https://www.ilmessaggero.it/umbria/ecco_europei_di_volley_un_punto_turismo_palabarton_tirato_lucido-7599040.html"
+    },
+    {
+      "id": "news-5",
       "title": "Narni, pallavolo maschile serie C. La prima di campionato si gioca a Corciano. Pallavolo Narni vs Faroplast Perugia",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Sat, 22 Oct 2022 03:05:00 GMT",
@@ -514,20 +522,12 @@
       "permalink": "https://tuttoggi.info/fipav-umbria-un-corso-per-dirigenti-accompagnatori-serie-c-e-d/130594/"
     },
     {
-      "id": "news-4",
+      "id": "news-5",
       "title": "Pallavolo: Rpa lascia Umbria volley",
       "excerpt": "Fonte: lagazzettadelmezzogiorno.it",
       "createdTime": "Mon, 18 Apr 2011 08:59:00 GMT",
       "image": "https://lagazzettadelmezzogiorno.cdn.m33cloud.com/resizer/600/315/true/2011-04-1303135220-10328486673c3ac59595595055d392fc.jpg--.jpg",
       "permalink": "https://www.lagazzettadelmezzogiorno.it/news/sport-news-24/270117/pallavolo-rpa-lascia-umbria-volley.html"
-    },
-    {
-      "id": "news-4",
-      "title": "Terni Volley Academy voglia di riscatto: domenica al Pala Terni arriva Pag Taviano",
-      "excerpt": "Fonte: sporterni.it",
-      "createdTime": "Wed, 01 Feb 2006 16:00:00 GMT",
-      "image": "https://www.sporterni.it/immagini/articoli/28289.jpg",
-      "permalink": "https://www.sporterni.it/articolo.php?id=28289"
     }
   ]
 }
