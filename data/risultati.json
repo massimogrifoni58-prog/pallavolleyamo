@@ -1,6 +1,681 @@
 {
-  "generatedAt": "2026-12-14T21:58:45.044555+00:00",
+  "generatedAt": "2026-12-16T00:55:14.928077+00:00",
   "matches": [
+    {
+      "id": "131689855",
+      "competition": "Torneo Under 15 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "VIANDER ACTON BASTIA (PG)",
+      "away": "LUPI SANTA CROCE (PI)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689856",
+      "competition": "Torneo Under 15 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "VOLLEY 4 STRADE (RI)",
+      "away": "Perdente Gara N° 6001",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689857",
+      "competition": "Torneo Under 15 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "VOLLEY 4 STRADE (RI)",
+      "away": "Vincente Gara N° 6001",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689858",
+      "competition": "Torneo Under 15 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "ROMA VOLLEY (RM)",
+      "away": "PALLAVOLO VERSILIA (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689859",
+      "competition": "Torneo Under 15 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "PIERALISI JESI (AN)",
+      "away": "Perdente Gara N° 6004",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689860",
+      "competition": "Torneo Under 15 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "PIERALISI JESI (AN)",
+      "away": "Vincente Gara N° 6004",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689861",
+      "competition": "Torneo Under 15 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "SOSUS PALL. SUSEGANA (TV)",
+      "away": "BARGA COPPO TEAM (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689862",
+      "competition": "Torneo Under 15 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "ORVIETO V. ACADEMY (TR)",
+      "away": "Perdente Gara N° 6007",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689863",
+      "competition": "Torneo Under 15 Femminile Girone C",
+      "giornata": "Giornata 1",
+      "home": "ORVIETO V. ACADEMY (TR)",
+      "away": "Vincente Gara N° 6007",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689864",
+      "competition": "Torneo Under 15 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "AMBRA CAV. PONTEDERA (PI)",
+      "away": "MESAGNA VOLLEY (BR)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689865",
+      "competition": "Torneo Under 15 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "EMPOLI PALLAVOLO FIRNEZE",
+      "away": "Perdente Gara N° 6010",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689866",
+      "competition": "Torneo Under 15 Femminile Girone D",
+      "giornata": "Giornata 1",
+      "home": "EMPOLI PALLAVOLO FIRNEZE",
+      "away": "Vincente Gara N° 6010",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689867",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 1",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone B",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689870",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 1",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone C",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689873",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 2",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone C",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689874",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 2",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone B",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689875",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 3",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689876",
+      "competition": "Torneo Under 15 Femminile Girone 9/12",
+      "giornata": "Giornata 3",
+      "home": "3^ posizione - Torneo Under 15 Femminile Girone B",
+      "away": "3^ posizione - Torneo Under 15 Femminile Girone C",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689868",
+      "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 15 Femminile Girone A",
+      "away": "2^ posizione - Torneo Under 15 Femminile Girone B",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689871",
+      "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 15 Femminile Girone C",
+      "away": "2^ posizione - Torneo Under 15 Femminile Girone D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689869",
+      "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 15 Femminile Girone B",
+      "away": "2^ posizione - Torneo Under 15 Femminile Girone A",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689872",
+      "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 15 Femminile Girone D",
+      "away": "2^ posizione - Torneo Under 15 Femminile Girone C",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689877",
+      "competition": "Torneo Under 15 Femminile SEMIFINALI 5/8",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6014",
+      "away": "Perdente Gara N° 6017",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689880",
+      "competition": "Torneo Under 15 Femminile SEMIFINALI 5/8",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6015",
+      "away": "Perdente Gara N° 6018",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689878",
+      "competition": "Torneo Under 15 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6014",
+      "away": "Vincente Gara N° 6017",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689881",
+      "competition": "Torneo Under 15 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6015",
+      "away": "Vincente Gara N° 6018",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689879",
+      "competition": "Torneo Under 15 Femminile FINALE 7/8",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6023",
+      "away": "Perdente Gara N° 6026",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689882",
+      "competition": "Torneo Under 15 Femminile FINALE 5/6",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6023",
+      "away": "Vincente Gara N° 6026",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689883",
+      "competition": "Torneo Under 15 Femminile FINALE 3/4",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6024",
+      "away": "Perdente Gara N° 6027",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131689884",
+      "competition": "Torneo Under 15 Femminile FINALE 1/2",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6024",
+      "away": "Vincente Gara N° 6027",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690516",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "PIEVE MONTBIANCO (PT)",
+      "away": "VIANDER ACTON BASTIA (PG)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690519",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "LAGUNA VOLLEY (VE)",
+      "away": "ALEMATIC BUGGIANO (PT)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690522",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "LUPI SANTA CROCE (PI)",
+      "away": "BORGOROSSO RAVENNA (RA)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690517",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "VIANDER ACTON BASTIA (PG)",
+      "away": "SOSUS SUSEGANA VERDE (TV)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690520",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "PALLAVOLO VERSILIA (LU)",
+      "away": "ALEMATIC BUGGIANO (PT)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690523",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "SOSUS SUNEGANA GIAL (TV)",
+      "away": "FIAMMA TORRESE (NA)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690518",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "SOSUS SUSEGANA VERDE (TV)",
+      "away": "PIEVE MONTBIANCO (PT)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690521",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "LAGUNA VOLLEY (VE)",
+      "away": "PALLAVOLO VERSILIA (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690524",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 1",
+      "home": "LUPI SANTA CROCE (PI)",
+      "away": "SOSUS SUNEGANA GIAL (TV)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690525",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "VIANDER ACTON BASTIA (PG)",
+      "away": "ALEMATIC BUGGIANO (PT)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690528",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "FIAMMA TORRESE (NA)",
+      "away": "BORGOROSSO RAVENNA (RA)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690526",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "PIEVE MONTBIANCO (PT)",
+      "away": "LAGUNA VOLLEY (VE)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690529",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "SOSUS SUSEGANA VERDE (TV)",
+      "away": "FIAMMA TORRESE (NA)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690527",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "PALLAVOLO VERSILIA (LU)",
+      "away": "LUPI SANTA CROCE (PI)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690530",
+      "competition": "Torneo Under 17 Femminile Girone Lab Round",
+      "giornata": "Giornata 2",
+      "home": "SOSUS SUNEGANA GIAL (TV)",
+      "away": "BORGOROSSO RAVENNA (RA)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690531",
+      "competition": "Torneo Under 17 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "4^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690532",
+      "competition": "Torneo Under 17 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "2^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "3^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690533",
+      "competition": "Torneo Under 17 Femminile FINALE 3/4",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6046",
+      "away": "Perdente Gara N° 6047",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690534",
+      "competition": "Torneo Under 17 Femminile FINALE 5/7",
+      "giornata": "Giornata 1",
+      "home": "5^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "7^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690535",
+      "competition": "Torneo Under 17 Femminile FINALE 5/7",
+      "giornata": "Giornata 1",
+      "home": "6^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "7^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690536",
+      "competition": "Torneo Under 17 Femminile FINALE 5/7",
+      "giornata": "Giornata 1",
+      "home": "5^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "6^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690537",
+      "competition": "Torneo Under 17 Femminile FINALE 8/10",
+      "giornata": "Giornata 1",
+      "home": "8^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "10^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690538",
+      "competition": "Torneo Under 17 Femminile FINALE 8/10",
+      "giornata": "Giornata 1",
+      "home": "9^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "10^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690539",
+      "competition": "Torneo Under 17 Femminile FINALE 8/10",
+      "giornata": "Giornata 1",
+      "home": "8^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "away": "9^ posizione - Torneo Under 17 Femminile Girone Lab Round",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131690540",
+      "competition": "Torneo Under 17 Femminile FINALE 8/10",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6046",
+      "away": "Vincente Gara N° 6047",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691935",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "PIERALISI JESI (AN)",
+      "away": "PALLAVOLO VERSILIA (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691936",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "MESOGNE VOLLEY (BR)",
+      "away": "DEIRON POL. MONASTIR (TV)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691937",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "DEIRON POL. MONASTIR (TV)",
+      "away": "PALLAVOLO VERSILIA (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691941",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "PIERALISI JESI (AN)",
+      "away": "MESOGNE VOLLEY (BR)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691942",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "PALLAVOLO VERSILIA (LU)",
+      "away": "MESOGNE VOLLEY (BR)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691943",
+      "competition": "Torneo Under 19 Femminile Girone A",
+      "giornata": "Giornata 1",
+      "home": "DEIRON POL. MONASTIR (TV)",
+      "away": "PIERALISI JESI (AN)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691938",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "SOSUS PALL.SUSEGANA (TV)",
+      "away": "PALL. CASTELFERRETTI (AN)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691939",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "ICP NOTTOLINI (LU)",
+      "away": "VOLLEY CLUN CESENA (FC)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691940",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "SOSUS PALL.SUSEGANA (TV)",
+      "away": "VOLLEY CLUN CESENA (FC)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691944",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "PALL. CASTELFERRETTI (AN)",
+      "away": "ICP NOTTOLINI (LU)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691945",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "ICP NOTTOLINI (LU)",
+      "away": "SOSUS PALL.SUSEGANA (TV)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691946",
+      "competition": "Torneo Under 19 Femminile Girone B",
+      "giornata": "Giornata 1",
+      "home": "VOLLEY CLUN CESENA (FC)",
+      "away": "PALL. CASTELFERRETTI (AN)",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691947",
+      "competition": "Torneo Under 19 Femminile SEMIFINALI 5/8",
+      "giornata": "Giornata 1",
+      "home": "3^ posizione - Torneo Under 19 Femminile Girone A",
+      "away": "4^ posizione - Torneo Under 19 Femminile Girone B",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691950",
+      "competition": "Torneo Under 19 Femminile SEMIFINALI 5/8",
+      "giornata": "Giornata 1",
+      "home": "3^ posizione - Torneo Under 19 Femminile Girone B",
+      "away": "4^ posizione - Torneo Under 19 Femminile Girone A",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691948",
+      "competition": "Torneo Under 19 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 19 Femminile Girone A",
+      "away": "2^ posizione - Torneo Under 19 Femminile Girone B",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691951",
+      "competition": "Torneo Under 19 Femminile SEMIFINALI 1/4",
+      "giornata": "Giornata 1",
+      "home": "1^ posizione - Torneo Under 19 Femminile Girone B",
+      "away": "2^ posizione - Torneo Under 19 Femminile Girone A",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691949",
+      "competition": "Torneo Under 19 Femminile FINALE 7/8",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6068",
+      "away": "Perdente Gara N° 6071",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691952",
+      "competition": "Torneo Under 19 Femminile FINALE 5/6",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6068",
+      "away": "Vincente Gara N° 6071",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691953",
+      "competition": "Torneo Under 19 Femminile FINALE 3/4",
+      "giornata": "Giornata 1",
+      "home": "Perdente Gara N° 6069",
+      "away": "Perdente Gara N° 6072",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131691954",
+      "competition": "Torneo Under 19 Femminile FINALE 1/2",
+      "giornata": "Giornata 1",
+      "home": "Vincente Gara N° 6069",
+      "away": "Vincente Gara N° 6072",
+      "score": "da disputare",
+      "status": "in programma"
+    },
     {
       "id": "131626791",
       "competition": "Serie C Maschile Girone Unico",
@@ -11392,8 +12067,8 @@
       "giornata": "Giornata 8",
       "home": "SCHOOL VOLLEY PERUGIA",
       "away": "SIR MERICAT ASSISI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131644077",
@@ -12598,8 +13273,8 @@
       "giornata": "Giornata 10",
       "home": "NEW VOLLEY BORGO SANSEPOLCRO",
       "away": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131639446",
@@ -12877,8 +13552,8 @@
       "giornata": "Giornata 10",
       "home": "ELLERA VOLLEY",
       "away": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-2",
+      "status": "disputata"
     },
     {
       "id": "131639479",
@@ -13813,8 +14488,8 @@
       "giornata": "Giornata 10",
       "home": "POLISP DON BOSCO GUBBIO BIANCA",
       "away": "FOLIGNO VOLLEY ASD",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641234",
@@ -13822,8 +14497,8 @@
       "giornata": "Giornata 10",
       "home": "MENCHETTI SCHOOL VOLLEY PERUGIA",
       "away": "TIBER VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131641422",
@@ -14065,8 +14740,8 @@
       "giornata": "Giornata 9",
       "home": "TRESTINA VOLLEY",
       "away": "NEW VOLLEY BORGO SANSEPOLCRO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131641450",
@@ -16423,8 +17098,8 @@
       "giornata": "Giornata 7",
       "home": "SIR PERUGIA",
       "away": "SIRIO PALLAVOLO ROSSA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131659146",
@@ -16963,8 +17638,8 @@
       "giornata": "Giornata 7",
       "home": "SAN MARIANO VOLLEY",
       "away": "ASD VOLLEY CASTIGLIONE DEL LAGO U15 VERDE",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131659480",
@@ -17233,8 +17908,8 @@
       "giornata": "Giornata 7",
       "home": "INTER VOLLEY FOLIGNO",
       "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131659508",
@@ -17683,8 +18358,8 @@
       "giornata": "Giornata 7",
       "home": "VALNERINA CAFFE' ARRONE PALLAVOLO",
       "away": "POLISPORTIVA CLT",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131659562",
@@ -18331,8 +19006,8 @@
       "giornata": "Giornata 7",
       "home": "TIBER VOLLEY",
       "away": "TRESTINA VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131660331",
@@ -19150,8 +19825,8 @@
       "giornata": "Giornata 7",
       "home": "NARNI SPORT ACADEMY",
       "away": "MARCONI MONINI PALLAVOLO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131661633",
@@ -19159,8 +19834,8 @@
       "giornata": "Giornata 7",
       "home": "BOSICO VOLLEY BLU GIOIELLERIE BARTOCCINI",
       "away": "ASD PALLAVOLO NORCIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131674201",
@@ -20977,8 +21652,8 @@
       "giornata": "Giornata 5",
       "home": "U13 FOLIGNO VOLLEY ASD",
       "away": "VIANDER ACTON BASTIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131673028",
@@ -21679,8 +22354,8 @@
       "giornata": "Giornata 1",
       "home": "SCHOOL VOLLEY PERUGIA GRIGIO",
       "away": "SIRIO BLU",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131688150",
@@ -21688,8 +22363,8 @@
       "giornata": "Giornata 1",
       "home": "SCHOOL VOLLEY PERUGIA ARGENTO",
       "away": "SIRIO BLU",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-3",
+      "status": "disputata"
     },
     {
       "id": "131688149",
