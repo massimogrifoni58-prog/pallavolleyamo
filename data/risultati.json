@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:04:23.441161+00:00",
+  "generatedAt": "2026-12-16T15:47:20.966417+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -87,7 +87,7 @@
       "competition": "Torneo Under 15 Femminile Girone D",
       "giornata": "Giornata 1",
       "home": "AMBRA CAV. PONTEDERA (PI)",
-      "away": "MESAGNA VOLLEY (BR)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -95,7 +95,7 @@
       "id": "131689865",
       "competition": "Torneo Under 15 Femminile Girone D",
       "giornata": "Giornata 1",
-      "home": "EMPOLI PALLAVOLO FIRNEZE",
+      "home": "EMPOLI PALLAVOLO (FI)",
       "away": "Perdente Gara N° 6010",
       "score": "da disputare",
       "status": "in programma"
@@ -104,7 +104,7 @@
       "id": "131689866",
       "competition": "Torneo Under 15 Femminile Girone D",
       "giornata": "Giornata 1",
-      "home": "EMPOLI PALLAVOLO FIRNEZE",
+      "home": "EMPOLI PALLAVOLO (FI)",
       "away": "Vincente Gara N° 6010",
       "score": "da disputare",
       "status": "in programma"
@@ -275,7 +275,7 @@
       "id": "131690516",
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 1",
-      "home": "PIEVE MONTBIANCO (PT)",
+      "home": "PIEVE MONTEBIANCO (PT)",
       "away": "VIANDER ACTON BASTIA (PG)",
       "score": "da disputare",
       "status": "in programma"
@@ -320,8 +320,8 @@
       "id": "131690523",
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 1",
-      "home": "SOSUS SUNEGANA GIAL (TV)",
-      "away": "FIAMMA TORRESE (NA)",
+      "home": "SOSUS SUSEGANA GIALLA (TV)",
+      "away": "ACADEMY FIAMMA TORRESE (NA)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -330,7 +330,7 @@
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 1",
       "home": "SOSUS SUSEGANA VERDE (TV)",
-      "away": "PIEVE MONTBIANCO (PT)",
+      "away": "PIEVE MONTEBIANCO (PT)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -348,7 +348,7 @@
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 1",
       "home": "LUPI SANTA CROCE (PI)",
-      "away": "SOSUS SUNEGANA GIAL (TV)",
+      "away": "SOSUS SUSEGANA GIALLA (TV)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -365,7 +365,7 @@
       "id": "131690528",
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 2",
-      "home": "FIAMMA TORRESE (NA)",
+      "home": "ACADEMY FIAMMA TORRESE (NA)",
       "away": "BORGOROSSO RAVENNA (RA)",
       "score": "da disputare",
       "status": "in programma"
@@ -374,7 +374,7 @@
       "id": "131690526",
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 2",
-      "home": "PIEVE MONTBIANCO (PT)",
+      "home": "PIEVE MONTEBIANCO (PT)",
       "away": "LAGUNA VOLLEY (VE)",
       "score": "da disputare",
       "status": "in programma"
@@ -384,7 +384,7 @@
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 2",
       "home": "SOSUS SUSEGANA VERDE (TV)",
-      "away": "FIAMMA TORRESE (NA)",
+      "away": "ACADEMY FIAMMA TORRESE (NA)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -401,7 +401,7 @@
       "id": "131690530",
       "competition": "Torneo Under 17 Femminile Girone Lab Round",
       "giornata": "Giornata 2",
-      "home": "SOSUS SUNEGANA GIAL (TV)",
+      "home": "SOSUS SUSEGANA GIALLA (TV)",
       "away": "BORGOROSSO RAVENNA (RA)",
       "score": "da disputare",
       "status": "in programma"
@@ -488,8 +488,8 @@
       "status": "in programma"
     },
     {
-      "id": "131690540",
-      "competition": "Torneo Under 17 Femminile FINALE 8/10",
+      "id": "131691966",
+      "competition": "Torneo Under 17 Femminile FINALE 1/2",
       "giornata": "Giornata 1",
       "home": "Vincente Gara N° 6046",
       "away": "Vincente Gara N° 6047",
@@ -509,8 +509,8 @@
       "id": "131691936",
       "competition": "Torneo Under 19 Femminile Girone A",
       "giornata": "Giornata 1",
-      "home": "MESOGNE VOLLEY (BR)",
-      "away": "DEIRON POL. MONASTIR (TV)",
+      "home": "MESAGNE VOLLEY (BR)",
+      "away": "DEIRON POL. MONASTIER (TV)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -518,7 +518,7 @@
       "id": "131691937",
       "competition": "Torneo Under 19 Femminile Girone A",
       "giornata": "Giornata 1",
-      "home": "DEIRON POL. MONASTIR (TV)",
+      "home": "DEIRON POL. MONASTIER (TV)",
       "away": "PALLAVOLO VERSILIA (LU)",
       "score": "da disputare",
       "status": "in programma"
@@ -528,7 +528,7 @@
       "competition": "Torneo Under 19 Femminile Girone A",
       "giornata": "Giornata 1",
       "home": "PIERALISI JESI (AN)",
-      "away": "MESOGNE VOLLEY (BR)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -537,7 +537,7 @@
       "competition": "Torneo Under 19 Femminile Girone A",
       "giornata": "Giornata 1",
       "home": "PALLAVOLO VERSILIA (LU)",
-      "away": "MESOGNE VOLLEY (BR)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -545,7 +545,7 @@
       "id": "131691943",
       "competition": "Torneo Under 19 Femminile Girone A",
       "giornata": "Giornata 1",
-      "home": "DEIRON POL. MONASTIR (TV)",
+      "home": "DEIRON POL. MONASTIER (TV)",
       "away": "PIERALISI JESI (AN)",
       "score": "da disputare",
       "status": "in programma"
@@ -554,7 +554,7 @@
       "id": "131691938",
       "competition": "Torneo Under 19 Femminile Girone B",
       "giornata": "Giornata 1",
-      "home": "SOSUS PALL.SUSEGANA (TV)",
+      "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "PALL. CASTELFERRETTI (AN)",
       "score": "da disputare",
       "status": "in programma"
@@ -564,7 +564,7 @@
       "competition": "Torneo Under 19 Femminile Girone B",
       "giornata": "Giornata 1",
       "home": "ICP NOTTOLINI (LU)",
-      "away": "VOLLEY CLUN CESENA (FC)",
+      "away": "VOLLEY CLUB CESENA (FC)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -572,8 +572,8 @@
       "id": "131691940",
       "competition": "Torneo Under 19 Femminile Girone B",
       "giornata": "Giornata 1",
-      "home": "SOSUS PALL.SUSEGANA (TV)",
-      "away": "VOLLEY CLUN CESENA (FC)",
+      "home": "SOSUS PALL. SUSEGANA (TV)",
+      "away": "VOLLEY CLUB CESENA (FC)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -591,7 +591,7 @@
       "competition": "Torneo Under 19 Femminile Girone B",
       "giornata": "Giornata 1",
       "home": "ICP NOTTOLINI (LU)",
-      "away": "SOSUS PALL.SUSEGANA (TV)",
+      "away": "SOSUS PALL. SUSEGANA (TV)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -599,7 +599,7 @@
       "id": "131691946",
       "competition": "Torneo Under 19 Femminile Girone B",
       "giornata": "Giornata 1",
-      "home": "VOLLEY CLUN CESENA (FC)",
+      "home": "VOLLEY CLUB CESENA (FC)",
       "away": "PALL. CASTELFERRETTI (AN)",
       "score": "da disputare",
       "status": "in programma"
@@ -20315,11 +20315,20 @@
       "status": "disputata"
     },
     {
-      "id": "131676074",
+      "id": "131676079",
       "competition": "Under 13 Maschile 4x4 Girone A",
       "giornata": "Giornata 4",
-      "home": "SIR GIOVANILE MERICAT PG",
-      "away": "CITTÀ DI CASTELLO PALLAVOLO ROSSA",
+      "home": "VOLLEY BORGO ALTOTEVERE",
+      "away": "SCHOOL VOLLEY PERUGIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131676077",
+      "competition": "Under 13 Maschile 4x4 Girone A",
+      "giornata": "Giornata 4",
+      "home": "SCHOOL VOLLEY PERUGIA",
+      "away": "CITTÀ DI CASTELLO PALLAVOLO BIANCA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -20342,11 +20351,11 @@
       "status": "in programma"
     },
     {
-      "id": "131676077",
+      "id": "131676074",
       "competition": "Under 13 Maschile 4x4 Girone A",
       "giornata": "Giornata 4",
-      "home": "SCHOOL VOLLEY PERUGIA",
-      "away": "CITTÀ DI CASTELLO PALLAVOLO BIANCA",
+      "home": "SIR GIOVANILE MERICAT PG",
+      "away": "CITTÀ DI CASTELLO PALLAVOLO ROSSA",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -20356,15 +20365,6 @@
       "giornata": "Giornata 4",
       "home": "ASD VOLLEY CASTIGLIONE DEL LAGO 13M",
       "away": "SIR GIOVANILE MERICAT PG",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
-      "id": "131676079",
-      "competition": "Under 13 Maschile 4x4 Girone A",
-      "giornata": "Giornata 4",
-      "home": "VOLLEY BORGO ALTOTEVERE",
-      "away": "SCHOOL VOLLEY PERUGIA",
       "score": "da disputare",
       "status": "in programma"
     },
