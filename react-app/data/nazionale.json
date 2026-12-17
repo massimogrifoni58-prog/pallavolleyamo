@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-16T15:45:06.131995+00:00",
+  "generatedAt": "2026-12-17T06:01:25.854755+00:00",
   "posts": [
+    {
+      "id": "3",
+      "title": "Calendari FIVB, la lettera di 36 capitani di Nazionali. Le richieste in sette punti. Ipotesi di \"sciopero\"",
+      "excerpt": "Fonte: volleyball.it",
+      "createdTime": "Wed, 16 Dec 2026 19:27:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/12/volleyball-26019f6c-99e8-4974-95c9-74c5cad81e1d.jpg",
+      "permalink": "https://www.volleyball.it/2026/12/17/notizie/argomenti/comunichescion/articolo/calendari-fivb-la-lettera-di-36-capitani-di-nazionali-le-richieste-in-sette-punti-ipotesi-di-sci.html"
+    },
     {
       "id": "succedevaoggi16dicembrei40anni",
       "title": "Succedeva oggi, 16 dicembre: I 40 anni di Fawcett, la Lube in finale e il primo passo di Perugia verso il tris mondiale",
@@ -10,23 +18,15 @@
       "permalink": "https://www.volleyball.it/2026/12/16/notizie/argomenti/mondiali/articolo/succedeva-oggi-16-dicembre-i-40-anni-di-fawcett-la-lube-in-finale-e-il-primo-passo-di-perugia-ver.html"
     },
     {
-      "id": "3",
-      "title": "Pallavolo in rivolta, 36 nazionali unite contro un calendario insostenibile. Gli atleti chiedono tutele",
-      "excerpt": "Fonte: msn.com",
-      "createdTime": "Wed, 16 Dec 2026 06:55:04 GMT",
-      "image": null,
-      "permalink": "https://www.msn.com/it-it/notizie/other/pallavolo-in-rivolta-36-nazionali-unite-contro-un-calendario-insostenibile-gli-atleti-chiedono-tutele/ar-AA2jHaDq"
+      "id": "2",
+      "title": "Pallavolo in rivolta, 36 nazionali unite contro un \"calendario insostenibile\". Gli atleti chiedono tutele",
+      "excerpt": "Fonte: gazzetta.it",
+      "createdTime": "Wed, 16 Dec 2026 07:55:00 GMT",
+      "image": "https://dimages2.gazzettaobjects.it/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fc87d594bc.r_d.1456-530-0.jpeg",
+      "permalink": "https://www.gazzetta.it/Volley/16-12-2026/volley-i-capitani-delle-nazionali-in-rivolta-contro-i-calendari-la-campagna-social.shtml"
     },
     {
-      "id": "4",
-      "title": "Pallavolo Mercato – Galatone affida la panchina a Giacomo Tomasello",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Wed, 16 Dec 2026 05:16:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Giacomo-Tomasello.webp",
-      "permalink": "https://www.ivolleymagazine.it/2026/12/16/pallavolo-mercato-galatone-affida-la-panchina-a-giacomo-tomasello/"
-    },
-    {
-      "id": "9",
+      "id": "11",
       "title": "Pallavolo, B2 Femminile: primi tre punti in trasferta per la Edilizia Futura Volley",
       "excerpt": "Fonte: 98zero.com",
       "createdTime": "Wed, 16 Dec 2026 00:50:00 GMT",
@@ -34,15 +34,15 @@
       "permalink": "https://98zero.com/1633994-pallavolo-b2-femminile-primi-tre-punti-in-trasferta-per-la-edilizia-futura-volley"
     },
     {
-      "id": "10",
+      "id": "8",
       "title": "Pallavolo Scarperia, Lapo Barbi e Filippo Robertazzi allo stage del Club Italia",
       "excerpt": "Fonte: radiomugello.it",
       "createdTime": "Tue, 15 Dec 2026 08:30:00 GMT",
-      "image": null,
+      "image": "https://www.radiomugello.it/wp-content/uploads/2026/12/2026-12-15-scarperia-pallavolo-barbi-robertazzi-club-italia-01.jpg",
       "permalink": "https://www.radiomugello.it/sport/pallavolo-scarperia-lapo-barbi-e-filippo-robertazzi-allo-stage-del-club-italia/"
     },
     {
-      "id": "2",
+      "id": "1",
       "title": "Pallavolo Ucraina – Riccardo Marchesi è il nuovo CT della Nazionale femminile",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Tue, 15 Dec 2026 01:31:00 GMT",
@@ -66,7 +66,7 @@
       "permalink": "https://www.volleyball.it/2026/12/14/notizie/argomenti/mondiale-per-club/articolo/succedeva-oggi-14-dicembre-scandicci-sul-tetto-del-mondo-e-le-azzurre-del-2002-nella-hall-of-fame.html"
     },
     {
-      "id": "12",
+      "id": "9",
       "title": "Che cos'è il volley femminile? Pallavolo femminile",
       "excerpt": "Fonte: cpop.it",
       "createdTime": "Mon, 14 Dec 2026 11:10:00 GMT",
@@ -74,7 +74,7 @@
       "permalink": "https://cpop.it/articoli/che-cose-il-volley-femminile-pallavolo-femminile"
     },
     {
-      "id": "6",
+      "id": "4",
       "title": "Pallavolo, a Matera il primo Consiglio federale Fipav in Basilicata",
       "excerpt": "Fonte: trmtv.it",
       "createdTime": "Mon, 14 Dec 2026 05:27:00 GMT",
@@ -82,7 +82,7 @@
       "permalink": "https://www.trmtv.it/primo-piano/2026_12_14/594909.html"
     },
     {
-      "id": "8",
+      "id": "7",
       "title": "Ilaria Spirito da Albisola alla Nazionale di pallavolo",
       "excerpt": "Fonte: rainews.it",
       "createdTime": "Mon, 14 Dec 2026 02:08:00 GMT",
@@ -90,7 +90,7 @@
       "permalink": "https://www.rainews.it/tgr/liguria/video/2026/12/ilaria-spirito-albisola-pallavolo-nazionale-0e3ae450-85ad-4862-a421-9861a540c15a.html"
     },
     {
-      "id": "7",
+      "id": "6",
       "title": "Pallavolo, vittorie per Trestina e Città di Castello femminile",
       "excerpt": "Fonte: ttv.it",
       "createdTime": "Sun, 13 Dec 2026 23:09:00 GMT",
@@ -104,14 +104,6 @@
       "createdTime": "Sat, 12 Dec 2026 14:23:08 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/12/volleyball-45ade90a-d082-416e-832b-47a224b4bd09.png",
       "permalink": "https://www.volleyball.it/2026/12/12/notizie/argomenti/champions-league/articolo/passa-il-piano-von-der-leyen-lue-blocca-le-squadre-russe-salta-il-piano-cev.html"
-    },
-    {
-      "id": "11",
-      "title": "Pallavolo, Mondiale per Club maschile FIVB 2026: dal 15 al 20 dicembre tutte le partite su VBTV",
-      "excerpt": "Fonte: napolimagazine.com",
-      "createdTime": "Fri, 11 Dec 2026 04:29:00 GMT",
-      "image": "https://napolimagazine.blob.core.windows.net/locandine/0098bfe5-7edc-43ae-a1a8-2fe6afd973d1.jpg",
-      "permalink": "https://www.napolimagazine.com/altri-sport/articolo/pallavolo-mondiale-per-club-maschile-fivb-2026-dal-15-al-20-dicembre-tutte-le-partite-su-vbtv-11-12-2026"
     },
     {
       "id": "calendarifivbderoolafederazion",
@@ -426,180 +418,12 @@
       "permalink": "https://www.volleyball.it/2026/09/25/notizie/argomenti/europei-maschili/articolo/eurovolley-finlandia-francia-kunnari-cerca-la-storia-e-giani-il-record.html"
     },
     {
-      "id": "eurovolleylapallavolodiventaar",
-      "title": "Eurovolley: La pallavolo diventa arte. Murales per Egonu, Giannelli, Michieletto e De Gennaro",
-      "excerpt": "Da Poggiomarino a Sant’Agnello, fino a Benvento, i volti dei campioni azzurri conquistano le pareti...",
-      "createdTime": "Sun, 20 Sep 2026 14:03:16 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Murales_Giannelli_-_Egonu_-_Michieletto.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/20/notizie/argomenti/europei-maschili/articolo/eurovolley-la-pallavolo-diventa-arte-murales-per-egonu-giannelli-michieletto-e-de-gennaro.html"
-    },
-    {
-      "id": "ascoltitvaldograssosulcorriere",
-      "title": "Ascolti tv: Aldo Grasso sul Corriere celebra il boom della pallavolo in televisione. Buon prodotto, ottimo orario",
-      "excerpt": "Gli Europei conquistano l’attenzione del critico televisivo: l’Italia su Rai 2 avvicina il Grande...",
-      "createdTime": "Sun, 20 Sep 2026 13:19:56 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/audience.png",
-      "permalink": "https://www.volleyball.it/2026/09/20/notizie/argomenti/europei-maschili/articolo/ascolti-tv-aldo-grasso-sul-corriere-celebra-il-boom-della-pallavolo-in-televisione-buon-prodotto.html"
-    },
-    {
-      "id": "eurovolleynikolovredeipuntiplo",
-      "title": "Eurovolley: Nikolov re dei punti, Plotnytskyi degli ace e Colson dei muri",
-      "excerpt": "Le classifiche individuali al termine dei gironi: Aleksandar Nikolov guida con 117 punti. Romanò...",
-      "createdTime": "Fri, 18 Sep 2026 17:45:21 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Nikolov_top_scorer.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/18/notizie/argomenti/europei-femminili/articolo/eurovolley-nikolov-re-dei-punti-plotnytskyi-degli-ace-e-colson-dei-muri.html"
-    },
-    {
-      "id": "succedevaoggi17settembreilprim",
-      "title": "Succedeva oggi, 17 settembre: Il primo Europeo femminile, Gioli e Nwakalor, il beach azzurro",
-      "excerpt": "Dal primo titolo continentale femminile alle nuove generazioni azzurre, il 17 settembre attraversa...",
-      "createdTime": "Thu, 17 Sep 2026 10:02:15 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Linda_Nwakalor.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/17/notizie/argomenti/vnl-femminile/articolo/succedeva-oggi-17-settembre-il-primo-europeo-femminile-gioli-e-nwakalor-il-beach-azzurro.html"
-    },
-    {
-      "id": "antropovaraccontailsuoeuropeoh",
-      "title": "Antropova racconta il suo Europeo: “Ho scelto il coraggio, questa estate è storia”",
-      "excerpt": "Ekaterina Antropova affida a Instagram una lunga riflessione sul percorso vissuto con l’Italia agli...",
-      "createdTime": "Wed, 16 Sep 2026 18:27:19 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/antropova_d_argento_1.png",
-      "permalink": "https://www.volleyball.it/2026/09/16/notizie/argomenti/europei-femminili/articolo/antropova-racconta-il-suo-europeo-ho-scelto-il-coraggio-questa-estate-e-storia.html"
-    },
-    {
-      "id": "serbiabokovidonalamedagliaalli",
-      "title": "Serbia: Bošković dona la medaglia all'infortunata Osmajić",
-      "excerpt": "La centrale non ha potuto giocare la fase decisiva né salire sul podio di Istanbul. Tijana le ha...",
-      "createdTime": "Tue, 08 Sep 2026 16:48:19 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Minja_Osmajić.png",
-      "permalink": "https://www.volleyball.it/2026/09/08/notizie/argomenti/internazionale/articolo/serbia-boskovic-dona-la-medaglia-allinfortunata-osmajic.html"
-    },
-    {
-      "id": "eurovolleyitaliaturchiafailboo",
-      "title": "EuroVolley: Italia-Turchia fa il boom in tv, 3,6 milioni su Rai 1",
-      "excerpt": "La finale raggiunge il 29,5% di share su Rai 1. Su Sky Sport 704 mila spettatori medi e una reach...",
-      "createdTime": "Mon, 07 Sep 2026 19:46:23 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/eurovolley-italia-turchia-ascolti-tv-2026.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/07/notizie/argomenti/europei-femminili/articolo/eurovolley-italia-turchia-fa-il-boom-in-tv-36-milioni-su-rai-1.html"
-    },
-    {
-      "id": "eurovolleyvelascodopolafinalei",
-      "title": "Eurovolley: Velasco dopo la finale, \"Il secondo non è il primo dei perdenti\"",
-      "excerpt": "Julio Velasco difende l'Italia dopo la sconfitta al tie-break contro la Turchia nella finale...",
-      "createdTime": "Mon, 07 Sep 2026 01:28:16 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Velasco.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/07/notizie/argomenti/europei-femminili/articolo/eurovolley-velasco-dopo-la-finale-il-secondo-non-e-il-primo-dei-perdenti.html"
-    },
-    {
-      "id": "eurovolleydanesidopolafinalefa",
-      "title": "Eurovolley: Danesi dopo la finale, \"Fa male, ma anche questo argento racconta il nostro lavoro\"",
-      "excerpt": "Anna Danesi analizza a caldo la finale persa dall'Italia contro la Turchia e dà valore all'ennesima...",
-      "createdTime": "Sun, 06 Sep 2026 23:21:30 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Danesi_e_omoruyi.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-danesi-dopo-la-finale-fa-male-ma-anche-questo-argento-racconta-il-nostro-lavoro.html"
-    },
-    {
-      "id": "eurovolleylalbodorodoppiettatu",
-      "title": "Eurovolley: L'Albo d'oro. Doppietta Turchia. Quinta nazionale a vincere l'oro in casa",
-      "excerpt": "ISTANBUL (Turchia) -  Secondo successo consecutivo per la Turchia di Daniele Santarelli che si...",
-      "createdTime": "Sun, 06 Sep 2026 22:44:22 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Coppa.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-lalbo-doro-doppietta-turchia-quinta-nazionale-a-vincere-loro-in-casa.html"
-    },
-    {
-      "id": "eurovolleynonamedagliaazzurrav",
-      "title": "Eurovolley: Nona medaglia azzurra. Velasco sei medaglie in sei manifestazioni",
-      "excerpt": "ISTANBUL (Turchia) - L’Italia chiude con l’argento un Europeo percorso fino alla finale con otto...",
-      "createdTime": "Sun, 06 Sep 2026 22:33:21 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Velasco_Antropova.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-nona-medaglia-azzurra-velasco-sei-medaglie-in-sei-manifestazioni.html"
-    },
-    {
-      "id": "eurovolleylallstarteamvargasmv",
-      "title": "Eurovolley: L'All Star Team. Vargas MVP. Le azzurre Orro e Sylla nel sestetto",
-      "excerpt": "ISTANBUL (Turchia) - Il dream team dell'Europeo. \nMVP: Melissa Vargas (Turchia)\nMiglior Opposto:...",
-      "createdTime": "Sun, 06 Sep 2026 22:22:39 GMT",
-      "image": "http://www.volleyball.it/",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-lall-star-team-vargas-mvp-le-azzurre-orro-e-sylla-nel-sestetto.html"
-    },
-    {
-      "id": "eurovolleylorociscivolavianels",
-      "title": "Eurovolley: L'oro ci scivola via nel secondo set. La Turchia, spinta da 17.000 spettatori, vince la battaglia al 5°",
-      "excerpt": "L'Italia stava dominando la scenda con un primo set dominato e un secondo condotto in vantaggio...",
-      "createdTime": "Sun, 06 Sep 2026 18:34:24 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Abbraccio_Turchia.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-loro-ci-scivola-via-nel-secondo-set-la-turchia-spinta-da-17000-spettatori-vince-la.html"
-    },
-    {
-      "id": "eurovolleyterzidopoilbronzoler",
-      "title": "EuroVolley: Terzić dopo il bronzo, \"Le ragazze mi hanno sorpreso\"",
-      "excerpt": "Il ct serbo commenta il 3-1 sulla Polonia, la prima medaglia del suo nuovo mandato, e rassicura...",
-      "createdTime": "Sun, 06 Sep 2026 18:02:17 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/zoran-terzic-bronzo-eurovolley-2026.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-terzic-dopo-il-bronzo-le-ragazze-mi-hanno-sorpreso.html"
-    },
-    {
-      "id": "eurovolleylaserbiareagiscealri",
-      "title": "EuroVolley: La Serbia reagisce al richiamo di Terzic e conquista il bronzo",
-      "excerpt": "Dopo la difficile semifinale contro la Turchia e le critiche pubbliche del tecnico, la Serbia...",
-      "createdTime": "Sun, 06 Sep 2026 17:33:52 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Serbia_win.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-la-serbia-reagisce-al-richiamo-di-terzic-e-conquista-il-bronzo.html"
-    },
-    {
-      "id": "eurovolleyitaliapoloniafailpie",
-      "title": "EuroVolley: Italia-Polonia fa il pieno in tv, ora avanti con la finale con la Turchia",
-      "excerpt": "La semifinale azzurra ha raccolto 1,328 milioni di spettatori medi su Rai 2 e 332 mila su Sky...",
-      "createdTime": "Sun, 06 Sep 2026 15:38:28 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/eurovolley-italia-polonia-ascolti-tv.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/eurovolley-italia-polonia-fa-il-pieno-in-tv-ora-avanti-con-la-finale-con-la-turchia.html"
-    },
-    {
-      "id": "italiaturchianellerasantarelli",
-      "title": "Italia-Turchia nell’era Santarelli: 11 sfide, Azzurre avanti 8-3 e otto vittorie consecutive",
-      "excerpt": "Da quando Daniele Santarelli guida la Turchia, Italia e nazionale turca si sono affrontate 11...",
-      "createdTime": "Sun, 06 Sep 2026 14:45:44 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Italia_-_Turchia_OL2024.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/italia-turchia-nellera-santarelli-11-sfide-azzurre-avanti-8-3-e-otto-vittorie-consecutive.html"
-    },
-    {
-      "id": "europeifemminili9precedentitra",
-      "title": "Europei Femminili: 9 precedenti tra Italia e Turchia. Azzurre avanti 6-3 ma le turche hanno vinto gli ultimi tre",
-      "excerpt": "La storia continentale tra Italia e Turchia parte dal 1967. Le Azzurre hanno conquistato i primi...",
-      "createdTime": "Sun, 06 Sep 2026 14:05:34 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Festa_turca.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/europei-femminili-9-precedenti-tra-italia-e-turchia-azzurre-avanti-6-3-ma-le-turche-hanno-vinto-gl.html"
-    },
-    {
-      "id": "europeifemminilistndaattaccate",
-      "title": "Europei Femminili: Üstündağ attacca Terzic, \"Dopo quello che ha fatto, non cerchi più lavoro in Turchia\"",
-      "excerpt": "Dopo il 3-0 della Turchia sulla Serbia nella semifinale europea, il presidente della Federazione...",
-      "createdTime": "Sun, 06 Sep 2026 00:45:45 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Presidente_Turchia.png",
-      "permalink": "https://www.volleyball.it/2026/09/06/notizie/argomenti/europei-femminili/articolo/europei-femminili-uestuendag-attacca-terzic-dopo-quello-che-ha-fatto-non-cerchi-piu-lavoro-in.html"
-    },
-    {
-      "id": "europeifemminiliserbiapoloniae",
-      "title": "Europei femminili: Serbia-Polonia e Italia-Turchia, la programmazione tv delle finali",
-      "excerpt": "Domenica 6 settembre a Istanbul si assegnano le medaglie. Alle 15 Serbia-Polonia per il bronzo,...",
-      "createdTime": "Sat, 05 Sep 2026 21:50:17 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/televisione_finale.png",
-      "permalink": "https://www.volleyball.it/2026/09/05/notizie/argomenti/europei-femminili/articolo/europei-femminili-serbia-polonia-e-italia-turchia-la-programmazione-tv-delle-finali.html"
-    },
-    {
-      "id": "europeifemminilivelascodopolap",
-      "title": "Europei Femminili: Velasco dopo la Polonia, \"Domani dovremo isolarci dall'ambiente\"",
-      "excerpt": "Julio Velasco analizza la semifinale vinta dall'Italia contro la Polonia e individua i punti da...",
-      "createdTime": "Sat, 05 Sep 2026 21:21:55 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Velsco_1.jpg",
-      "permalink": "https://www.volleyball.it/2026/09/05/notizie/argomenti/europei-femminili/articolo/europei-femminili-velasco-dopo-la-polonia-domani-dovremo-isolarci-dallambiente.html"
-    },
-    {
-      "id": "mondovolleylealtrenewsdel28ago",
-      "title": "Mondo Volley: Le altre news del 28 agosto 2026: Polonia regina! Cuneo si presenta, Vissotto riparte",
-      "excerpt": "La Polonia di Lavarini ridisegna il tabellone europeo. Club e nazionali entrano nel vivo della...",
-      "createdTime": "Fri, 28 Aug 2026 23:55:00 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Lavarini_Polonia.jpeg",
-      "permalink": "https://www.volleyball.it/2026/08/28/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-del-28-agosto-2026-polonia-regina-cuneo-si-presenta-vissotto-riparte.html"
+      "id": "10",
+      "title": "Europei Maschili: l'attesa è finita, domani Italia-Svezia in Piazza Plebiscito",
+      "excerpt": "Fonte: tuttosport.com",
+      "createdTime": "Wed, 09 Sep 2026 11:20:00 GMT",
+      "image": "https://cdn.tuttosport.com/images/2026/09/09/161208819-637f6729-7dca-4cad-9938-c41fe835a89b.jpg",
+      "permalink": "https://www.tuttosport.com/news/pallavolo/nazionali/2026/09/09-151132224/europei_maschili_l_attesa_finita_domani_italia-svezia_in_piazza_plebiscito"
     },
     {
       "id": "eurovolley2026invenditaibiglie",
@@ -608,14 +432,6 @@
       "createdTime": "Fri, 14 Aug 2026 12:02:44 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/eurovolley-2026-milano-semifinali-finali.jpg",
       "permalink": "https://www.volleyball.it/2026/08/14/notizie/argomenti/vnl-maschile/articolo/eurovolley-2026-in-vendita-i-biglietti-per-semifinali-e-finali-di-milano.html"
-    },
-    {
-      "id": "slovenialimpresadioreficedalla",
-      "title": "Slovenia: L'impresa di Orefice, dalla 30ª posizione alla VNL. \"Trust in the process, abbiamo costruito qualcosa di storico\"",
-      "excerpt": "Che corsa: in appena 26 mesi. Il tecnico italiano racconta la crescita della piccola nazionale...",
-      "createdTime": "Tue, 11 Aug 2026 17:26:13 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Orefice_e_ipad.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/11/notizie/argomenti/a1-femminile/articolo/slovenia-limpresa-di-orefice-dalla-30a-posizione-alla-vnl-trust-in-the-process-abbiamo-costru.html"
     },
     {
       "id": "mondovolleylealtrenewsdel9agos",
@@ -634,12 +450,124 @@
       "permalink": "https://www.volleyball.it/2026/08/08/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-dell8-agosto-2026-michieletto-torna-in-azzurro-vallefoglia-riparte-i.html"
     },
     {
-      "id": "turchiaebrarkarakurtnonancorap",
-      "title": "Turchia, Ebrar Karakurt non è ancora pronta: resta fuori dal roster della Nazionale",
-      "excerpt": "La Federazione Turca ha aggiornato sulle condizioni di Ebrar Karakurt. Gli esami hanno evidenziato...",
-      "createdTime": "Fri, 07 Aug 2026 18:08:06 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/Karakurt_01.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/07/notizie/argomenti/vnl-femminile/articolo/turchia-ebrar-karakurt-non-e-ancora-pronta-resta-fuori-dal-roster-della-nazionale.html"
+      "id": "vnllesquadrealvianelledizione2",
+      "title": "VNL: Le squadre al via nell'edizione 2027",
+      "excerpt": "MODENA - Con l'annuncio odierno della FIVB sono decise le squadre della VNL 2027.Torneo...",
+      "createdTime": "Wed, 05 Aug 2026 00:27:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Squadre_al_via_in_VNL_2027.png",
+      "permalink": "https://www.volleyball.it/2026/08/05/notizie/argomenti/vnl-femminile/articolo/vnl-le-squadre-al-via-nelledizione-2027.html"
+    },
+    {
+      "id": "russiafuoridaimondiali2027inpo",
+      "title": "Russia fuori dai Mondiali 2027 in Polonia: \"Ci sarà pochissimo sport e molta politica\" dice il presidente russo Stanislav Shevchenko",
+      "excerpt": "Secondo quanto riportato da BO Sport, la Federazione russa ha scelto di rinunciare...",
+      "createdTime": "Tue, 04 Aug 2026 18:48:49 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Collage_BO_Sport.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-fuori-dai-mondiali-2027-in-polonia-ci-sara-pochissimo-sport-e-molta-politica-dice-il-pres.html"
+    },
+    {
+      "id": "russiainvnl2027lafivballargape",
+      "title": "Russia in VNL 2027: la FIVB allarga però il torneo a 19 squadre",
+      "excerpt": "La FIVB conferma il ritorno delle nazionali russe maschile e femminile nella Volleyball Nations...",
+      "createdTime": "Tue, 04 Aug 2026 13:06:19 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Russia_femminile.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-in-vnl-2027-la-fivb-allarga-pero-il-torneo-a-19-squadre.html"
+    },
+    {
+      "id": "vnlfinalsvinceancoralapolonia3",
+      "title": "VNL Finals: Vince ancora la Polonia. 3-2 agli USA. Slovenia di bronzo",
+      "excerpt": "2 AgostoFinale 1 ° postoUSA - Polonia 2-3 (21-25, 25-23, 27-25, 23-25, 10-15)Durata 2h08'Pubblico:...",
+      "createdTime": "Sun, 02 Aug 2026 16:14:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_campione.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/vnl-maschile/articolo/vnl-finals-vince-ancora-la-polonia-3-2-agli-usa-slovenia-di-bronzo.html"
+    },
+    {
+      "id": "internazionaleipotesidinuovoca",
+      "title": "Internazionale: Ipotesi di nuovo calendario internazionale FIVB dal 2028... 9 mesi per i campionati",
+      "excerpt": "A dicembre e gennaio mondiali e continentali. Più tempo per i campionati?",
+      "createdTime": "Sun, 02 Aug 2026 11:45:36 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/grafica_-_planning_fivb.png",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/superlega/articolo/internazionale-ipotesi-di-nuovo-calendario-internazionale-fivb-dal-2028-9-mesi-per-i-campionati.html"
+    },
+    {
+      "id": "vnllapoloniadinikolagrbicvince",
+      "title": "VNL:  La Polonia di Nikola Grbic vince la VNL 2026. Fornal MVP.  Tutti i risultati, le statistiche, le classifiche",
+      "excerpt": "Tutte le partite degli azzurri e del torneo. Italia chiude al 5° posto",
+      "createdTime": "Sun, 02 Aug 2026 10:23:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_win_VNL.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/risultati/articolo/vnl-il-calendario-completo-della-prima-fase-finali-in-cina.html"
+    },
+    {
+      "id": "mondovolleylealtrenewsdel1agos",
+      "title": "Mondo Volley: Le altre news del 1° agosto 2026: Usa-Polonia vale l’oro, Narbonne ritira il 19 di Rivas, Club Italia riparte da Imola",
+      "excerpt": "Gli Stati Uniti spezzano l’imbattibilità del Giappone, il club francese rende omaggio al capitano...",
+      "createdTime": "Sat, 01 Aug 2026 23:03:44 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Narbonne_-_Willner_Rivas.png",
+      "permalink": "https://www.volleyball.it/2026/08/01/notizie/argomenti/vnl-maschile/articolo/mondo-volley-le-altre-news-del-1-agosto-2026-usa-polonia-vale-loro-narbonne-ritira-il-19-di.html"
+    },
+    {
+      "id": "vnlglistatiunitirimontanoilgia",
+      "title": "VNL: Gli Stati Uniti rimontano il Giappone e sfidano la Polonia per l'oro",
+      "excerpt": "La squadra di Karch Kiraly vince 3-2 dopo essere stata sotto 2-1 e infligge ai nipponici la prima...",
+      "createdTime": "Sat, 01 Aug 2026 16:23:34 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/usa-giappone-vnl-2026.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/01/notizie/argomenti/vnl-maschile/articolo/vnl-gli-stati-uniti-rimontano-il-giappone-e-sfidano-la-polonia-per-loro.html"
+    },
+    {
+      "id": "vnlpoloniatravolgelasloveniaev",
+      "title": "VNL: Polonia travolge la Slovenia e vola in finale",
+      "excerpt": "Netto 3-0 a Ningbo con Leon protagonista: 16 punti, sei ace e una squadra dominante anche a muro. I...",
+      "createdTime": "Sat, 01 Aug 2026 11:35:44 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_win_semifinale.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/01/notizie/argomenti/vnl-maschile/articolo/vnl-polonia-travolge-la-slovenia-e-vola-in-finale.html"
+    },
+    {
+      "id": "mondovolleylealtrenewsdel31lug",
+      "title": "Mondo Volley: Le altre news del 31 luglio 2026: Amaranto trascina la Colombia, Kochanowski salta gli Europei, Duda si ferma",
+      "excerpt": "Il nuovo opposto di Cisterna protagonista ai Giochi Centroamericani, la Polonia perde il suo...",
+      "createdTime": "Fri, 31 Jul 2026 23:28:45 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/Miguel_Ángel_Martínez_Amaranto.jpg",
+      "permalink": "https://www.volleyball.it/2026/07/31/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-del-31-luglio-2026-amaranto-trascina-la-colombia-kochanowski-salta-gli.html"
+    },
+    {
+      "id": "mondovolleylealtrenewsdel30lug",
+      "title": "Mondo Volley: Le altre news del 30 luglio 2026: le Leghe sfidano il calendario, Plak saluta",
+      "excerpt": "I club italiani si oppongono agli eventi internazionali in inverno e Celeste Plak chiude una...",
+      "createdTime": "Thu, 30 Jul 2026 23:05:15 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/Comunicato_Congiunto.jpeg",
+      "permalink": "https://www.volleyball.it/2026/07/30/notizie/argomenti/superlega/articolo/mondo-volley-le-altre-news-del-30-luglio-2026-le-leghe-sfidano-il-calendario-plak-saluta.html"
+    },
+    {
+      "id": "vnlfinalslapoloniaconquistailp",
+      "title": "VNL Finals: La Polonia conquista il pass per la Semifinale. 3-1 all'Ucraina",
+      "excerpt": "30 LuglioPolonia - Ucraina 3-1 (25-22, 22-25, 25-20, 25-17)Durata 1h40'Pubblico: 3.491Stats...",
+      "createdTime": "Thu, 30 Jul 2026 15:38:32 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/Bartosz_Bolazd.jpg",
+      "permalink": "https://www.volleyball.it/2026/07/30/notizie/argomenti/vnl-maschile/articolo/vnl-finals-la-polonia-conquista-il-pass-per-la-semifinale-3-1-allucraina.html"
+    },
+    {
+      "id": "vnlfinalsdegiorgidopoilkocongl",
+      "title": "VNL Finals: De Giorgi dopo il ko con gli Stati Uniti: \"Non abbiamo espresso la nostra qualità, dobbiamo imparare da questa sconfitta\"",
+      "excerpt": "Le parole post gara di Romanò, Kiraly e Hanes",
+      "createdTime": "Thu, 30 Jul 2026 11:05:18 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/De_Giorgi.jpeg",
+      "permalink": "https://www.volleyball.it/2026/07/30/notizie/argomenti/vnl-maschile/articolo/vnl-finals-de-giorgi-dopo-il-ko-con-gli-stati-uniti-non-abbiamo-espresso-la-nostra-qualita-dobb.html"
+    },
+    {
+      "id": "vnlfinalsitaliaeliminataaiquar",
+      "title": "VNL Finals: Italia eliminata ai quarti, gli Stati Uniti vincono 3-0",
+      "excerpt": "Gli azzurri escono dalla Volleyball Nations League dopo la sconfitta per 3-0 contro gli Stati...",
+      "createdTime": "Thu, 30 Jul 2026 10:43:36 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/ITALIA_KO.jpeg",
+      "permalink": "https://www.volleyball.it/2026/07/30/notizie/argomenti/vnl-maschile/articolo/vnl-finals-italia-eliminata-ai-quarti-gli-stati-uniti-vincono-3-0.html"
+    },
+    {
+      "id": "agendalegaredellagiornata",
+      "title": "Agenda: Le gare della giornata",
+      "excerpt": "Quattro gare in programma oggi in due manifestazioni.",
+      "createdTime": "Thu, 30 Jul 2026 05:04:17 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/07/GRAFICA_-_Le_gare_di_Oggi.png",
+      "permalink": "https://www.volleyball.it/2026/07/30/notizie/argomenti/vnl-maschile/articolo/agenda-le-gare-della-giornata-7.html"
     }
   ]
 }
