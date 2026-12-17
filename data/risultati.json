@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:03:45.662708+00:00",
+  "generatedAt": "2026-12-17T11:28:15.902456+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -1982,15 +1982,6 @@
       "status": "in programma"
     },
     {
-      "id": "131626934",
-      "competition": "Serie C Maschile Girone Unico",
-      "giornata": "Giornata 25",
-      "home": "ENERGY PMU MARSCIANO",
-      "away": "MENCHETTI SCHOOL VOLLEY PERUGIA",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131626937",
       "competition": "Serie C Maschile Girone Unico",
       "giornata": "Giornata 25",
@@ -2023,6 +2014,15 @@
       "giornata": "Giornata 25",
       "home": "POLISPORTIVA DELFINO - SAIMA",
       "away": "SIR ITS UMBRIA ACADEMY ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131626934",
+      "competition": "Serie C Maschile Girone Unico",
+      "giornata": "Giornata 25",
+      "home": "ENERGY PMU MARSCIANO",
+      "away": "MENCHETTI SCHOOL VOLLEY PERUGIA",
       "score": "da disputare",
       "status": "in programma"
     },
