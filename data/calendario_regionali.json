@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:46:25.681949+00:00",
+  "generatedAt": "2026-12-19T23:15:09.064529+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -3065,8 +3065,14 @@
         "ora": "21:00",
         "casa": "A.S.D. TREVI VOLLEY",
         "ospite": "BARTOCCINI SCHOOL VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "24-26",
+          "25-17",
+          "17-25",
+          "26-24",
+          "15-8"
+        ]
       },
       {
         "id": "serie-c-femminile-56",
@@ -3076,8 +3082,14 @@
         "ora": "21:00",
         "casa": "UISP VOLLEY UMBERTIDE",
         "ospite": "SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "24-26",
+          "24-26",
+          "25-18",
+          "25-22",
+          "9-15"
+        ]
       },
       {
         "id": "serie-c-femminile-57",
@@ -3117,8 +3129,13 @@
         "ora": "21:00",
         "casa": "FOSSATO VOLLEY",
         "ospite": "AMERINA PALLAVOLO A S D",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-13",
+          "25-15",
+          "19-25",
+          "25-14"
+        ]
       },
       {
         "id": "serie-c-femminile-60",
@@ -4948,8 +4965,12 @@
         "ora": "20:45",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO GREEN1",
         "ospite": "NVBS BLUE PANTHERS",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "11-25",
+          "11-25",
+          "16-25"
+        ]
       },
       {
         "id": "serie-d-femminile-a-50",
@@ -4990,8 +5011,12 @@
         "ora": "20:30",
         "casa": "STRIKE TEAM MONTELUCE",
         "ospite": "PALLAVOLO GUBBIO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "20-25",
+          "22-25"
+        ]
       },
       {
         "id": "serie-d-femminile-a-53",
@@ -8579,8 +8604,14 @@
         "ora": "20:00",
         "casa": "CLT TERNI",
         "ospite": "SIR ITS UMBRIA ACADEMY ASSISI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-15",
+          "23-25",
+          "23-25",
+          "25-13",
+          "12-15"
+        ]
       },
       {
         "id": "serie-d-maschile-68",
@@ -8590,8 +8621,12 @@
         "ora": "21:00",
         "casa": "PALLAVOLO GUBBIO",
         "ospite": "UISP VOLLEY UMBERTIDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-9",
+          "25-14",
+          "25-18"
+        ]
       },
       {
         "id": "serie-d-maschile-69",
@@ -19993,8 +20028,12 @@
         "ora": "20:30",
         "casa": "SIR ASSISI",
         "ospite": "NUOVA PALLAVOLO GUALDO 2DIV.",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "22-25",
+          "15-25",
+          "20-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-c-24",
@@ -20948,8 +20987,12 @@
         "ora": "21:00",
         "casa": "CASCIANELLI LORENA TUDER VOLLEI",
         "ospite": "SANGEMINI COLLELUNA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-17",
+          "25-18"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-d-28",

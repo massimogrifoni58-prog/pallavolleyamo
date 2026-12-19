@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:48:28.046463+00:00",
+  "generatedAt": "2026-12-19T23:16:52.348068+00:00",
   "matches": [
     {
       "id": "lva2-3202",
@@ -362,6 +362,18 @@
       "ora": "21:00"
     },
     {
+      "id": "lva2-3308",
+      "competition": "Serie A2 Femminile Girone Unico",
+      "giornata": "Giornata",
+      "home": "WASH4GREEN MONVISO VOLLEY",
+      "away": "BARTOCCINI +ENERGIA PERUGIA",
+      "data": "06/12/2026 ore 17:00",
+      "dataIso": "2026-12-06",
+      "ora": "17:00",
+      "score": "3-0",
+      "status": "disputata"
+    },
+    {
       "id": "fp11260",
       "competition": "Serie B2 Girone G",
       "giornata": "Giornata",
@@ -372,6 +384,18 @@
       "data": "12/12/2026 ore 18:30",
       "dataIso": "2026-12-12",
       "ora": "18:30"
+    },
+    {
+      "id": "lva2-3317",
+      "competition": "Serie A2 Femminile Girone Unico",
+      "giornata": "Giornata",
+      "home": "CALDAIE MELGARI VBC CREMONESE",
+      "away": "BARTOCCINI +ENERGIA PERUGIA",
+      "data": "12/12/2026 ore 20:30",
+      "dataIso": "2026-12-12",
+      "ora": "20:30",
+      "score": "2-3",
+      "status": "disputata"
     },
     {
       "id": "fp11061",
@@ -403,8 +427,8 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "AKADEMIA SANT'ANNA MESSINA",
-      "score": "da disputare",
-      "status": "in programma",
+      "score": "3-0",
+      "status": "disputata",
       "data": "16/12/2026 ore 20:30",
       "dataIso": "2026-12-16",
       "ora": "20:30"
