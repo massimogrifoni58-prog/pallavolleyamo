@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:32:49.905883+00:00",
+  "generatedAt": "2026-12-19T16:22:02.269168+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -4048,8 +4048,8 @@
         "id": "serie-c-femminile-147",
         "campionato": "Serie C Femminile Girone Unico",
         "giornata": "25",
-        "data": "2027-01-31",
-        "ora": "19:00",
+        "data": "2027-02-02",
+        "ora": "20:45",
         "casa": "SAN MARIANO VOLLEY",
         "ospite": "A.S.D. TREVI VOLLEY",
         "risultato": null,
@@ -18111,8 +18111,12 @@
         "ora": "16:00",
         "casa": "UISP VOLLEY UMBERTIDE BIANCA",
         "ospite": "SIR PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-12",
+          "25-11",
+          "25-12"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-a-24",
@@ -20820,8 +20824,12 @@
         "ora": "16:00",
         "casa": "PMU MARSCIANO BLU",
         "ospite": "NARNI SPORT ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-21",
+          "25-20",
+          "25-20"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-d-27",
@@ -21289,8 +21297,8 @@
         "id": "giov-2-divisione-femminile-girone-d-69",
         "campionato": "2 Divisione Femminile Girone D",
         "giornata": "14",
-        "data": "2027-03-13",
-        "ora": "00:00",
+        "data": "2027-01-31",
+        "ora": "18:30",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "VOLLEY SPOLETO CASCIA",
         "risultato": null,
