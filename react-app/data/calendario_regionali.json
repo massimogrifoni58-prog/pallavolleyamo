@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:27:36.051465+00:00",
+  "generatedAt": "2026-12-20T16:36:51.948480+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -16818,8 +16818,12 @@
         "ora": "16:00",
         "casa": "ELLERA VOLLEY",
         "ospite": "ELETTRA  2  PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "21-25",
+          "24-26",
+          "22-25"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-29",
@@ -19118,8 +19122,12 @@
         "ora": "16:00",
         "casa": "BARTOCCINI SCHOOL VOLLEY",
         "ospite": "ASD VOLLEY CASTIGLIONE DEL LAGO 2D",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-22",
+          "25-20",
+          "25-13"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-23",
@@ -21982,8 +21990,13 @@
         "ora": "11:30",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U15M",
         "ospite": "SIR MERICAT PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "20-25",
+          "19-25",
+          "25-22",
+          "18-25"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-a-21",
@@ -23637,8 +23650,14 @@
         "ora": "11:00",
         "casa": "UMBRIA VOLLEY ACADEMY 15",
         "ospite": "VOLLEY PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-23",
+          "25-18",
+          "16-25",
+          "19-25",
+          "8-15"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-20",
@@ -23648,8 +23667,12 @@
         "ora": "11:30",
         "casa": "OMG VOLLEY PONTE VALLECEPPI A.S.D",
         "ospite": "SCHOOL VOLLEY PERUGIA AZZURRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "27-25",
+          "25-18"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-21",
@@ -28089,8 +28112,13 @@
         "ora": "11:00",
         "casa": "POLISPORTIVA DON BOSCO GUBBIO VERDE",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "12-25",
+          "19-25",
+          "25-20",
+          "16-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-a-19",
