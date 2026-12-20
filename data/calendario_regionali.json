@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:06:06.698825+00:00",
+  "generatedAt": "2026-12-20T10:38:21.042301+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -21967,8 +21967,12 @@
         "ora": "10:30",
         "casa": "SIR GIOVANILE MERICAT PG",
         "ospite": "CITTA DI CASTELLO PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "10-25",
+          "16-25",
+          "19-25"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-a-20",
