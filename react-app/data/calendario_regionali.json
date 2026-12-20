@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:36:51.948480+00:00",
+  "generatedAt": "2026-12-20T20:58:04.861985+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -1144,8 +1144,12 @@
         "ora": "17:00",
         "casa": "CITTA' DI CASTELLO PALLAVOLO",
         "ospite": "UISP VOLLEY UMBERTIDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "21-25",
+          "23-25",
+          "13-25"
+        ]
       },
       {
         "id": "serie-c-maschile-60",
@@ -4954,8 +4958,12 @@
         "ora": "17:00",
         "casa": "SIRIO PERUGIA",
         "ospite": "NUOVA PALLAVOLO GUALDO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-23",
+          "25-22",
+          "25-20"
+        ]
       },
       {
         "id": "serie-d-femminile-a-49",
@@ -6647,8 +6655,12 @@
         "ora": "18:00",
         "casa": "LYNX ACQUASPARTA VOLLEY",
         "ospite": "ASD CASCIA PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-12",
+          "25-17",
+          "25-9"
+        ]
       },
       {
         "id": "serie-d-femminile-b-49",
@@ -6673,8 +6685,13 @@
         "ora": "18:00",
         "casa": "ED.I.TEC. CANNARA VOLLEY",
         "ospite": "VIANDER ACTON BASTIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "25-23",
+          "18-25",
+          "12-25",
+          "22-25"
+        ]
       },
       {
         "id": "serie-d-femminile-b-51",
@@ -8560,8 +8577,14 @@
         "ora": "17:30",
         "casa": "A.S.D. SIGILLO VOLLEY",
         "ospite": "ASD VOLLEY CASTIGLIONE DEL LAGO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "25-21",
+          "25-18",
+          "20-25",
+          "16-25",
+          "8-15"
+        ]
       },
       {
         "id": "serie-d-maschile-64",
@@ -8571,8 +8594,12 @@
         "ora": "17:00",
         "casa": "SIR ITS UMBRIA ACADEMY PERUGIA",
         "ospite": "ORVIETO VOLLEY ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-23",
+          "25-22",
+          "28-26"
+        ]
       },
       {
         "id": "serie-d-maschile-65",
@@ -8582,8 +8609,13 @@
         "ora": "19:00",
         "casa": "STRIKE TEAM MONTELUCE",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "18-25",
+          "25-19",
+          "25-22",
+          "25-13"
+        ]
       },
       {
         "id": "serie-d-maschile-66",
@@ -8593,8 +8625,14 @@
         "ora": "19:00",
         "casa": "TECNO.MEC. SCHOOL VOLLEY PERUGIA",
         "ospite": "MARCHETTI PRO VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "22-25",
+          "28-26",
+          "17-25",
+          "25-18",
+          "20-18"
+        ]
       },
       {
         "id": "serie-d-maschile-67",
@@ -8636,8 +8674,12 @@
         "ora": "19:00",
         "casa": "VOLLEY BORGO ALTOTEVERE",
         "ospite": "UNILAB  PONTE FELCINO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "19-25",
+          "15-25",
+          "11-25"
+        ]
       },
       {
         "id": "serie-d-maschile-70",
@@ -12974,8 +13016,13 @@
         "ora": "17:00",
         "casa": "UMBRIA VOLLEY ACADEMY DERUTA 17",
         "ospite": "ELLERA VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-21",
+          "25-17",
+          "22-25",
+          "25-9"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-d-29",
@@ -16780,8 +16827,14 @@
         "ora": "19:00",
         "casa": "TIBER VOLLEY",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "20-25",
+          "25-15",
+          "24-26",
+          "25-22",
+          "15-12"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-26",
@@ -16791,8 +16844,14 @@
         "ora": "19:00",
         "casa": "SIRIO PALLAVOLO",
         "ospite": "A.S. FOSSATO VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 3",
+        "parziali": [
+          "16-25",
+          "25-20",
+          "25-22",
+          "19-25",
+          "10-15"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-a-27",
@@ -18204,8 +18263,13 @@
         "ora": "18:00",
         "casa": "OMG VOLLEY PONTE VALLECEPPI A.S.D",
         "ospite": "TIBER VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "27-25",
+          "16-25",
+          "20-25",
+          "16-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-a-21",
@@ -18231,8 +18295,13 @@
         "ora": "16:00",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO BLU'",
         "ospite": "VIANDER ACTON BASTIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "13-25",
+          "20-25",
+          "25-22",
+          "18-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-a-23",
@@ -18298,7 +18367,7 @@
         "campionato": "2 Divisione Femminile Girone A",
         "giornata": "8",
         "data": "2027-01-17",
-        "ora": "17:00",
+        "ora": "16:00",
         "casa": "SIR PERUGIA",
         "ospite": "TIBER VOLLEY",
         "risultato": null,
@@ -19096,8 +19165,13 @@
         "ora": "17:00",
         "casa": "UISP VOLLEY UMBERTIDE ROSSA",
         "ospite": "REBELS ASSISI 2D TIFFANY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-16",
+          "25-27",
+          "25-11",
+          "25-13"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-b-21",
@@ -21010,8 +21084,12 @@
         "ora": "18:30",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "BOSICO VOLLEY-TERNI VA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-23",
+          "25-19",
+          "27-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-d-29",
@@ -21021,8 +21099,12 @@
         "ora": "18:00",
         "casa": "VOLLEY SPOLETO CASCIA",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-20",
+          "25-16"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-d-30",
@@ -28531,8 +28613,12 @@
         "ora": "16:30",
         "casa": "TIBER VOLLEY FUCSIA",
         "ospite": "REBELS ASSISI U14 ROSSA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-22",
+          "25-23",
+          "25-22"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-b-19",
