@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:38:21.042301+00:00",
+  "generatedAt": "2026-12-20T11:27:36.051465+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -22821,8 +22821,12 @@
         "ora": "11:00",
         "casa": "TRESTINA VOLLEY",
         "ospite": "TIBER VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-21",
+          "25-16"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-21",
@@ -23975,8 +23979,12 @@
         "ora": "11:00",
         "casa": "ASD PALLAVOLO NORCIA",
         "ospite": "NARNI SPORT ACADEMY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-13",
+          "25-15",
+          "25-17"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-d-15",
@@ -28938,8 +28946,12 @@
         "ora": "10:45",
         "casa": "VIANDER ACTON BASTIA",
         "ospite": "BARTOCCINI SCHOOL VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "7-25",
+          "17-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-c-20",
