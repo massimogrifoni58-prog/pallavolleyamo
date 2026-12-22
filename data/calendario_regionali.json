@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:39:40.258321+00:00",
+  "generatedAt": "2026-12-22T02:36:44.916633+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -10822,8 +10822,12 @@
         "ora": "18:30",
         "casa": "VOLLEY PONTE FELCINO",
         "ospite": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 3",
+        "parziali": [
+          "17-25",
+          "13-25",
+          "23-25"
+        ]
       },
       {
         "id": "giov-under-17-femminile-girone-b-29",
@@ -13666,8 +13670,12 @@
         "ora": "19:00",
         "casa": "ORVIETO VOLLEY ACADEMY",
         "ospite": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-10",
+          "25-4",
+          "25-14"
+        ]
       }
     ],
     "giov-under-17-femminile-girone-g": [
@@ -20004,8 +20012,13 @@
         "ora": "17:30",
         "casa": "PMU MARSCIANO",
         "ospite": "REBELS ASSISI 2D PEACH",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "25-23",
+          "13-25",
+          "17-25",
+          "9-25"
+        ]
       },
       {
         "id": "giov-2-divisione-femminile-girone-c-17",
@@ -22888,8 +22901,12 @@
         "ora": "17:15",
         "casa": "PALLAVOLO CITTA' DI CASTELLO",
         "ospite": "NEW VOLLEY BORGO SANSEPOLCRO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-9",
+          "25-6",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-19",
@@ -23721,8 +23738,12 @@
         "ora": "16:30",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U15 ROSSA",
         "ospite": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO VERDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "25-16",
+          "25-11"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-c-19",
@@ -24464,8 +24485,12 @@
         "ora": "18:00",
         "casa": "AMERINA PALLAVOLO A S D",
         "ospite": "FALASCA C.D.A. NARNI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-19",
+          "25-18",
+          "25-14"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-e-12",
@@ -27702,8 +27727,13 @@
         "ora": "18:00",
         "casa": "VIANDER ACTON BASTIA",
         "ospite": "REBELS ASSISI U15",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "25-13",
+          "20-25",
+          "26-28",
+          "23-25"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-e-14",
