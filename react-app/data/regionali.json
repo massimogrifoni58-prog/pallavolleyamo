@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-21T12:34:22.218847+00:00",
+  "generatedAt": "2026-12-22T06:02:27.939020+00:00",
   "posts": [
     {
-      "id": "perugiasimordelemaniinseried",
-      "title": "Perugia si morde le mani in serie D",
-      "excerpt": "Manca di poco la vittoria la Menchetti School Volley Perugia nella nona giornata di campionato girone A serie D femminile. A spuntarla è la Polisportiva Delfino Idrosfera che sul proprio campo si dimo",
+      "id": "news-4",
+      "title": "Gli imbattibili del volley, dalla provincia all’impero: così Perugia si è presa il mondo",
+      "excerpt": "Fonte: msn.com",
+      "createdTime": "Mon, 21 Dec 2026 20:01:00 GMT",
+      "image": null,
+      "permalink": "https://www.msn.com/it-it/sport/calcio/gli-imbattibili-del-volley-dalla-provincia-all-impero-cos%C3%AC-perugia-si-%C3%A8-presa-il-mondo/ar-AA2k5vLK"
+    },
+    {
+      "id": "news-2",
+      "title": "Perugia accoglie la Sir campione del mondo tra bandiere e pioggia",
+      "excerpt": "Fonte: it.blastingnews.com",
+      "createdTime": "Mon, 21 Dec 2026 12:09:00 GMT",
+      "image": "https://staticr1.blastingcdncf.com/media/photogallery/2026/12/21/660x290/b_1200x675x95/un-regista-da-oscar-simone-giannelli-resta-a-perugia-lega-c-creative-commons_3423971.jpg",
+      "permalink": "https://it.blastingnews.com/sport/2026/12/perugia-accoglie-la-sir-campione-del-mondo-tra-bandiere-e-pioggia-004223769.html"
+    },
+    {
+      "id": "perugiasimordelemanicontaverne",
+      "title": "Perugia si morde le mani con Tavernelle",
+      "excerpt": "Manca di poco la vittoria la Menchetti Perugia nella nona giornata di campionato girone A serie D femminile. A spuntarla è la Idrosfera Tavernelle che sul proprio campo si dimostra più determinata. Il",
       "createdTime": "Mon, 21 Dec 2026 12:00:55 GMT",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Tavernelle-SVPerugia.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/12/perugia-si-morde-le-mani-in-serie-d/"
+      "permalink": "https://www.pianetavolley.net/2026/12/perugia-si-morde-le-mani-con-tavernelle/"
     },
     {
       "id": "marcobartolinibravituttiacittd",
@@ -26,6 +42,14 @@
       "permalink": "https://www.pianetavolley.net/2026/12/bastia-fa-un-sol-boccone-di-ellera/"
     },
     {
+      "id": "news-3",
+      "title": "Pallavolo A2F – Il Punto 15ma giornata: Perugia torna prima, Monviso cade ancora, ma la sorpresa è la “risposta” di Altino",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Mon, 21 Dec 2026 09:31:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Chiara-Ghibaudo.webp",
+      "permalink": "https://www.ivolleymagazine.it/2026/12/21/pallavolo-a2f-il-punto-15ma-giornata-perugia-torna-prima-monviso-cade-ancora-ma-la-sorpresa-e-la-risposta-di-altino/"
+    },
+    {
       "id": "sangiustinovinceaciriedincoppa",
       "title": "San Giustino vince a Ciriè ed è in coppa Italia",
       "excerpt": "La Ermgroup San Giustino espugna il palasport di Settimo Torinese con un bel tre a zero a spese della Bp Termosanitari Ciriè. Tre punti che vogliono dire seconda posizione in classifica del campionato",
@@ -34,7 +58,23 @@
       "permalink": "https://www.pianetavolley.net/2026/12/san-giustino-vince-a-cirie-ed-e-in-coppa-italia/"
     },
     {
-      "id": "news-1",
+      "id": "news-0",
+      "title": "Perugia è l'ombelico del mondo! In Polonia la Sir travolge ancora lo Zawiercie",
+      "excerpt": "Fonte: tuttosport.com",
+      "createdTime": "Mon, 21 Dec 2026 05:30:00 GMT",
+      "image": "https://cdn.tuttosport.com/images/2026/12/21/082329574-925fd388-15cf-4c6e-b84c-12ce9f42af5e.jpg",
+      "permalink": "https://www.tuttosport.com/news/pallavolo/2026/12/21-153457515/perugia_l_ombelico_del_mondo_in_polonia_la_sir_travolge_ancora_lo_zawiercie"
+    },
+    {
+      "id": "news-0",
+      "title": "Proietti, per la Sir pallavolo un risultato di enorme rilievo sportivo",
+      "excerpt": "Fonte: ansa.it",
+      "createdTime": "Mon, 21 Dec 2026 04:33:00 GMT",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/422bf7461a4633aa3b85f4bef9f68f60.jpg",
+      "permalink": "https://www.ansa.it/umbria/notizie/la_giunta_informa/2026/12/21/proietti-per-la-sir-pallavolo-un-risultato-di-enorme-rilievo-sportivo_bc58f7a3-ffd6-4b42-9bc3-54db2281937c.html"
+    },
+    {
+      "id": "news-6",
       "title": "Perugia è di nuovo campione del mondo: la squadra di Lorenzetti sta dominando la pallavolo",
       "excerpt": "Fonte: ilfattoquotidiano.it",
       "createdTime": "Mon, 21 Dec 2026 04:26:00 GMT",
@@ -42,15 +82,7 @@
       "permalink": "https://www.ilfattoquotidiano.it/2026/12/21/perugia-campione-del-mondo-squadra-lorenzetti-sta-dominando-pallavolo/8609280/"
     },
     {
-      "id": "news-7",
-      "title": "Sir Perugia senza ostacoli: è quarto titolo al Mondiale per Club",
-      "excerpt": "Fonte: ilmessaggero.it",
-      "createdTime": "Mon, 21 Dec 2026 03:44:00 GMT",
-      "image": null,
-      "permalink": "https://www.ilmessaggero.it/umbria/sir_perugia_senza_ostacoli_quarto_titolo_al_mondiale_club-9963573.html"
-    },
-    {
-      "id": "news-1",
+      "id": "news-3",
       "title": "Sir Sicoma Monini Perugia conquista il quarto titolo mondiale per club in Polonia",
       "excerpt": "Fonte: vivoumbria.it",
       "createdTime": "Mon, 21 Dec 2026 02:33:00 GMT",
@@ -58,12 +90,20 @@
       "permalink": "https://www.vivoumbria.it/sir-sicoma-monini-perugia-conquista-il-quarto-titolo-mondiale-per-club-in-polonia/"
     },
     {
-      "id": "news-5",
+      "id": "news-1",
       "title": "VOLLEY. Perugia non scende mai dal trono. L’impero di Lorenzetti e Giannelli",
       "excerpt": "Fonte: sport.quotidiano.net",
       "createdTime": "Mon, 21 Dec 2026 00:41:00 GMT",
       "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/M2NkMDgzOWMtNWU3NC00/0/perugia-non-scende-mai-dal-trono-limpero-di-lorenzetti-e-giannelli.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
       "permalink": "https://sport.quotidiano.net/volley/volley-perugia-non-scende-mai-5c69b434"
+    },
+    {
+      "id": "news-2",
+      "title": "La Sir è ancora campione del mondo: Perugia sul tetto del volley per la quarta volta",
+      "excerpt": "Fonte: quotidianodellumbria.it",
+      "createdTime": "Sun, 20 Dec 2026 21:46:00 GMT",
+      "image": "https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/siir-campione-mopndo-foto-squadra.png",
+      "permalink": "https://www.quotidianodellumbria.it/umbria/la-sir-e-ancora-campione-del-mondo-perugia-sul-tetto-del-volley-per-la-quarta-volta/"
     },
     {
       "id": "perugiasultettodelmondoperlaqu",
@@ -82,47 +122,15 @@
       "permalink": "https://www.pianetavolley.net/2026/12/a-marsala-successo-pieno-per-le-donne-di-perugia/"
     },
     {
-      "id": "news-3",
-      "title": "La Sir è ancora campione del mondo: Perugia sul tetto del volley per la quarta volta",
-      "excerpt": "Fonte: quotidianodellumbria.it",
-      "createdTime": "Sun, 20 Dec 2026 16:00:00 GMT",
-      "image": "https://www.quotidianodellumbria.it/wp-content/uploads/2026/12/siir-campione-mopndo-foto-squadra.png",
-      "permalink": "https://www.quotidianodellumbria.it/umbria/la-sir-e-ancora-campione-del-mondo-perugia-sul-tetto-del-volley-per-la-quarta-volta/"
-    },
-    {
-      "id": "news-6",
-      "title": "Perugia è l'ombelico del mondo! In Polonia la Sir travolge ancora lo Zawiercie",
-      "excerpt": "Fonte: tuttosport.com",
-      "createdTime": "Sun, 20 Dec 2026 15:30:00 GMT",
-      "image": "https://cdn.tuttosport.com/images/2026/12/21/082329574-925fd388-15cf-4c6e-b84c-12ce9f42af5e.jpg",
-      "permalink": "https://www.tuttosport.com/news/pallavolo/2026/12/21-153457515/perugia_l_ombelico_del_mondo_in_polonia_la_sir_travolge_ancora_lo_zawiercie"
-    },
-    {
-      "id": "news-0",
-      "title": "Proietti, per la Sir pallavolo un risultato di enorme rilievo sportivo",
-      "excerpt": "Fonte: ansa.it",
-      "createdTime": "Sun, 20 Dec 2026 14:33:00 GMT",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/21/422bf7461a4633aa3b85f4bef9f68f60.jpg",
-      "permalink": "https://www.ansa.it/umbria/notizie/la_giunta_informa/2026/12/21/proietti-per-la-sir-pallavolo-un-risultato-di-enorme-rilievo-sportivo_bc58f7a3-ffd6-4b42-9bc3-54db2281937c.html"
-    },
-    {
-      "id": "news-6",
-      "title": "Perugia vince il suo quarto Mondiale di pallavolo per club",
-      "excerpt": "Fonte: ansa.it",
-      "createdTime": "Sun, 20 Dec 2026 13:53:00 GMT",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2025/5/18/0f0e696235a3d0441fdb1af64c468b53.jpg",
-      "permalink": "https://www.ansa.it/umbria/notizie/2026/12/20/pallavolo-perugia-vince-il-suo-quarto-mondiale-per-club_6ef24d41-9048-4739-acee-1c519e464e31.html"
-    },
-    {
-      "id": "news-1",
+      "id": "news-2",
       "title": "Volley, Sir Sircoma Monini Perugia di nuovo campione del mondo per club. Foto",
       "excerpt": "Fonte: news-umbria.tuttoggi.info",
       "createdTime": "Sun, 20 Dec 2026 13:00:00 GMT",
-      "image": null,
+      "image": "https://news-umbria.tuttoggi.info/media/container/images/portal/general/1797800023456-sir-benda-261220-200154-mb6_4986_wqxga.webp",
       "permalink": "https://news-umbria.tuttoggi.info/articolo/2072/volley-sir-sircoma-monini-perugia-di-nuovo-campione-del-mondo-per-club-foto"
     },
     {
-      "id": "news-2",
+      "id": "news-1",
       "title": "La gioia di Sirci dopo il quarto Mondiale vinto dalla Sir: «Siamo una volley machine»",
       "excerpt": "Fonte: umbria24.it",
       "createdTime": "Sun, 20 Dec 2026 12:52:00 GMT",
@@ -130,15 +138,7 @@
       "permalink": "https://www.umbria24.it/perugia/la-gioia-di-sirci-dopo-il-quarto-mondiale-vinto-dalla-sir-siamo-una-volley-machine/"
     },
     {
-      "id": "news-5",
-      "title": "Presidente Sir, il sogno è che Perugia regna e l'Umbria regna",
-      "excerpt": "Fonte: msn.com",
-      "createdTime": "Sun, 20 Dec 2026 12:43:00 GMT",
-      "image": null,
-      "permalink": "https://www.msn.com/it-it/notizie/other/presidente-sir-il-sogno-%C3%A8-che-perugia-regna-e-lumbria-regna/ar-AA2jZSPt"
-    },
-    {
-      "id": "news-2",
+      "id": "news-7",
       "title": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
       "excerpt": "Fonte: ansa.it",
       "createdTime": "Sun, 20 Dec 2026 12:28:00 GMT",
@@ -146,7 +146,7 @@
       "permalink": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_10caa00c-afe1-4bd3-b457-6410681e81bd.html"
     },
     {
-      "id": "news-0",
+      "id": "news-1",
       "title": "Pallavolo Mondiale Club M – Perugia, ancora sul tetto del mondo: quattro titoli e un Mondiale perfetto",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Sun, 20 Dec 2026 12:13:00 GMT",
@@ -154,23 +154,7 @@
       "permalink": "https://www.ivolleymagazine.it/2026/12/20/pallavolo-mondiale-club-m-perugia-ancora-sul-tetto-del-mondo-quattro-titoli-e-un-mondiale-perfetto/"
     },
     {
-      "id": "news-4",
-      "title": "Mondiale per Club: Perugia trionfa per il secondo anno di fila",
-      "excerpt": "Fonte: tuttosport.com",
-      "createdTime": "Sun, 20 Dec 2026 12:09:00 GMT",
-      "image": "https://cdn.tuttosport.com/images/2026/12/20/220845034-fac37049-d71a-40f9-9d0f-5ad6bf533e9a.jpg",
-      "permalink": "https://www.tuttosport.com/news/pallavolo/coppe/2026/12/20-153448134/mondiale_per_club_perugia_trionfa_per_il_secondo_anno_di_fila"
-    },
-    {
       "id": "news-5",
-      "title": "Pallavolo, Perugia batte Zawiercie e vince il quarto Mondiale per club: è il secondo consecutivo",
-      "excerpt": "Fonte: thesocialpost.it",
-      "createdTime": "Sun, 20 Dec 2026 12:00:00 GMT",
-      "image": null,
-      "permalink": "https://www.thesocialpost.it/2026/12/20/vittoria-incredibile-italiani-sul-tetto-del-mondo-campioni/"
-    },
-    {
-      "id": "news-3",
       "title": "Perugia ha vinto il Mondiale per club maschile di pallavolo per il secondo anno di fila",
       "excerpt": "Fonte: ilpost.it",
       "createdTime": "Sun, 20 Dec 2026 10:39:00 GMT",
@@ -194,12 +178,20 @@
       "permalink": "https://www.pianetavolley.net/2026/12/sirio-perugia-sconfitta-inattesa-con-reggio-emilia/"
     },
     {
-      "id": "news-2",
+      "id": "news-3",
       "title": "Volley maschile B / Jesi batte Perugia (3-0) e sale al terzo posto in classifica generale",
       "excerpt": "Fonte: vallesina.tv",
       "createdTime": "Sun, 20 Dec 2026 06:12:00 GMT",
-      "image": null,
+      "image": "https://www.vallesina.tv/wp-content/uploads/2026/12/volley-club-jesi-20-dicembre-2026.jpg",
       "permalink": "https://www.vallesina.tv/volley/volley-maschile-b-jesi-batte-perugia-3-0-e-sale-al-terzo-posto-in-classifica-generale/"
+    },
+    {
+      "id": "pvit-0",
+      "title": "B1 Femminile, Reggio Emilia: 3-1 a Perugia con 26 punti di Brunfranco",
+      "excerpt": "Fonte: pallavolo.it",
+      "createdTime": "Sun, 20 Dec 2026 00:25:34 +0000",
+      "image": "https://www.pallavolo.it/wp-content/uploads/2026/12/Perugia-B1F.jpg",
+      "permalink": "https://www.pallavolo.it/b1-femminile-reggio-emilia-3-1-a-perugia-con-26-punti-di-brunfranco/"
     },
     {
       "id": "perugiabattesirjanedancorafina",
@@ -218,7 +210,7 @@
       "permalink": "https://www.pianetavolley.net/2026/12/san-giustino-medita-il-riscatto-a-cirie/"
     },
     {
-      "id": "news-4",
+      "id": "news-6",
       "title": "Pianeta Volley, festa solidale: raccolti 1.860 euro per Airc",
       "excerpt": "Fonte: umbriajournal.com",
       "createdTime": "Thu, 17 Dec 2026 01:07:00 GMT",
@@ -226,23 +218,7 @@
       "permalink": "https://www.umbriajournal.com/sport/pianeta-volley-festa-solidale-raccolti-1-860-euro-per-airc-660448/"
     },
     {
-      "id": "news-0",
-      "title": "Under 15 femminile, Orvieto Volley Academy vola alla fase 2 Gold con due giornate d'anticipo",
-      "excerpt": "Fonte: orvietonews.it",
-      "createdTime": "Wed, 16 Dec 2026 16:00:00 GMT",
-      "image": null,
-      "permalink": "https://www.orvietonews.it/sport/2026/12/17/under-15-femminile-orvieto-volley-academy-vola-alla-fase-2-gold-con-due-giornate-d-anticipo-125456.html"
-    },
-    {
-      "id": "news-7",
-      "title": "La Terni Volley Academy riparte e vince 3 a 2 contro Taviano – La fotogallery di Mirimao",
-      "excerpt": "Fonte: umbriaon.it",
-      "createdTime": "Sun, 13 Dec 2026 16:00:00 GMT",
-      "image": null,
-      "permalink": "https://www.umbriaon.it/la-terni-volley-academy-riparte-e-vince-3-a-2-contro-taviano-la-fotogallery-di-mirimao/"
-    },
-    {
-      "id": "news-3",
+      "id": "news-5",
       "title": "Terni determinata a ripartire in casa contro Taviano",
       "excerpt": "Fonte: pianetavolley.net",
       "createdTime": "Sat, 12 Dec 2026 00:00:00 GMT",
@@ -290,14 +266,6 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/seconda-convocazione-cqt-femminile-trofeo-dei-territori-2027/"
     },
     {
-      "id": "news-7",
-      "title": "Pallavolo San Sisto: la stagione è partita alla grande",
-      "excerpt": "Fonte: umbriadomani.it",
-      "createdTime": "Thu, 03 Dec 2026 06:53:00 GMT",
-      "image": "https://www.umbriadomani.it/wp-content/uploads/2026/12/Under-14-San-Sisto.jpeg",
-      "permalink": "https://www.umbriadomani.it/perugia/pallavolo-san-sisto-la-stagione-e-partita-alla-grande-351917/"
-    },
-    {
       "id": "fipav-18272",
       "title": "Convocazione CQT MASCHILE",
       "excerpt": "Il Comitato Fipav Umbria, su segnalazione del Selezione regionale maschile Andrea Piacentini, convoca per domenica 6…",
@@ -314,11 +282,11 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/lunedi-30-novembre-a-perugia-in-scena-i-festeggiamenti-per-gli-80-anni-della-federazione-italiana-pallavolo/"
     },
     {
-      "id": "news-3",
+      "id": "news-0",
       "title": "80 anni Fipav: alla Sala dei Notari la cerimonia dell’Umbria",
       "excerpt": "Fonte: sportperugia.it",
       "createdTime": "Mon, 30 Nov 2026 23:30:00 GMT",
-      "image": null,
+      "image": "https://www.sportperugia.it/wp-content/uploads/2026/12/gruppo2-Oreste-Testa-scaled.jpg",
       "permalink": "https://www.sportperugia.it/80-anni-fipav-alla-sala-dei-notari-la-cerimonia-dellumbria/"
     },
     {
@@ -330,6 +298,14 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/convocazione-cqt-femminile-trofeo-dei-territori-2027/"
     },
     {
+      "id": "news-5",
+      "title": "L’Umbria festeggia gli 80anni della FIPAV",
+      "excerpt": "Fonte: sportperugia.it",
+      "createdTime": "Mon, 23 Nov 2026 04:02:00 GMT",
+      "image": "https://www.sportperugia.it/wp-content/uploads/2025/02/Agostino-Benedetti-nuovo-Presidente-regionale-FIPAV.jpg",
+      "permalink": "https://www.sportperugia.it/lumbria-festeggia-gli-80anni-della-fipav/"
+    },
+    {
       "id": "fipav-18235",
       "title": "Seconda convocazione CQR FEMMINILE – Allenamento di preparazione al prossimo Trofeo delle Regioni",
       "excerpt": "Il Comitato Fipav Umbria, su segnalazione del Tecnico della Selezione Regionale Femminile Fabio Berrettoni, convoca…",
@@ -338,7 +314,7 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/seconda-convocazione-cqr-femminile-allenamento-di-preparazione-al-prossimo-trofeo-delle-regioni/"
     },
     {
-      "id": "news-3",
+      "id": "news-4",
       "title": "Giannelli: “Il volley e l’olio, la mia è una vita di passioni”",
       "excerpt": "Fonte: repubblica.it",
       "createdTime": "Mon, 16 Nov 2026 17:00:00 GMT",
@@ -386,7 +362,7 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/corso-di-aggiornamento-per-smart-coach-2026-2027/"
     },
     {
-      "id": "news-2",
+      "id": "news-4",
       "title": "FIPAV, presentate a Deruta le nuove regole sperimentali per la prossima stagione sportiva 2026/2027",
       "excerpt": "Fonte: assisisport.it",
       "createdTime": "Mon, 12 Oct 2026 05:34:00 GMT",
@@ -410,7 +386,15 @@
       "permalink": "https://www.umbriatv.com/notizie/attualita/its-next-gen-volley-cup-studenti-in-campo-con-la-sir/"
     },
     {
-      "id": "news-4",
+      "id": "news-7",
+      "title": "Terni Volley Academy-Sir Perugia 0-3, pomeriggio di grande pallavolo al PalaTerni con i campioni d'Europa e del mondo",
+      "excerpt": "Fonte: ternitoday.it",
+      "createdTime": "Sat, 26 Sep 2026 02:37:00 GMT",
+      "image": null,
+      "permalink": "https://www.ternitoday.it/sport/volley/terni-volley-sir-perugia-derby-pallavolo.html"
+    },
+    {
+      "id": "news-2",
       "title": "Pallavolo – Terni ufficializza due novità: da Lecce arrivano Luciano Zornetta e Andrea Santangelo",
       "excerpt": "Fonte: ivolleymagazine.it",
       "createdTime": "Wed, 03 Jun 2026 05:47:00 GMT",
@@ -418,7 +402,7 @@
       "permalink": "https://www.ivolleymagazine.it/2026/06/03/pallavolo-terni-ufficializza-due-novita-da-lecce-arrivano-luciano-zornetta-e-andrea-santangelo/"
     },
     {
-      "id": "news-6",
+      "id": "news-5",
       "title": "Giocatore, arbitro e dirigente Il volley si inchina a Benito Montesi che taglia il traguardo dei 90 anni",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Thu, 28 May 2026 04:45:00 GMT",
@@ -434,7 +418,15 @@
       "permalink": "https://www.dailyexpress.it/pallavolo-perugia-vince-quarto-mondiale-per-club-cinque-anni.htm"
     },
     {
-      "id": "news-2",
+      "id": "news-6",
+      "title": "Volley, arriva da Terni e da qualche giorno ha iniziato ad allenarsi con il gruppo. L’attaccante Iovieno firma con Massa Carrara",
+      "excerpt": "Fonte: sport.quotidiano.net",
+      "createdTime": "Mon, 05 Jan 2026 01:01:00 GMT",
+      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/NTljZWQ0MWEtMzc5Yy00/0/lattaccante-iovieno-firma-con-massa-carrara.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
+      "permalink": "https://sport.quotidiano.net/locale/altri-sport/volley-arriva-da-terni-e-c70369f1"
+    },
+    {
+      "id": "news-3",
       "title": "ALLA VANNICCHI DI TERNI IL TROFEO DI PALLAVOLO MEMORIAL ELIA BIANCHI A TAGLIACOZZO",
       "excerpt": "Fonte: reteabruzzo.com",
       "createdTime": "Mon, 28 Jul 2025 03:02:00 GMT",
@@ -442,20 +434,12 @@
       "permalink": "https://www.reteabruzzo.com/2025/07/28/alla-vannicchi-di-terni-il-trofeo-di-pallavolo-memorial-elia-bianchi-a-tagliacozzo/"
     },
     {
-      "id": "news-5",
+      "id": "news-4",
       "title": "Terni Volley Academy, grande pallavolo e fucina di futuri campioni",
       "excerpt": "Fonte: tuttoggi.info",
       "createdTime": "Thu, 26 Jun 2025 11:47:00 GMT",
       "image": null,
       "permalink": "https://tuttoggi.info/terni-volley-academy-grande-pallavolo-e-fucina-di-futuri-campioni/919797/"
-    },
-    {
-      "id": "news-6",
-      "title": "La grande pallavolo torna nella Conca: la Terni Volley Academy si presenta, giocherà in Serie A3",
-      "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Thu, 26 Jun 2025 11:17:00 GMT",
-      "image": "https://i0.wp.com/www.umbria24.it/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-26-at-20.13.44.jpeg?fit=2000%2C1126&ssl=1",
-      "permalink": "https://www.umbria24.it/sport24/la-grande-pallavolo-torna-nella-conca-la-terni-volley-academy-si-presenta-giochera-in-serie-a3/"
     },
     {
       "id": "news-1",
@@ -467,6 +451,22 @@
     },
     {
       "id": "news-7",
+      "title": "Trofeo delle Regioni: Fipav Umbria prepara le atlete per la competizione a Bari",
+      "excerpt": "Fonte: sport.quotidiano.net",
+      "createdTime": "Sat, 17 May 2025 17:00:00 GMT",
+      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/N2U2NWFmMGQtYWZjNy00/0/attacco-e-muro-la-sfida-a-rete-nel-cuore-della-pallavolo.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
+      "permalink": "https://sport.quotidiano.net/volley/trofeo-delle-regioni-fipav-umbria-5f6eccc2"
+    },
+    {
+      "id": "news-1",
+      "title": "Convocata la rappresentativa femminile Fipav Umbria per il 5 maggio",
+      "excerpt": "Fonte: sport.quotidiano.net",
+      "createdTime": "Wed, 30 Apr 2025 01:30:00 GMT",
+      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/MTllOTY2MWUtZWI1Mi00/0/un-campo-da-pallavolo-con-il-pubblico.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
+      "permalink": "https://sport.quotidiano.net/volley/convocata-la-rappresentativa-femminile-fipav-5dee1306"
+    },
+    {
+      "id": "news-6",
       "title": "Volley, Fipav Umbria: c’è un corso gratuito per diventare arbitri",
       "excerpt": "Fonte: umbria24.it",
       "createdTime": "Wed, 02 Oct 2024 07:49:00 GMT",
@@ -499,6 +499,22 @@
     },
     {
       "id": "news-1",
+      "title": "Volley femminile, Bastia domina Foligno e stacca il passa per la semifinale",
+      "excerpt": "Fonte: assisisport.it",
+      "createdTime": "Sun, 21 May 2023 11:13:00 GMT",
+      "image": null,
+      "permalink": "https://www.assisisport.it/volley/volley-femminile-bastia-domina-foligno-e-stacca-il-passa-per-la-semifinale/"
+    },
+    {
+      "id": "news-7",
+      "title": "Narni, pallavolo maschile serie C. La prima di campionato si gioca a Corciano. Pallavolo Narni vs Faroplast Perugia",
+      "excerpt": "Fonte: ilmessaggero.it",
+      "createdTime": "Sat, 22 Oct 2022 03:05:00 GMT",
+      "image": "https://statics.cedscdn.it/photos/MED_HIGH/56/72/7005672_22095945_03_paolo_cipiccia.jpg",
+      "permalink": "https://www.ilmessaggero.it/umbria/narni_la_squadra_di_pallavolo_ci_riprova_la_prima_di_campionato_si_gioca_perugia-7005672.html"
+    },
+    {
+      "id": "news-2",
       "title": "Volley, doppio Lomurno alla Fipav: il presidente è stato riconfermato",
       "excerpt": "Fonte: perugiatoday.it",
       "createdTime": "Mon, 19 Nov 2012 10:09:00 GMT",
@@ -506,20 +522,12 @@
       "permalink": "https://www.perugiatoday.it/sport/elezione-presidente-fipav-umbria-lomurno.html"
     },
     {
-      "id": "news-4",
+      "id": "news-3",
       "title": "Fipav Umbria, un corso per dirigenti accompagnatori serie C e D",
       "excerpt": "Fonte: tuttoggi.info",
       "createdTime": "Mon, 19 Mar 2012 10:45:00 GMT",
       "image": null,
       "permalink": "https://tuttoggi.info/fipav-umbria-un-corso-per-dirigenti-accompagnatori-serie-c-e-d/130594/"
-    },
-    {
-      "id": "news-7",
-      "title": "Pallavolo: Rpa lascia Umbria volley",
-      "excerpt": "Fonte: lagazzettadelmezzogiorno.it",
-      "createdTime": "Mon, 18 Apr 2011 08:59:00 GMT",
-      "image": "https://lagazzettadelmezzogiorno.cdn.m33cloud.com/resizer/600/315/true/2011-04-1303135220-10328486673c3ac59595595055d392fc.jpg--.webp",
-      "permalink": "https://www.lagazzettadelmezzogiorno.it/news/sport-news-24/270117/pallavolo-rpa-lascia-umbria-volley.html"
     }
   ]
 }
