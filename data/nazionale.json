@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:01:28.075216+00:00",
+  "generatedAt": "2026-12-23T11:57:37.822695+00:00",
   "posts": [
     {
       "id": "5",
@@ -32,14 +32,6 @@
       "createdTime": "Mon, 21 Dec 2026 03:34:00 GMT",
       "image": "https://www.ivolleymagazine.it/wp-content/uploads/2025/02/fiocco-nero-300x190-1.jpg",
       "permalink": "https://www.ivolleymagazine.it/2026/12/21/pallavolo-lutto-addio-ad-adriano-guidetti-il-prof-maestro-di-generazioni-di-giocatori-e-allenatori/"
-    },
-    {
-      "id": "7",
-      "title": "Tre tocchi per crescere insieme: prende il via il progetto nazionale 3T – Three Touches della Lega Pallavolo Serie A Femminile",
-      "excerpt": "Fonte: legavolleyfemminile.it",
-      "createdTime": "Sun, 20 Dec 2026 16:00:00 GMT",
-      "image": "https://www.legavolleyfemminile.it/wp-content/uploads/2026/12/Visul-progetto-3T-f.to-orizzontale.jpeg",
-      "permalink": "https://www.legavolleyfemminile.it/tre-tocchi-per-crescere-insieme-prende-il-via-il-progetto-nazionale-3t-three-touches-della-lega-pallavolo-serie-a-femminile/"
     },
     {
       "id": "9",
@@ -114,7 +106,7 @@
       "permalink": "https://www.volleyball.it/2026/12/16/notizie/argomenti/mondiali/articolo/succedeva-oggi-16-dicembre-i-40-anni-di-fawcett-la-lube-in-finale-e-il-primo-passo-di-perugia-ver.html"
     },
     {
-      "id": "11",
+      "id": "8",
       "title": "Pallavolo in rivolta, 36 nazionali unite contro un calendario insostenibile. Gli atleti chiedono tutele",
       "excerpt": "Fonte: msn.com",
       "createdTime": "Wed, 16 Dec 2026 06:55:04 GMT",
@@ -146,14 +138,6 @@
       "permalink": "https://www.volleyball.it/2026/12/14/notizie/argomenti/mondiale-per-club/articolo/succedeva-oggi-14-dicembre-scandicci-sul-tetto-del-mondo-e-le-azzurre-del-2002-nella-hall-of-fame.html"
     },
     {
-      "id": "10",
-      "title": "Che cos'è il volley femminile? Pallavolo femminile",
-      "excerpt": "Fonte: cpop.it",
-      "createdTime": "Mon, 14 Dec 2026 11:10:00 GMT",
-      "image": null,
-      "permalink": "https://cpop.it/articoli/che-cose-il-volley-femminile-pallavolo-femminile"
-    },
-    {
       "id": "passailpianovonderleyenluebloc",
       "title": "Passa il piano von der Leyen. L'UE blocca le squadre russe: salta il piano CEV",
       "excerpt": "Il 22° pacchetto approvato da Bruxelles vieta alle rappresentative russe di competere sul...",
@@ -178,7 +162,7 @@
       "permalink": "https://www.volleyball.it/2026/12/11/notizie/argomenti/mondiali/articolo/mondo-volley-le-altre-news-del-10-dicembre-2026-giani-resta-allo-zaksa-vakifbank-chiude-al-coman.html"
     },
     {
-      "id": "8",
+      "id": "7",
       "title": "Scuola Pallavolo Biellese verso Garlasco, obiettivo continuità",
       "excerpt": "Fonte: newsbiella.it",
       "createdTime": "Thu, 10 Dec 2026 23:29:00 GMT",
@@ -450,6 +434,14 @@
       "permalink": "https://www.volleyball.it/2026/09/18/notizie/argomenti/europei-femminili/articolo/eurovolley-nikolov-re-dei-punti-plotnytskyi-degli-ace-e-colson-dei-muri.html"
     },
     {
+      "id": "succedevaoggi17settembreilprim",
+      "title": "Succedeva oggi, 17 settembre: Il primo Europeo femminile, Gioli e Nwakalor, il beach azzurro",
+      "excerpt": "Dal primo titolo continentale femminile alle nuove generazioni azzurre, il 17 settembre attraversa...",
+      "createdTime": "Thu, 17 Sep 2026 10:02:15 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/09/Linda_Nwakalor.jpg",
+      "permalink": "https://www.volleyball.it/2026/09/17/notizie/argomenti/vnl-femminile/articolo/succedeva-oggi-17-settembre-il-primo-europeo-femminile-gioli-e-nwakalor-il-beach-azzurro.html"
+    },
+    {
       "id": "antropovaraccontailsuoeuropeoh",
       "title": "Antropova racconta il suo Europeo: “Ho scelto il coraggio, questa estate è storia”",
       "excerpt": "Ekaterina Antropova affida a Instagram una lunga riflessione sul percorso vissuto con l’Italia agli...",
@@ -586,12 +578,28 @@
       "permalink": "https://www.volleyball.it/2026/09/05/notizie/argomenti/europei-femminili/articolo/europei-femminili-velasco-dopo-la-polonia-domani-dovremo-isolarci-dallambiente.html"
     },
     {
+      "id": "mondovolleylealtrenewsdel28ago",
+      "title": "Mondo Volley: Le altre news del 28 agosto 2026: Polonia regina! Cuneo si presenta, Vissotto riparte",
+      "excerpt": "La Polonia di Lavarini ridisegna il tabellone europeo. Club e nazionali entrano nel vivo della...",
+      "createdTime": "Fri, 28 Aug 2026 23:55:00 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Lavarini_Polonia.jpeg",
+      "permalink": "https://www.volleyball.it/2026/08/28/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-del-28-agosto-2026-polonia-regina-cuneo-si-presenta-vissotto-riparte.html"
+    },
+    {
       "id": "eurovolley2026invenditaibiglie",
       "title": "EuroVolley 2026: In vendita i biglietti per semifinali e finali di Milano",
       "excerpt": "Il 25 e 26 settembre l'Unipol Forum ospiterà le quattro gare decisive. Disponibili anche...",
       "createdTime": "Fri, 14 Aug 2026 12:02:44 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/eurovolley-2026-milano-semifinali-finali.jpg",
       "permalink": "https://www.volleyball.it/2026/08/14/notizie/argomenti/vnl-maschile/articolo/eurovolley-2026-in-vendita-i-biglietti-per-semifinali-e-finali-di-milano.html"
+    },
+    {
+      "id": "slovenialimpresadioreficedalla",
+      "title": "Slovenia: L'impresa di Orefice, dalla 30ª posizione alla VNL. \"Trust in the process, abbiamo costruito qualcosa di storico\"",
+      "excerpt": "Che corsa: in appena 26 mesi. Il tecnico italiano racconta la crescita della piccola nazionale...",
+      "createdTime": "Tue, 11 Aug 2026 17:26:13 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Orefice_e_ipad.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/11/notizie/argomenti/a1-femminile/articolo/slovenia-limpresa-di-orefice-dalla-30a-posizione-alla-vnl-trust-in-the-process-abbiamo-costru.html"
     },
     {
       "id": "mondovolleylealtrenewsdel9agos",
@@ -610,6 +618,14 @@
       "permalink": "https://www.volleyball.it/2026/08/08/notizie/argomenti/internazionale/articolo/mondo-volley-le-altre-news-dell8-agosto-2026-michieletto-torna-in-azzurro-vallefoglia-riparte-i.html"
     },
     {
+      "id": "turchiaebrarkarakurtnonancorap",
+      "title": "Turchia, Ebrar Karakurt non è ancora pronta: resta fuori dal roster della Nazionale",
+      "excerpt": "La Federazione Turca ha aggiornato sulle condizioni di Ebrar Karakurt. Gli esami hanno evidenziato...",
+      "createdTime": "Fri, 07 Aug 2026 18:08:06 GMT",
+      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/Karakurt_01.jpg",
+      "permalink": "https://www.volleyball.it/2026/08/07/notizie/argomenti/vnl-femminile/articolo/turchia-ebrar-karakurt-non-e-ancora-pronta-resta-fuori-dal-roster-della-nazionale.html"
+    },
+    {
       "id": "vnllesquadrealvianelledizione2",
       "title": "VNL: Le squadre al via nell'edizione 2027",
       "excerpt": "MODENA - Con l'annuncio odierno della FIVB sono decise le squadre della VNL 2027.Torneo...",
@@ -624,22 +640,6 @@
       "createdTime": "Tue, 04 Aug 2026 18:48:49 GMT",
       "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Collage_BO_Sport.jpg",
       "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-fuori-dai-mondiali-2027-in-polonia-ci-sara-pochissimo-sport-e-molta-politica-dice-il-pres.html"
-    },
-    {
-      "id": "russiainvnl2027lafivballargape",
-      "title": "Russia in VNL 2027: la FIVB allarga però il torneo a 19 squadre",
-      "excerpt": "La FIVB conferma il ritorno delle nazionali russe maschile e femminile nella Volleyball Nations...",
-      "createdTime": "Tue, 04 Aug 2026 13:06:19 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Russia_femminile.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/04/notizie/argomenti/vnl-maschile/articolo/russia-in-vnl-2027-la-fivb-allarga-pero-il-torneo-a-19-squadre.html"
-    },
-    {
-      "id": "vnlfinalsvinceancoralapolonia3",
-      "title": "VNL Finals: Vince ancora la Polonia. 3-2 agli USA. Slovenia di bronzo",
-      "excerpt": "2 AgostoFinale 1 ° postoUSA - Polonia 2-3 (21-25, 25-23, 27-25, 23-25, 10-15)Durata 2h08'Pubblico:...",
-      "createdTime": "Sun, 02 Aug 2026 16:14:00 GMT",
-      "image": "https://www.volleyball.it/fileadmin/archivio/volleyball/2026/08/Polonia_campione.jpg",
-      "permalink": "https://www.volleyball.it/2026/08/02/notizie/argomenti/vnl-maschile/articolo/vnl-finals-vince-ancora-la-polonia-3-2-agli-usa-slovenia-di-bronzo.html"
     }
   ]
 }
