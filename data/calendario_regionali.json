@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:27:18.096825+00:00",
+  "generatedAt": "2026-12-23T01:11:20.298022+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -15703,8 +15703,13 @@
         "ora": "19:30",
         "casa": "SPELLO VOLLEY",
         "ospite": "REBELS ASSISI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-23",
+          "25-20",
+          "21-25",
+          "25-19"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-b-26",
@@ -15731,8 +15736,13 @@
         "ora": "19:30",
         "casa": "FOLIGNO VOLLEY ASD",
         "ospite": "OMG VOLLEY PONTE VALLECEPPI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "25-22",
+          "11-25",
+          "17-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-1-divisione-femminile-girone-b-28",
@@ -21475,7 +21485,7 @@
         "id": "giov-2-divisione-femminile-girone-d-62",
         "campionato": "2 Divisione Femminile Girone D",
         "giornata": "13",
-        "data": "2027-03-06",
+        "data": "2027-02-07",
         "ora": "17:30",
         "casa": "BOSICO VOLLEY-TERNI VA",
         "ospite": "PMU MARSCIANO BLU",
@@ -22001,8 +22011,12 @@
         "ora": "16:00",
         "casa": "SIR MERICAT PERUGIA",
         "ospite": "SIR GIOVANILE MERICAT PG",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-13",
+          "25-7",
+          "25-11"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-a-15",
@@ -26833,8 +26847,12 @@
         "ora": "18:30",
         "casa": "SIR MERICAT OLMO",
         "ospite": "SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "25-15",
+          "25-18"
+        ]
       },
       {
         "id": "giov-under-17-maschile-girone-a-20",
@@ -27340,8 +27358,13 @@
         "ora": "16:30",
         "casa": "ASD VOLLEY CASTIGLIONE DEL LAGO U15 VERDE",
         "ospite": "SIRIO PALLAVOLO VERDE",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 1",
+        "parziali": [
+          "25-21",
+          "16-25",
+          "25-19",
+          "25-12"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-d-16",
@@ -27623,8 +27646,12 @@
         "ora": "17:00",
         "casa": "U15 FOLIGNO BLU",
         "ospite": "REBELS ASSISI U15",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-16",
+          "27-25",
+          "25-10"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-e-7",
