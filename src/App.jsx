@@ -238,7 +238,7 @@ function CardImmagine({ src: srcOriginale, alt, fonte, testo }) {
   }
   return (
     <div className="card__image card__segnaposto" aria-hidden="true">
-      <img src="/logo-pva.svg" alt="" className="card__segnaposto-logo" />
+      <img src="/logo-pva-nuovo.png" alt="" className="card__segnaposto-logo" />
       <span className="card__segnaposto-fonte">{fonte || "PallaVolleyAmo"}</span>
     </div>
   );
@@ -603,7 +603,7 @@ function SplashScreen({ onDone }) {
   return (
     <div className="splash">
       <div className="splash__inner">
-        <img src="/logo-pva.svg" alt="PallaVolleyAmo" className="splash__logo" />
+        <img src="/logo-pva-nuovo.png" alt="PallaVolleyAmo" className="splash__logo" />
         <div className="splash__titolo">
           <span className="splash__bianco">PALLA</span>
           <span className="splash__oro">VOLLEY</span>
@@ -950,7 +950,7 @@ function AvvisoApp() {
     <section className="avviso-app" aria-label="Aggiungi PallaVolleyAmo alla schermata Home">
       <button className="avviso-app__x" onClick={chiudi} aria-label="Chiudi">×</button>
       <div className="avviso-app__riga">
-        <img className="avviso-app__icona" src="/logo-pva-512.png" alt="" width="52" height="52" />
+        <img className="avviso-app__icona" src="/logo-pva-nuovo-512.png" alt="" width="52" height="52" />
         <div className="avviso-app__testo">
           <strong>Metti PallaVolleyAmo sul telefono</strong>
           <span>Un'icona nella Home, gratis, senza scaricare niente</span>
@@ -1083,7 +1083,7 @@ function CaroselloNotizie() {
             <>
               <span className="carosello__riquadro">
                 {x.foto && <span className="carosello__sfocata" style={{ backgroundImage: `url("${x.foto}")` }} />}
-                <img className="carosello__foto" src={x.foto || "/logo-pva.svg"} alt="" loading={i === 0 ? "eager" : "lazy"}
+                <img className="carosello__foto" src={x.foto || "/logo-pva-nuovo.png"} alt="" loading={i === 0 ? "eager" : "lazy"}
                   onLoad={(e) => segnaSeLogo(e, "carosello__foto--logo")}
                   onError={(e) => { e.currentTarget.style.display = "none"; }} />
               </span>
@@ -1267,7 +1267,7 @@ function HomePage({ latestNews = [] }) {
   
 <img src="/sfondo-hero.jpg" alt="" className="hero-foto" />
   <div className="hero-inner">
-  <img src="/logo-pva.svg" alt="Logo PallaVolleyAmo" className="hero-logo-laterale" />
+  <img src="/logo-pva-nuovo.png" alt="Logo PallaVolleyAmo" className="hero-logo-laterale" />
   <div className="hero-testi">
     <p className="hero-marchio" aria-label="PallaVolleyAmo">
       {"PALLAVOLLEYAMO".split("").map((c, i) => (
@@ -2786,7 +2786,7 @@ function IlPunto({ slug, tutti }) {
   return (
     <section className="punto" aria-label="Il Punto di PallaVolleyAmo">
       <div className="punto__testa">
-        <img src="/logo-pva-512.png" alt="" className="punto__logo" width="52" height="52" />
+        <img src="/logo-pva-nuovo-512.png" alt="" className="punto__logo" width="52" height="52" />
         <div>
           <div className="punto__marchio">Il Punto <span>di PallaVolleyAmo</span></div>
           <div className="punto__sotto">Il commento della redazione sulle notizie della settimana</div>
@@ -3337,7 +3337,7 @@ function CoachCard({ coach }) {
       {coach.photo ? (
         <img className="coach-card__photo" src={coach.photo} alt={coach.name} />
       ) : (
-        <div className="coach-card__photo coach-card__photo--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
+        <div className="coach-card__photo coach-card__photo--placeholder"><img src="/logo-pva-nuovo.png" alt="" style={{ width: "55%" }} /></div>
       )}
       <div className="coach-card__body">
         <h3 className="coach-card__name">{coach.name}</h3>
@@ -3409,7 +3409,7 @@ function AllenatoriPage() {
               {coach.photo ? (
                 <img className="coach-detail__photo" src={coach.photo} alt={coach.name} />
               ) : (
-                <div className="coach-detail__photo coach-detail__photo--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
+                <div className="coach-detail__photo coach-detail__photo--placeholder"><img src="/logo-pva-nuovo.png" alt="" style={{ width: "55%" }} /></div>
               )}
               <div>
                 <h3 className="coach-detail__name">{coach.name}</h3>
@@ -5195,7 +5195,7 @@ function CampiPage() {
               {c.foto ? (
                 <img className="campi-item__foto" src={c.foto} alt={c.nome} loading="lazy" />
               ) : (
-                <div className="campi-item__foto campi-item__foto--placeholder"><img src="/logo-pva.svg" alt="" style={{ width: "55%" }} /></div>
+                <div className="campi-item__foto campi-item__foto--placeholder"><img src="/logo-pva-nuovo.png" alt="" style={{ width: "55%" }} /></div>
               )}
               <div className="campi-item__info">
                 <span className="campi-item__nome">{c.nome}</span>
@@ -5221,7 +5221,7 @@ function NotFoundPage() {
   return (
     <main>
       <section className="section" style={{ textAlign: "center", padding: "4rem 1rem" }}>
-        <img src="/logo-pva.svg" alt="" style={{ width: "96px", marginBottom: "1rem" }} />
+        <img src="/logo-pva-nuovo.png" alt="" style={{ width: "96px", marginBottom: "1rem" }} />
         <h2 style={{ fontFamily: "'Bebas Neue', sans-serif", fontSize: "3rem", color: "var(--gold)", letterSpacing: "0.06em", margin: "0 0 0.5rem" }}>
           Pagina non trovata
         </h2>
@@ -6459,7 +6459,7 @@ function Footer() {
     <footer className="sito-footer">
       <div className="sito-footer__griglia">
         <div className="sito-footer__col">
-          <img src="/logo-pva.svg" alt="PallaVolleyAmo" className="sito-footer__logo" />
+          <img src="/logo-pva-nuovo.png" alt="PallaVolleyAmo" className="sito-footer__logo" />
           <p className="sito-footer__testo">Il portale della pallavolo umbra. Notizie, risultati e aggiornamenti ogni giorno.</p>
         </div>
         <div className="sito-footer__col">
@@ -7672,7 +7672,7 @@ function AuguriNataleHome() {
       <div className="auguri-natale__testo">
         <p className="auguri-natale__kicker">Buone feste</p>
         <h2 className="auguri-natale__titolo">Buon Natale dalla pallavolo umbra</h2>
-        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che ci seguono ogni settimana. Ci vediamo in palestra per un 2027 di grande volley.</p>
+        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che seguono PallaVolleyAmo ogni settimana. Appuntamento in palestra per un 2027 di grande volley.</p>
         <p className="auguri-natale__firma">PallaVolleyAmo</p>
       </div>
     </section>
@@ -8601,7 +8601,7 @@ function PallavoloUmbriaPage() {
               <div className="sv-modal" role="dialog" aria-modal="true" aria-label={articoloAperto.titolo} onClick={() => setArticoloAperto(null)}>
                 <div className="sv-modal__box" onClick={(e) => e.stopPropagation()}>
                   <button type="button" className="sv-modal__chiudi" onClick={() => setArticoloAperto(null)} aria-label="Chiudi">×</button>
-                  <img className="sv-modal__logo" src="/PVALOGOpiccolo.png" alt="PallaVolleyAmo" />
+                  <img className="sv-modal__logo" src="/logo-pva-nuovo-192.png" alt="PallaVolleyAmo" />
                   <h3 className="sv-modal__titolo">{articoloAperto.titolo}</h3>
                   {(articoloAperto.testo || []).map((p, j) => (
                     <p key={j} style={{ fontSize: "0.95rem", lineHeight: 1.7, margin: "0 0 0.85rem" }}>{p}</p>
