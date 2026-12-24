@@ -6154,3 +6154,13 @@ body.light-mode .punto__marchio span,body.light-mode .punto__firma{color:#b8860b
 .ci-pts__num { position: relative; }
 @media (prefers-reduced-motion: reduce) { .ci-riga, .ci-pts__barra { animation: none; } }
 .aa-tessera b .aa-v { color: #66bb6a; } .aa-tessera b .aa-p { color: #ef5350; }
+/* Auguri di Natale in homepage (fino al 6 gennaio) */
+.auguri-natale { display: flex; gap: 28px; align-items: center; max-width: 1100px; margin: 24px auto; padding: 22px; border-radius: 18px; background: linear-gradient(135deg, #0b1230 0%, #14213d 60%, #1d2a44 100%); border: 1px solid rgba(255,128,0,0.45); box-shadow: 0 10px 30px rgba(0,0,0,0.25); color: #fff; }
+.auguri-natale__video { flex: 0 0 auto; width: min(300px, 42vw); }
+.auguri-natale__video video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 14px; background: #000; }
+.auguri-natale__testo { flex: 1 1 auto; }
+.auguri-natale__kicker { margin: 0 0 6px; color: #ff9a2e; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .85rem; }
+.auguri-natale__titolo { margin: 0 0 12px; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.15; color: #fff; }
+.auguri-natale__frase { margin: 0 0 14px; font-size: 1.05rem; line-height: 1.55; color: #dfe4ee; }
+.auguri-natale__firma { margin: 0; font-weight: 800; color: #ff8000; }
+@media (max-width: 640px) { .auguri-natale { flex-direction: column; text-align: center; margin: 16px 12px; padding: 18px; } .auguri-natale__video { width: min(280px, 80vw); } }

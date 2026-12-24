@@ -1297,6 +1297,7 @@ function HomePage({ latestNews = [] }) {
 
       </div>     
       <InUnClic ultimo={!inPausaEstiva ? risultatiCard[0] : null} tc={tcR} />
+      <AuguriNataleHome />
       <CaroselloNotizie />
       <AvvisoApp />
       <RiepilogoWeekendHome />
@@ -7655,6 +7656,26 @@ function InvitoIscrizione({ testo }) {
     <a href="/iscrizione" style={{ display: "block", textDecoration: "none", color: "inherit", marginTop: "0.7rem", border: "1px dashed var(--gold)", borderRadius: "10px", padding: "0.7rem 1rem", fontSize: "0.88rem" }}>
       {testo} <strong style={{ color: "var(--gold)" }}>Iscriviti gratis in 10 secondi</strong>
     </a>
+  );
+}
+
+// Auguri di Natale in homepage: visibile fino al 6 gennaio 2027 compreso, poi sparisce da solo
+function AuguriNataleHome() {
+  const oggi = new Date();
+  const iso = oggi.getFullYear() + "-" + String(oggi.getMonth() + 1).padStart(2, "0") + "-" + String(oggi.getDate()).padStart(2, "0");
+  if (iso > "2027-01-06") return null;
+  return (
+    <section className="auguri-natale" aria-label="Auguri di Natale">
+      <div className="auguri-natale__video">
+        <video src="/natale/auguri-2026.mp4" poster="/natale/auguri-2026.jpg" autoPlay muted loop playsInline controls preload="metadata" />
+      </div>
+      <div className="auguri-natale__testo">
+        <p className="auguri-natale__kicker">Buone feste</p>
+        <h2 className="auguri-natale__titolo">Buon Natale dalla pallavolo umbra</h2>
+        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che ci seguono ogni settimana. Ci vediamo in palestra per un 2027 di grande volley.</p>
+        <p className="auguri-natale__firma">PallaVolleyAmo</p>
+      </div>
+    </section>
   );
 }
 
