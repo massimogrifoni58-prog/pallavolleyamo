@@ -7672,7 +7672,7 @@ function AuguriNataleHome() {
       <div className="auguri-natale__testo">
         <p className="auguri-natale__kicker">Buone feste</p>
         <h2 className="auguri-natale__titolo">Buon Natale dalla pallavolo umbra</h2>
-        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che ci seguono ogni settimana. Ci vediamo in palestra per un 2027 di grande volley.</p>
+        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che seguono PallaVolleyAmo ogni settimana. Appuntamento in palestra per un 2027 di grande volley.</p>
         <p className="auguri-natale__firma">PallaVolleyAmo</p>
       </div>
     </section>
