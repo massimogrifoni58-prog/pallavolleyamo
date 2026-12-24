@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:03:14.849013+00:00",
+  "generatedAt": "2026-12-24T01:16:54.645278+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -12349,8 +12349,12 @@
         "ora": "20:00",
         "casa": "TRESTINA VOLLEY",
         "ospite": "REVISIONANDO VITT CHIUSI",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-20",
+          "25-15"
+        ]
       },
       {
         "id": "giov-under-19-femminile-girone-a-16",
@@ -14697,8 +14701,12 @@
         "ora": "18:45",
         "casa": "PALLAVOLO CITTA' DI CASTELLO",
         "ospite": "SAN MARIANO VOLLEY",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-17",
+          "25-18",
+          "25-12"
+        ]
       },
       {
         "id": "giov-under-19-femminile-elite-9",
@@ -22057,8 +22065,12 @@
         "ora": "16:30",
         "casa": "SCHOOL VOLLEY PERUGIA",
         "ospite": "SIR GIOVANILE MERICAT PG",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "25-20",
+          "25-23",
+          "25-8"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-a-18",
@@ -22499,8 +22511,14 @@
         "ora": "16:30",
         "casa": "V. NARNI S.A.",
         "ospite": "MARCONI MONINI-TERNI VA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 2",
+        "parziali": [
+          "20-25",
+          "25-11",
+          "25-23",
+          "21-25",
+          "15-13"
+        ]
       },
       {
         "id": "giov-under-15-maschile-girone-b-19",
@@ -22904,8 +22922,13 @@
         "ora": "19:00",
         "casa": "NEW VOLLEY BORGO SANSEPOLCRO",
         "ospite": "NUOVA PALLAVOLO GUALDO",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 3",
+        "parziali": [
+          "16-25",
+          "27-25",
+          "18-25",
+          "26-28"
+        ]
       },
       {
         "id": "giov-under-15-femminile-girone-a-18",
@@ -28475,8 +28498,12 @@
         "ora": "17:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO BIANCA",
         "ospite": "TECNO.MEC. SCHOOL VOLLEY PERUGIA",
-        "risultato": null,
-        "parziali": []
+        "risultato": "3 - 0",
+        "parziali": [
+          "26-24",
+          "25-18",
+          "25-22"
+        ]
       },
       {
         "id": "giov-under-14-femminile-girone-b-6",

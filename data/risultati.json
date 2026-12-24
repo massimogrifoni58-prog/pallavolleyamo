@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:00:03.951598+00:00",
+  "generatedAt": "2026-12-24T01:18:34.334663+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -12616,8 +12616,8 @@
       "giornata": "Giornata 3",
       "home": "PALLAVOLO CITTA' DI CASTELLO",
       "away": "SAN MARIANO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131639372",
@@ -13183,8 +13183,8 @@
       "giornata": "Giornata 6",
       "home": "TRESTINA VOLLEY",
       "away": "REVISIONANDO VITT CHIUSI",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131639438",
@@ -13563,6 +13563,330 @@
       "away": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
       "score": "3-0",
       "status": "disputata"
+    },
+    {
+      "id": "131692783",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 1",
+      "home": "FOLIGNO - SPELLO",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692782",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 1",
+      "home": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692785",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 2",
+      "home": "FOLIGNO - SPELLO",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692784",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 2",
+      "home": "TRESTINA VOLLEY",
+      "away": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692787",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 3",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692786",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 3",
+      "home": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "away": "FOLIGNO - SPELLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692788",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 4",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692789",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 4",
+      "home": "TRESTINA VOLLEY",
+      "away": "FOLIGNO - SPELLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692791",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 5",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "FOLIGNO - SPELLO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692790",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 5",
+      "home": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692792",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 6",
+      "home": "FOLIGNO - SPELLO",
+      "away": "BOSICO  VOLLEY-TERNI VA RED BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692793",
+      "competition": "Under 19 Femminile GOLD",
+      "giornata": "Giornata 6",
+      "home": "TRESTINA VOLLEY",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692794",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 1",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692795",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 1",
+      "home": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "REBELS ASSISI U19",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692796",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 2",
+      "home": "REBELS ASSISI U19",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692797",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 2",
+      "home": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692799",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 3",
+      "home": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "away": "REBELS ASSISI U19",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692798",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 3",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692800",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 4",
+      "home": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692801",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 4",
+      "home": "REBELS ASSISI U19",
+      "away": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692803",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 5",
+      "home": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "away": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692802",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 5",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "REBELS ASSISI U19",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692805",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 6",
+      "home": "REBELS ASSISI U19",
+      "away": "PALLAVOLO CITTA' DI CASTELLO UJ19 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692804",
+      "competition": "Under 19 Femminile SILVER1",
+      "giornata": "Giornata 6",
+      "home": "BOSICO VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692807",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 1",
+      "home": "COLLELUNA VOLLEY SAN GEMINI",
+      "away": "ELLERA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692806",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 1",
+      "home": "PALLAVOLO GUBBIO",
+      "away": "REVISIONANDO VITT CHIUSI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692808",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 2",
+      "home": "ELLERA VOLLEY",
+      "away": "PALLAVOLO GUBBIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692809",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 2",
+      "home": "COLLELUNA VOLLEY SAN GEMINI",
+      "away": "REVISIONANDO VITT CHIUSI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692811",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 3",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "ELLERA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692810",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 3",
+      "home": "PALLAVOLO GUBBIO",
+      "away": "COLLELUNA VOLLEY SAN GEMINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692812",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 4",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "PALLAVOLO GUBBIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692813",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 4",
+      "home": "ELLERA VOLLEY",
+      "away": "COLLELUNA VOLLEY SAN GEMINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692815",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 5",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "COLLELUNA VOLLEY SAN GEMINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692814",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 5",
+      "home": "PALLAVOLO GUBBIO",
+      "away": "ELLERA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692817",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 6",
+      "home": "ELLERA VOLLEY",
+      "away": "REVISIONANDO VITT CHIUSI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131692816",
+      "competition": "Under 19 Femminile SILVER2",
+      "giornata": "Giornata 6",
+      "home": "COLLELUNA VOLLEY SAN GEMINI",
+      "away": "PALLAVOLO GUBBIO",
+      "score": "da disputare",
+      "status": "in programma"
     },
     {
       "id": "131644285",
@@ -16279,8 +16603,8 @@
       "giornata": "Giornata 6",
       "home": "SCHOOL VOLLEY PERUGIA",
       "away": "SIR GIOVANILE MERICAT PG",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131660193",
@@ -16576,8 +16900,8 @@
       "giornata": "Giornata 7",
       "home": "V. NARNI S.A.",
       "away": "MARCONI MONINI-TERNI VA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-2",
+      "status": "disputata"
     },
     {
       "id": "131660226",
@@ -16819,8 +17143,8 @@
       "giornata": "Giornata 6",
       "home": "NEW VOLLEY BORGO SANSEPOLCRO",
       "away": "NUOVA PALLAVOLO GUALDO",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-3",
+      "status": "disputata"
     },
     {
       "id": "131659116",
@@ -19159,8 +19483,8 @@
       "giornata": "Giornata 2",
       "home": "PALLAVOLO CITTA' DI CASTELLO BIANCA",
       "away": "TECNO.MEC. SCHOOL VOLLEY PERUGIA",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "3-0",
+      "status": "disputata"
     },
     {
       "id": "131661567",
