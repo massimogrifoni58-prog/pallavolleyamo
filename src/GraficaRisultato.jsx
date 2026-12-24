@@ -94,7 +94,7 @@ async function preparaGrafica(canvas, formato, opz = {}) {
       document.fonts.load('400 30px "DM Sans"'),
     ]);
   } catch (e) { /* se i caratteri non arrivano si usano quelli di sistema */ }
-  const [logo, sfondo] = await Promise.all([caricaImmagine("/logo-pva-512.png"), caricaImmagine("/palla2.jpg")]);
+  const [logo, sfondo] = await Promise.all([caricaImmagine("/logo-pva-nuovo-512.png"), caricaImmagine("/palla2.jpg")]);
 
   // Sfondo scuro con foto sfumata
   ctx.fillStyle = "#0b0b0d";
