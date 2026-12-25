@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:06:51.452318+00:00",
+  "generatedAt": "2026-12-25T11:59:12.025946+00:00",
   "soggetti": [
     {
       "id": "sir-perugia",
@@ -35,8 +35,16 @@
   "news": {
     "sir-perugia": [
       {
+        "title": "Volley, superlega. Sir Perugia, la festa è finita. Ora scatta il tour de force. Nove le partite in un mese",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a84c56149c8ad2190d7defdf73e&url=https%3a%2f%2fwww.msn.com%2fit-it%2fnotizie%2fother%2fvolley-superlega-sir-perugia-la-festa-%25C3%25A8-finita-ora-scatta-il-tour-de-force-nove-le-partite-in-un-mese%2far-AA2kfnlK&c=1754525017219423358&mkt=it-it",
+        "pubDate": "Thu, 24 Dec 2026 00:37:00 GMT",
+        "source": "msn.com",
+        "image": null,
+        "url": "https://www.msn.com/it-it/notizie/other/volley-superlega-sir-perugia-la-festa-%C3%A8-finita-ora-scatta-il-tour-de-force-nove-le-partite-in-un-mese/ar-AA2kfnlK"
+      },
+      {
         "title": "La Sir è ancora campione del mondo: Perugia sul tetto del volley per la quarta volta",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f249c04697851d87ea094c86a5&url=https%3a%2f%2fwww.quotidianodellumbria.it%2fumbria%2fla-sir-e-ancora-campione-del-mondo-perugia-sul-tetto-del-volley-per-la-quarta-volta%2f&c=13756924997833238328&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a84c56149c8ad2190d7defdf73e&url=https%3a%2f%2fwww.quotidianodellumbria.it%2fumbria%2fla-sir-e-ancora-campione-del-mondo-perugia-sul-tetto-del-volley-per-la-quarta-volta%2f&c=13756924997833238328&mkt=it-it",
         "pubDate": "Sun, 20 Dec 2026 21:46:00 GMT",
         "source": "quotidianodellumbria.it",
         "image": null,
@@ -65,20 +73,30 @@
         "source": "La Nazione",
         "image": null,
         "url": "https://www.lanazione.it/umbria/sport/sir-perugia-mondiale-per-club-n8d3vmnp"
-      },
-      {
-        "title": "Perugia spaziale: Giannelli-Reggers show. Finale dominata, quarto trionfo nel Mondiale per club! - La Gazzetta dello Sport",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGFBZy1ibC14UXlfTEc2Rll1bG00b3FURUlOV3BhSjI2NHNjNVNUYnNSZGFJQy1xM3VDRC05U2xzQnlfVUlUTDR5YmxNZEZ4cjNYU1VEYjFqQXlndC02MHdhYjBBdC02SUtOX1RiQXZTaGpnQk50aHpIVk5wajE1V2pKd080TEdrdnd2RVZ5UG5lSUXSAZgBQVVfeXFMTXpGVGsycVZkUENhQVN2Y3RjT3lMVEZlM3FfaDkzRzFxQzdtMzBPMTdPeW5DdktSaUJBUllHMjZHazk1VlIzVXhtNnZmamxsSlZqdHg5ZTZkVTl2OVR2bWtQcUo5SWJoWFF6NlRZb0tCZGN3aU5IeFU5eTJjSE54bEtEd1BvZlNYUW9xbXB5aG1kbF85U1ctNUI?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 18:50:44 GMT",
-        "source": "La Gazzetta dello Sport",
-        "image": null,
-        "url": "https://www.gazzetta.it/Volley/20-12-2026/volley-perugia-vince-il-mondiale-per-club.shtml"
       }
     ],
     "bartoccini": [
       {
+        "title": "Pallavolo A2F – Perugia-Roma, una sfida che vale doppio tra corsa al primato e Final Four di Coppa Italia",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a86ed9b4050aa34cc69b2db7d53&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f25%2fpallavolo-a2f-perugia-roma-una-sfida-che-vale-doppio-tra-corsa-al-primato-e-final-four-di-coppa-italia%2f&c=7503647231965101307&mkt=it-it",
+        "pubDate": "Fri, 25 Dec 2026 01:49:00 GMT",
+        "source": "ivolleymagazine.it",
+        "image": null,
+        "avversaria": "Ferraro Smi Roma Volley",
+        "url": "https://www.ivolleymagazine.it/2026/12/25/pallavolo-a2f-perugia-roma-una-sfida-che-vale-doppio-tra-corsa-al-primato-e-final-four-di-coppa-italia/"
+      },
+      {
+        "title": "Pallavolo A2F – Obiettivo Coppa Italia di categoria: in corsa Costa Volpino, 4a con 28 punti, Padova e Roma",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a86ed9b4050aa34cc69b2db7d53&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f25%2fpallavolo-a2f-obiettivo-coppa-italia-di-categoria-in-corsa-costa-volpino-4a-con-28-punti-padova-e-roma%2f&c=6339235685723251473&mkt=it-it",
+        "pubDate": "Fri, 25 Dec 2026 01:38:00 GMT",
+        "source": "ivolleymagazine.it",
+        "image": null,
+        "avversaria": "Ferraro Smi Roma Volley",
+        "url": "https://www.ivolleymagazine.it/2026/12/25/pallavolo-a2f-obiettivo-coppa-italia-di-categoria-in-corsa-costa-volpino-4a-con-28-punti-padova-e-roma/"
+      },
+      {
         "title": "Black Angels Perugia, Antonio Bartoccini: “Il pallino è in mano nostra”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f3abc84624bc8cd2e21ea69d5e&url=https%3a%2f%2fwww.umbriadomani.it%2fsport%2fblack-angels-perugia-antonio-bartoccini-il-pallino-e-in-mano-nostra-352709%2f&c=10962883885288747007&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8525654c23b3b48750d4dfe8e8&url=https%3a%2f%2fwww.umbriadomani.it%2fsport%2fblack-angels-perugia-antonio-bartoccini-il-pallino-e-in-mano-nostra-352709%2f&c=10962883885288747007&mkt=it-it",
         "pubDate": "Thu, 24 Dec 2026 01:44:00 GMT",
         "source": "umbriadomani.it",
         "image": null,
@@ -94,7 +112,7 @@
       },
       {
         "title": "Black Angels, Bartoccini: “Il pallino è in mano nostra”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f3abc84624bc8cd2e21ea69d5e&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2fblack-angels-bartoccini-il-pallino-e-in-mano-nostra%2f&c=6207612327358985532&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8525654c23b3b48750d4dfe8e8&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2fblack-angels-bartoccini-il-pallino-e-in-mano-nostra%2f&c=6207612327358985532&mkt=it-it",
         "pubDate": "Wed, 23 Dec 2026 09:58:00 GMT",
         "source": "umbriatv.com",
         "image": null,
@@ -102,7 +120,7 @@
       },
       {
         "title": "Black Angels in vetta, Bartoccini chiede più coraggio",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f3abc84624bc8cd2e21ea69d5e&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fblack-angels-in-vetta-bartoccini-chiede-piu-coraggio-661456%2f&c=12871053182030443468&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8525654c23b3b48750d4dfe8e8&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fblack-angels-in-vetta-bartoccini-chiede-piu-coraggio-661456%2f&c=12871053182030443468&mkt=it-it",
         "pubDate": "Wed, 23 Dec 2026 09:02:00 GMT",
         "source": "umbriajournal.com",
         "image": null,
@@ -118,38 +136,20 @@
         "url": "https://www.legavolleyfemminile.it/chiara-costagli-e-una-nuova-giocatrice-della-ferraro-smi-roma-volley/"
       },
       {
-        "title": "Pallavolo Mercato – Chiara Costagli è una nuova giocatrice della Roma Volley",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f4c3f14c5ba83cdfa9885d54b1&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f22%2fpallavolo-mercato-chiara-costagli-e-una-nuova-giocatrice-della-roma-volley%2f&c=7957560548418666317&mkt=it-it",
-        "pubDate": "Tue, 22 Dec 2026 05:42:00 GMT",
-        "source": "ivolleymagazine.it",
-        "image": null,
-        "avversaria": "Ferraro Smi Roma Volley",
-        "url": "https://www.ivolleymagazine.it/2026/12/22/pallavolo-mercato-chiara-costagli-e-una-nuova-giocatrice-della-roma-volley/"
-      },
-      {
         "title": "Black Angels rullo compressore in Sicilia (0-3) - Lega Volley Femminile",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMjdPMUViT0xuUzBPSXhhdUsxaE1yLU1rY1dVY2tLYW9LZ2hkX3Y2VjAya3Q3bWM1RHZKcGZQTFJXOGJzYVQxRVhlMGhhak81QXltS1FuZk9zczl0TmdRRDZhdzV6SEpCVHdURXllbDAyWnE1VlRreWdvaGZnMXNuQ1EySDNxVk5Q?oc=5",
         "pubDate": "Sun, 20 Dec 2026 19:38:53 GMT",
         "source": "Lega Volley Femminile",
         "image": null,
         "url": "https://www.legavolleyfemminile.it/black-angels-rullo-compressore-in-sicilia-0-3/"
-      },
-      {
-        "title": "Ferraro SMI Roma Volley - Caldaie Melgari VBC Cremonese LVF A2 Fineco - DAZN",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEpJMlJWaXFhQVZvOEhwQ3BINVQ0OThsY3JmU3Fad3lFWlB6LXdhcUItOHJWTVhNeVBkek02TlM1UW9FNlBRTTR0SlA4VmxxQ28tbnd4SEo4ZzVlcWFzMUtFci0xQ1ZyRWo5eVIydVpMd2lkeDJxRU15YTdIV1lCNDRqR1Q5WG1qcjFJ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026 18:00:00 GMT",
-        "source": "DAZN",
-        "image": null,
-        "avversaria": "Ferraro Smi Roma Volley",
-        "url": "https://www.dazn.com/it-IT/home/yeqlp0os7p9m01eanw1ou74usa/y78zbjdx0x3l7holbxo7qzcd"
       }
     ],
     "tva": [
       {
-        "title": "Pallavolo Mercato – Alessandro Finauri rinforzo in attacco del Viridex Agro Pontino - iVolley Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVlJzUXpYUVQ2dy1IZi1qcmNLNDMxTFl3cU5mRmdFaGJ0ekI1Nk5HSmstVFN5QmZQYUVPR0J1SGZaNzkyZ2dBZnNzU0VTZHVEZU11alRYYzRDSHVNM1lCWndiNndVSkVKWk4ybHBVYTNsbGw2SGdYekpJb2JfeXVzNzUtYlRDMFZDNzhWcWRaUTVyRDdfNWFJSzZuM3NkbDMzWHZwT1hLOXBwODZUakVLX3BfaWlab2h0anAtQ2JabUZfdw?oc=5",
-        "pubDate": "Thu, 24 Dec 2026 21:29:57 GMT",
-        "source": "iVolley Magazine",
+        "title": "Pallavolo Mercato – Alessandro Finauri rinforzo in attacco del Viridex Agro Pontino",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a88f3744377ac7f882a89166a83&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f24%2fpallavolo-mercato-alessandro-finauri-rinforzo-in-attacco-del-viridex-agro-pontino%2f&c=8554891438569877731&mkt=it-it",
+        "pubDate": "Thu, 24 Dec 2026 13:25:00 GMT",
+        "source": "ivolleymagazine.it",
         "image": null,
         "avversaria": "Viridex Agro Pontino",
         "url": "https://www.ivolleymagazine.it/2026/12/24/pallavolo-mercato-alessandro-finauri-rinforzo-in-attacco-del-viridex-agro-pontino/"
@@ -164,16 +164,8 @@
         "url": "https://www.latinaquotidiano.it/pallavolo-maschile-serie-a3-il-viridex-agro-pontino-chiude-il-2026-a-cisterna-contro-terni/"
       },
       {
-        "title": "Terni Volley, la Serie A e un patrimonio da salvare. Birbanti: «Aiutateci»",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5a1fb48cc90b463bb469e211a&url=https%3a%2f%2fwww.umbria24.it%2fsport24%2fterni-volley-la-serie-a-e-un-patrimonio-da-salvare-birbanti-aiutateci%2f&c=4595454361889794126&mkt=it-it",
-        "pubDate": "Thu, 24 Dec 2026 01:44:00 GMT",
-        "source": "umbria24.it",
-        "image": null,
-        "url": "https://www.umbria24.it/sport24/terni-volley-la-serie-a-e-un-patrimonio-da-salvare-birbanti-aiutateci/"
-      },
-      {
         "title": "Terni Volley Academy, Biribanti: appello per salvare Serie A",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5a1fb48cc90b463bb469e211a&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-biribanti-appello-serie-a-661373%2f&c=6527335837423103712&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a878835438eacaaba46b2e42019&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-biribanti-appello-serie-a-661373%2f&c=6527335837423103712&mkt=it-it",
         "pubDate": "Wed, 23 Dec 2026 03:53:00 GMT",
         "source": "umbriajournal.com",
         "image": null,
@@ -181,24 +173,24 @@
       },
       {
         "title": "Terni Volley Academy, Capogrossi punta al bis contro Pontino",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5a1fb48cc90b463bb469e211a&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-capogrossi-punta-al-bis-contro-pontino-661212%2f&c=9440081002200555653&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a878835438eacaaba46b2e42019&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-capogrossi-punta-al-bis-contro-pontino-661212%2f&c=9440081002200555653&mkt=it-it",
         "pubDate": "Tue, 22 Dec 2026 04:02:00 GMT",
         "source": "umbriajournal.com",
         "image": null,
         "url": "https://www.umbriajournal.com/sport/terni-volley-academy-capogrossi-punta-al-bis-contro-pontino-661212/"
       },
       {
-        "title": "Viridex Agro Pontino, Leonardo Rocca nella storia della pallavolo italiana: i 45 punti a Corigliano la terza migliore prestazione di sempre in Serie A",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5796f46e6bfc0126436e4f2c9&url=https%3a%2f%2fwww.latinaquotidiano.it%2fviridex-agro-pontino-leonardo-rocca-nella-storia-della-pallavolo-italiana-i-45-punti-a-corigliano-la-terza-migliore-prestazione-di-sempre-in-serie-a%2f&c=17021072047291524662&mkt=it-it",
-        "pubDate": "Tue, 22 Dec 2026 01:02:00 GMT",
-        "source": "latinaquotidiano.it",
+        "title": "VOLLEY | Impresa della Maricor Corigliano: rimonta da 0-2 e batte Agro Pontino al tie-break dopo 150 minuti",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a88f3744377ac7f882a89166a83&url=https%3a%2f%2fecodellojonio.it%2farticoli%2fsport%2f2026%2f12%2fvolley-impresa-della-maricor-corigliano-rimonta-da-0-2-e-batte-agro-pontino-al-tie-break-dopo-150-minuti&c=7958353393758816517&mkt=it-it",
+        "pubDate": "Sun, 20 Dec 2026 23:12:00 GMT",
+        "source": "ecodellojonio.it",
         "image": null,
         "avversaria": "Viridex Agro Pontino",
-        "url": "https://www.latinaquotidiano.it/viridex-agro-pontino-leonardo-rocca-nella-storia-della-pallavolo-italiana-i-45-punti-a-corigliano-la-terza-migliore-prestazione-di-sempre-in-serie-a/"
+        "url": "https://ecodellojonio.it/articoli/sport/2026/12/volley-impresa-della-maricor-corigliano-rimonta-da-0-2-e-batte-agro-pontino-al-tie-break-dopo-150-minuti"
       },
       {
         "title": "La Terni Volley Academy riparte e vince 3 a 2 contro Taviano – La fotogallery di Mirimao",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5a1fb48cc90b463bb469e211a&url=https%3a%2f%2fwww.umbriaon.it%2fla-terni-volley-academy-riparte-e-vince-3-a-2-contro-taviano-la-fotogallery-di-mirimao%2f&c=1935148200462763269&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a878835438eacaaba46b2e42019&url=https%3a%2f%2fwww.umbriaon.it%2fla-terni-volley-academy-riparte-e-vince-3-a-2-contro-taviano-la-fotogallery-di-mirimao%2f&c=1935148200462763269&mkt=it-it",
         "pubDate": "Sun, 13 Dec 2026 16:00:00 GMT",
         "source": "umbriaon.it",
         "image": null,
@@ -206,7 +198,7 @@
       },
       {
         "title": "Terni Volley Academy-Pag Taviano 3-2, i Dragons tornano al successo: decisivo il tie-break",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f5a1fb48cc90b463bb469e211a&url=https%3a%2f%2fwww.ternitoday.it%2fsport%2fvolley-academy-taviano-rossoverdi-vincono-terni-2026.html&c=11080671190475423765&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a878835438eacaaba46b2e42019&url=https%3a%2f%2fwww.ternitoday.it%2fsport%2fvolley-academy-taviano-rossoverdi-vincono-terni-2026.html&c=11080671190475423765&mkt=it-it",
         "pubDate": "Sun, 13 Dec 2026 12:35:00 GMT",
         "source": "ternitoday.it",
         "image": null,
@@ -232,6 +224,14 @@
         "url": "https://www.sofascore.com/it/volleyball/match/kerakoll-sassuolo-ermgroup-altotevere/XBZdsYgXi"
       },
       {
+        "title": "Gustinelli (Altotevere): “Molto bravi i ragazzi, non era facile” - Lega Volley Serie A",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTF9CSWZGdGNDRURzb2NPREVXLTVpVTJ3R1lFb0p4QWltYWpLM0Y3Zm9oOTZTYWxPVWlibFBBd0pWd3p4TUJpUnN0MEs4U1BEZjA1aDEyWTRTaEs5R0tmQnBtZGxCcHd6dmNsUzlFSlUtbndCWUdCQmk1ZTc4QUw3NjZrZ0M2TXVZYWlzZ2FiVldGci1E?oc=5",
+        "pubDate": "Mon, 21 Dec 2026 16:54:11 GMT",
+        "source": "Lega Volley Serie A",
+        "image": null,
+        "url": "https://www.legavolley.it/2026/gustinelli-altotevere-molto-bravi-i-ragazzi-non-era-facile/"
+      },
+      {
         "title": "ErmGroup Altotevere, colpo da secondo posto - Teletruria",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHRWNUFIMlplY3hfMFJycGxZaUdoTGllZzJ3WlFEMXNhQVZPQmF5ZldfX2ZHZkg0SWhCV19PT0RIeHZzcFlTRi1TUGo3UEYydHVlcjE2bE5QdWJFR3V2ZWQ0X3R4QWJyRmZjelI2YWlYOEZTSG9WWmlGLWNKZXJzNFowLVduS0VJUUdodDBhTGVVMUtF?oc=5",
         "pubDate": "Mon, 21 Dec 2026 16:01:35 GMT",
@@ -241,7 +241,7 @@
       },
       {
         "title": "Pallavolo: Altotevere seconda e qualificata in Coppa Italia, riscattoCittà di Castello",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f6ab5140a8ba72554c12d52247&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a887c7f4220970d1493f167452a&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
         "pubDate": "Mon, 21 Dec 2026 09:16:00 GMT",
         "source": "ttv.it",
         "image": null,
@@ -257,35 +257,27 @@
         "url": "https://www.sassuolooggi.it/2026/12/19/pallavolo-kerakoll-sassuolo-sconfitta-in-casa-sarroch-passa-al-palapaganelli-per-3-0/"
       },
       {
-        "title": "Volley Serie A3 – Il Gabbiano sbanca San Giustino al tie-break",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f6ab5140a8ba72554c12d52247&url=https%3a%2f%2fvocedimantova.it%2fsport%2fvolley-serie-a3-il-gabbiano-sbanca-san-giustino-al-tie-break%2f&c=11322918684843515799&mkt=it-it",
-        "pubDate": "Sun, 13 Dec 2026 16:00:00 GMT",
-        "source": "vocedimantova.it",
+        "title": "A San Giustino è scontro in vetta con Mantova - Pianeta Volley",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2x5TzdSUzl5eGhDcDhnY0hCOFlDUmpvTHp0T0xLQzY2SHkycVc3cFl4QVZxZWN6Z3JWWTdWQWpMOWlCX25YWU5WZ19JVXRyV1VDeXU1ZmVQNW83djVnd1pZYTZyWWdiNXI3U0laY0lKV1hrekstNjh0b2c5MDZ6UGpIUnRHN3Q2cEJTaQ?oc=5",
+        "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+        "source": "Pianeta Volley",
         "image": null,
-        "url": "https://vocedimantova.it/sport/volley-serie-a3-il-gabbiano-sbanca-san-giustino-al-tie-break/"
+        "url": "https://www.pianetavolley.net/2026/12/a-san-giustino-e-scontro-in-vetta-con-mantova/"
       },
       {
-        "title": "Brugherio facing Sassuolo - Lega Pallavolo Serie A",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DZkw1ZXJROG11TzBkMnd3V0s3RUVhS1htMFpaWVVKOTR3eU4xLTNGTTNCcFBYXzlQQklseXlOaGU1ZFJCSm5id21FZ192ZHBYdFZPOGx3NVhCNEV6MG94dEJPcktmUVE2WTh1MHpfUk5VbWs?oc=5",
-        "pubDate": "Sat, 12 Dec 2026 11:35:27 GMT",
+        "title": "Fatal Sassuolo: la Gabbiano Mantova cade per 3-1 - Lega Pallavolo Serie A",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQME9yMGZGY01taEQyX0d0bXpLZW1fbWdqX3ZiSEdwakFnTURDNmxZZjNQVURPUUNVZGJNVnY1ZXllUENnYXpqZllib1ZFNTBCOF9rekNqTEhUbl9KRFJiS2lPUU1NN2dfQ3ZZelROdjBFWko2Si1TMGxQcTZnWjZIdllMdm9mZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
         "source": "Lega Pallavolo Serie A",
         "image": null,
         "avversaria": "Kerakoll Sassuolo",
-        "url": "https://www.legavolley.it/2026/brugherio-facing-sassuolo/?lang=en"
-      },
-      {
-        "title": "ErmGroup Altotevere, arriva la capolista Mantova - Teletruria",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMk8yMTFXcnQydWE3V3Y1UVlsRzJVTjZJVGVTQTJtbFE2eExpVzRVb05CbllHeHJONGtaSS1sRFUwWktQd1JqU0RoaGkwRG9YQlRvT254ZFlJNk5PSHI3Q29qMF9SMUdDVEg5cjFZVnJ6bV9JMFZWVkwxc1h6SndiTUIzM0I5U291eWVJdnBUX2tNbE1xM1VsdGlLZw?oc=5",
-        "pubDate": "Fri, 11 Dec 2026 16:58:40 GMT",
-        "source": "Teletruria",
-        "image": null,
-        "url": "https://www.teletruria.it/notizie/sport/volley/ermgroup-altotevere-arriva-la-capolista-mantova/"
+        "url": "https://www.legavolley.it/2026/fatal-sassuolo-la-gabbiano-mantova-cade-per-3-1/"
       }
     ],
     "citta-castello": [
       {
         "title": "Pallavolo: Altotevere seconda e qualificata in Coppa Italia, riscattoCittà di Castello",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f8829b417888cfefa111b4129e&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8ccf6e4c29b71357c144f291cd&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
         "pubDate": "Mon, 21 Dec 2026 09:16:00 GMT",
         "source": "ttv.it",
         "image": null,
@@ -301,7 +293,7 @@
       },
       {
         "title": "Serie B, una Sir Its Umbria Academy incerottata cade 3-0 a Jesi",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f9a5d3431cb002a2660c00b89b&url=https%3a%2f%2fwww.umbria24.it%2fperugia%2fserie-b-una-sir-its-umbria-academy-incerottata-cade-3-0-a-jesi%2f&c=1436540431617359061&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8c60c344e2a7d6e4d82995c26d&url=https%3a%2f%2fwww.umbria24.it%2fperugia%2fserie-b-una-sir-its-umbria-academy-incerottata-cade-3-0-a-jesi%2f&c=1436540431617359061&mkt=it-it",
         "pubDate": "Sun, 20 Dec 2026 00:42:00 GMT",
         "source": "umbria24.it",
         "image": null,
@@ -310,27 +302,27 @@
       },
       {
         "title": "Città di Castello sfida Loreto e pensa al passato",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f8829b417888cfefa111b4129e&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2fcitta-di-castello-sfida-loreto-e-pensa-al-passato%2f&c=13744145361303954519&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8ccf6e4c29b71357c144f291cd&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2fcitta-di-castello-sfida-loreto-e-pensa-al-passato%2f&c=13744145361303954519&mkt=it-it",
         "pubDate": "Fri, 18 Dec 2026 02:00:00 GMT",
         "source": "pianetavolley.net",
         "image": null,
         "url": "https://www.pianetavolley.net/2026/12/citta-di-castello-sfida-loreto-e-pensa-al-passato/"
       },
       {
+        "title": "Occasione per L’Ariete. Sfida alla portata con Città di Castello",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8ccf6e4c29b71357c144f291cd&url=https%3a%2f%2fwww.msn.com%2fit-it%2fsport%2fgenerale%2foccasione-per-l-ariete-sfida-alla-portata-con-citt%25C3%25A0-di-castello%2far-AA2jQqq8&c=581104732216902238&mkt=it-it",
+        "pubDate": "Fri, 18 Dec 2026 00:02:00 GMT",
+        "source": "msn.com",
+        "image": null,
+        "url": "https://www.msn.com/it-it/sport/generale/occasione-per-l-ariete-sfida-alla-portata-con-citt%C3%A0-di-castello/ar-AA2jQqq8"
+      },
+      {
         "title": "Alberto Radici: «Città di Castello non si demoralizza»",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f8829b417888cfefa111b4129e&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2falberto-radici-citta-di-castello-non-si-demoralizza%2f&c=3386101801862297685&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5a8ccf6e4c29b71357c144f291cd&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2falberto-radici-citta-di-castello-non-si-demoralizza%2f&c=3386101801862297685&mkt=it-it",
         "pubDate": "Tue, 15 Dec 2026 02:00:00 GMT",
         "source": "pianetavolley.net",
         "image": null,
         "url": "https://www.pianetavolley.net/2026/12/alberto-radici-citta-di-castello-non-si-demoralizza/"
-      },
-      {
-        "title": "Pallavolo, vittorie per Trestina e Città di Castello femminile",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e07f8829b417888cfefa111b4129e&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-vittorie-per-trestina-e-citta-di-castello-femminile%2f&c=7941968278106194423&mkt=it-it",
-        "pubDate": "Sun, 13 Dec 2026 23:09:00 GMT",
-        "source": "ttv.it",
-        "image": null,
-        "url": "https://www.ttv.it/sport/pallavolo-vittorie-per-trestina-e-citta-di-castello-femminile/"
       },
       {
         "title": "Serie B, la Sir Its Umbria Academy fa festa a Civitanova: battuta 3-0 la Lube - - Umbria 24",
