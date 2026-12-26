@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:30:36.091222+00:00",
+  "generatedAt": "2026-12-26T12:15:30.328295+00:00",
   "matches": [
     {
       "id": "lva2-3202",
@@ -528,18 +528,6 @@
       "data": "16/01/2027 ore 21:00",
       "dataIso": "2027-01-16",
       "ora": "21:00"
-    },
-    {
-      "id": "fp3377",
-      "competition": "Serie A2 Femminile Girone Unico",
-      "giornata": "Giornata",
-      "home": "BARTOCCINI +ENERGIA PERUGIA",
-      "away": "TENAGLIA ABRUZZO ALTINO VOLLEY",
-      "score": "da disputare",
-      "status": "in programma",
-      "data": "20/01/2027 ore 20:30",
-      "dataIso": "2027-01-20",
-      "ora": "20:30"
     },
     {
       "id": "fp7890",
