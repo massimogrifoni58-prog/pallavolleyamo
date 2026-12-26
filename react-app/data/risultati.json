@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:29:29.094247+00:00",
+  "generatedAt": "2026-12-26T18:36:04.235009+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -16443,6 +16443,960 @@
       "away": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
       "score": "0-3",
       "status": "disputata"
+    },
+    {
+      "id": "131693139",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 1",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693140",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 1",
+      "home": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "away": "POLISPORTIVA CLT",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693142",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 2",
+      "home": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693141",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 2",
+      "home": "POLISPORTIVA CLT",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693143",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 3",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693144",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 3",
+      "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "away": "POLISPORTIVA CLT",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693145",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 4",
+      "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693146",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 4",
+      "home": "POLISPORTIVA CLT",
+      "away": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693147",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 5",
+      "home": "VIANDER ACTON BASTIA",
+      "away": "POLISPORTIVA CLT",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693148",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 5",
+      "home": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "away": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693149",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 6",
+      "home": "MENCHETTI SCHOOL VOLLEY PERUGIA",
+      "away": "VIANDER ACTON BASTIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693150",
+      "competition": "Under 17 Femminile GOLD1",
+      "giornata": "Giornata 6",
+      "home": "POLISPORTIVA CLT",
+      "away": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693152",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 1",
+      "home": "REBELS MARCONI MONINI ASSISI",
+      "away": "SIRIO PALLAVOLO ARANCIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693151",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 1",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693154",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 2",
+      "home": "REBELS MARCONI MONINI ASSISI",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693153",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 2",
+      "home": "SIRIO PALLAVOLO ARANCIO",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693156",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 3",
+      "home": "TRESTINA VOLLEY",
+      "away": "SIRIO PALLAVOLO ARANCIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693155",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 3",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "REBELS MARCONI MONINI ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693157",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 4",
+      "home": "TRESTINA VOLLEY",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693158",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 4",
+      "home": "SIRIO PALLAVOLO ARANCIO",
+      "away": "REBELS MARCONI MONINI ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693160",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 5",
+      "home": "TRESTINA VOLLEY",
+      "away": "REBELS MARCONI MONINI ASSISI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693159",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 5",
+      "home": "FOLIGNO VOLLEY ASD",
+      "away": "SIRIO PALLAVOLO ARANCIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693161",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 6",
+      "home": "REBELS MARCONI MONINI ASSISI",
+      "away": "FOLIGNO VOLLEY ASD",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693162",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 6",
+      "home": "SIRIO PALLAVOLO ARANCIO",
+      "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693164",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 1",
+      "home": "POLISP DON BOSCO GUBBIO BIANCA",
+      "away": "ASD PALLAVOLO NORCIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693163",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 1",
+      "home": "TIBER VOLLEY",
+      "away": "G.R IMPIANTI e THAI - NARNI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693166",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 2",
+      "home": "POLISP DON BOSCO GUBBIO BIANCA",
+      "away": "G.R IMPIANTI e THAI - NARNI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693165",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 2",
+      "home": "ASD PALLAVOLO NORCIA",
+      "away": "TIBER VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693168",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 3",
+      "home": "G.R IMPIANTI e THAI - NARNI",
+      "away": "ASD PALLAVOLO NORCIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693167",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 3",
+      "home": "TIBER VOLLEY",
+      "away": "POLISP DON BOSCO GUBBIO BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693169",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 4",
+      "home": "G.R IMPIANTI e THAI - NARNI",
+      "away": "TIBER VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693170",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 4",
+      "home": "ASD PALLAVOLO NORCIA",
+      "away": "POLISP DON BOSCO GUBBIO BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693172",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 5",
+      "home": "G.R IMPIANTI e THAI - NARNI",
+      "away": "POLISP DON BOSCO GUBBIO BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693171",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 5",
+      "home": "TIBER VOLLEY",
+      "away": "ASD PALLAVOLO NORCIA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693173",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 6",
+      "home": "POLISP DON BOSCO GUBBIO BIANCA",
+      "away": "TIBER VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693174",
+      "competition": "Under 17 Femminile GOLD3",
+      "giornata": "Giornata 6",
+      "home": "ASD PALLAVOLO NORCIA",
+      "away": "G.R IMPIANTI e THAI - NARNI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696055",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 1",
+      "home": "REBELS ASSISI U17",
+      "away": "NARNI SPORT ACADEMY RUBINO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696054",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 1",
+      "home": "VOLLEY PONTE FELCINO",
+      "away": "ELLERA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696057",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 2",
+      "home": "NARNI SPORT ACADEMY RUBINO",
+      "away": "PALLAVOLO GUBBIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696056",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 2",
+      "home": "ELLERA VOLLEY",
+      "away": "REBELS ASSISI U17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696058",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 3",
+      "home": "PALLAVOLO GUBBIO",
+      "away": "ELLERA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696059",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 3",
+      "home": "REBELS ASSISI U17",
+      "away": "VOLLEY PONTE FELCINO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696060",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 4",
+      "home": "ELLERA VOLLEY",
+      "away": "NARNI SPORT ACADEMY RUBINO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696061",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 4",
+      "home": "VOLLEY PONTE FELCINO",
+      "away": "PALLAVOLO GUBBIO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696063",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 5",
+      "home": "PALLAVOLO GUBBIO",
+      "away": "REBELS ASSISI U17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696062",
+      "competition": "Under 17 Femminile SILVER1",
+      "giornata": "Giornata 5",
+      "home": "NARNI SPORT ACADEMY RUBINO",
+      "away": "VOLLEY PONTE FELCINO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696064",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 1",
+      "home": "FARMACIA ANGELICI ARRONE",
+      "away": "PMU MARSCIANO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696065",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 1",
+      "home": "NARNI SPORT ACADEMY DENIM",
+      "away": "BARTOCCINI SCHOOL VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696067",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 2",
+      "home": "BARTOCCINI SCHOOL VOLLEY",
+      "away": "SCHOOL VOLLEY PERUGIA INDACO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696066",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 2",
+      "home": "PMU MARSCIANO",
+      "away": "NARNI SPORT ACADEMY DENIM",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696068",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 3",
+      "home": "SCHOOL VOLLEY PERUGIA INDACO",
+      "away": "PMU MARSCIANO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696069",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 3",
+      "home": "NARNI SPORT ACADEMY DENIM",
+      "away": "FARMACIA ANGELICI ARRONE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696070",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 4",
+      "home": "PMU MARSCIANO",
+      "away": "BARTOCCINI SCHOOL VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696071",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 4",
+      "home": "FARMACIA ANGELICI ARRONE",
+      "away": "SCHOOL VOLLEY PERUGIA INDACO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696072",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 5",
+      "home": "BARTOCCINI SCHOOL VOLLEY",
+      "away": "FARMACIA ANGELICI ARRONE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696073",
+      "competition": "Under 17 Femminile SILVER2",
+      "giornata": "Giornata 5",
+      "home": "SCHOOL VOLLEY PERUGIA INDACO",
+      "away": "NARNI SPORT ACADEMY DENIM",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696075",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 1",
+      "home": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
+      "away": "DIFDIF VOLLEY ACADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696074",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 1",
+      "home": "SIRIO PALLAVOLO ROSSA",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696077",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 2",
+      "home": "DIFDIF VOLLEY ACADEMY",
+      "away": "ORVIETO VOLLEY ACADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696076",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 2",
+      "home": "SPELLO VOLLEY",
+      "away": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696079",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 3",
+      "home": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
+      "away": "SIRIO PALLAVOLO ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696078",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 3",
+      "home": "ORVIETO VOLLEY ACADEMY",
+      "away": "SPELLO VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696081",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 4",
+      "home": "SIRIO PALLAVOLO ROSSA",
+      "away": "ORVIETO VOLLEY ACADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696080",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 4",
+      "home": "SPELLO VOLLEY",
+      "away": "DIFDIF VOLLEY ACADEMY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696083",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 5",
+      "home": "ORVIETO VOLLEY ACADEMY",
+      "away": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696082",
+      "competition": "Under 17 Femminile SILVER3",
+      "giornata": "Giornata 5",
+      "home": "DIFDIF VOLLEY ACADEMY",
+      "away": "SIRIO PALLAVOLO ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696085",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 1",
+      "home": "STRIKE TEAM MONTELUCE U17",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696084",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 1",
+      "home": "UMBRIA VOLLEY ACADEMY DERUTA 17",
+      "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696086",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 2",
+      "home": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
+      "away": "STRIKE TEAM MONTELUCE U17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696087",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 2",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "FOLIGNO VOLLEY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696088",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 3",
+      "home": "FOLIGNO VOLLEY GIALLA",
+      "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696089",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 3",
+      "home": "STRIKE TEAM MONTELUCE U17",
+      "away": "UMBRIA VOLLEY ACADEMY DERUTA 17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696090",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 4",
+      "home": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
+      "away": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696091",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 4",
+      "home": "UMBRIA VOLLEY ACADEMY DERUTA 17",
+      "away": "FOLIGNO VOLLEY GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696093",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 5",
+      "home": "FOLIGNO VOLLEY GIALLA",
+      "away": "STRIKE TEAM MONTELUCE U17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696092",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 5",
+      "home": "NEW VOLLEY BORGO SANSEPOLCRO",
+      "away": "UMBRIA VOLLEY ACADEMY DERUTA 17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696096",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 1",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "FOLIGNO VOLLEY ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696095",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 1",
+      "home": "BOSICO  VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "REVISIONANDO VITT CHIUSI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696094",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 1",
+      "home": "LYNX ACQUASPARTA VOLLEY",
+      "away": "AMERINA PALLAVOLO A S D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696097",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 2",
+      "home": "FOLIGNO VOLLEY ROSSA",
+      "away": "BOSICO  VOLLEY-TERNI VA BLU BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696099",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 2",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "LYNX ACQUASPARTA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696098",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 2",
+      "home": "AMERINA PALLAVOLO A S D",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696101",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 3",
+      "home": "BOSICO  VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696100",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 3",
+      "home": "LYNX ACQUASPARTA VOLLEY",
+      "away": "FOLIGNO VOLLEY ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696102",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 3",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "AMERINA PALLAVOLO A S D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696105",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 4",
+      "home": "UISP VOLLEY UMBERTIDE",
+      "away": "LYNX ACQUASPARTA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696104",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 4",
+      "home": "BOSICO  VOLLEY-TERNI VA BLU BARTOCCINI",
+      "away": "AMERINA PALLAVOLO A S D",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696103",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 4",
+      "home": "FOLIGNO VOLLEY ROSSA",
+      "away": "REVISIONANDO VITT CHIUSI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696106",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 5",
+      "home": "LYNX ACQUASPARTA VOLLEY",
+      "away": "BOSICO  VOLLEY-TERNI VA BLU BARTOCCINI",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696108",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 5",
+      "home": "REVISIONANDO VITT CHIUSI",
+      "away": "UISP VOLLEY UMBERTIDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696107",
+      "competition": "Under 17 Femminile SILVER5",
+      "giornata": "Giornata 5",
+      "home": "AMERINA PALLAVOLO A S D",
+      "away": "FOLIGNO VOLLEY ROSSA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696111",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 1",
+      "home": "POLIS. DON BOSCO  GUBBIO VERDE",
+      "away": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696109",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 1",
+      "home": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
+      "away": "VOLLEY 86 PETRIGNANO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696110",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 1",
+      "home": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
+      "away": "MARCONI MONINI PALLAVOLO BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696112",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 2",
+      "home": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "away": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696114",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 2",
+      "home": "MARCONI MONINI PALLAVOLO BLU",
+      "away": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696113",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 2",
+      "home": "VOLLEY 86 PETRIGNANO",
+      "away": "POLIS. DON BOSCO  GUBBIO VERDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696117",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 3",
+      "home": "MARCONI MONINI PALLAVOLO BLU",
+      "away": "VOLLEY 86 PETRIGNANO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696115",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 3",
+      "home": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
+      "away": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696116",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 3",
+      "home": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
+      "away": "POLIS. DON BOSCO  GUBBIO VERDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696118",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 4",
+      "home": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "away": "MARCONI MONINI PALLAVOLO BLU",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696120",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 4",
+      "home": "POLIS. DON BOSCO  GUBBIO VERDE",
+      "away": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696119",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 4",
+      "home": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
+      "away": "VOLLEY 86 PETRIGNANO",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696123",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 5",
+      "home": "MARCONI MONINI PALLAVOLO BLU",
+      "away": "POLIS. DON BOSCO  GUBBIO VERDE",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696122",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 5",
+      "home": "VOLLEY 86 PETRIGNANO",
+      "away": "PALLAVOLO CITTA' DI CASTELLO U17 BIANCA",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696121",
+      "competition": "Under 17 Femminile SILVER6",
+      "giornata": "Giornata 5",
+      "home": "ASD VOLLEY CASTIGLIONE DEL LAGO U17 GIALLA",
+      "away": "ASD PGS BOSICO VOLLEY RED BARTOCCINI GIOIELLERIE",
+      "score": "da disputare",
+      "status": "in programma"
     },
     {
       "id": "131660176",
