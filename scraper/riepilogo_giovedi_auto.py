@@ -116,7 +116,7 @@ mercoledi = (lunedi + dt.timedelta(days=2)).isoformat()
 fatti = []
 for cid, lst in rc["partite"].items():
     camp = nomi.get(cid, cid)
-    if "Under 13" in camp or "Under 12" in camp: continue
+    if "Under 13" in camp or "Under 12" in camp or camp.startswith("Torneo"): continue
     gare = [m for m in lst if m.get("data") in SETT and punti(m.get("risultato"))]
     if not gare: continue
     prima, dopo = classifica(lst, ieri), classifica(lst, mercoledi)

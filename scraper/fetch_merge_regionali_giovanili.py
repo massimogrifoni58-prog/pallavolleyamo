@@ -8,14 +8,21 @@ Se il sito FIPAV non risponde o i dati sono incompleti, usa come riserva
 il backup data/giovanili_backup.json. Il backup viene aggiornato a ogni
 esecuzione.
 
+I campionati nuovi (seconde fasi Gold e Silver, tornei, finali, Under 12 e 13)
+entrano da soli: l'elenco viene letto ogni volta dal portale FIPAV. La lista
+GIOVANILI qui sotto resta come riserva se l'elenco non e' raggiungibile.
+
 Uso:
     python fetch_merge_regionali_giovanili.py
 """
 
 import json
+import re
+import time
 from pathlib import Path
 
 from fetch_calendario_fipav import fetch_campionato
+from fetch_risultati import get_indice_campionati
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 REGIONALI_PATH = BASE_DIR / "react-app" / "data" / "calendario_regionali.json"
@@ -26,14 +33,14 @@ URL_FIPAV = (
     "?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId={cid}&SId=&PId=7323&btFiltro=CERCA"
 )
 
-CATEGORIE_GIOVANILI = [
-    "Under 17",
-    "Under 19",
-    "1 Divisione Femminile",
-    "2 Divisione Femminile",
-    "Under 15",
-    "Under 14",
-]
+# Quali campionati dell'elenco FIPAV entrano nel calendario (oltre a Serie C e D)
+DA_SEGUIRE = re.compile(r"\bunder \d+|\b(1|2|prima|seconda) divisione", re.I)
+
+# Nelle fasi finali il portale scrive "Vincente Gara N. 6001" o "1^ posizione - ..."
+# finche' non si conosce la squadra: quelle partite entrano quando c'e' il nome vero.
+SQUADRA_DA_DEFINIRE = re.compile(r"\b(vincente|perdente) gara\b|\d+\^ posizione", re.I)
+
+PAUSA = 0.5
 
 # (id nel sito, nome, numero campionato FIPAV)
 GIOVANILI = [
@@ -76,6 +83,27 @@ GIOVANILI = [
 ]
 
 
+def id_campionato(nome):
+    """'Under 17 Femminile GOLD1' -> 'giov-under-17-femminile-gold1'"""
+    return "giov-" + re.sub(r"[^a-z0-9]+", "-", nome.lower()).strip("-")
+
+
+def elenco_campionati():
+    """Lista fissa piu' tutti i campionati nuovi trovati nell'elenco FIPAV."""
+    elenco = list(GIOVANILI)
+    numeri = {cid for _, _, cid in GIOVANILI}
+    try:
+        indice = get_indice_campionati()
+    except (Exception, SystemExit) as e:  # get_indice_campionati esce se il sito non risponde
+        print(f"ATTENZIONE: elenco FIPAV non disponibile ({e}), uso la lista fissa")
+        return elenco
+    for cid, nome in indice:
+        if int(cid) not in numeri and DA_SEGUIRE.search(nome):
+            elenco.append((id_campionato(nome), nome, int(cid)))
+            numeri.add(int(cid))
+    return elenco
+
+
 def carica_json(path):
     if path.exists():
         with open(path, "r", encoding="utf-8") as f:
@@ -106,19 +134,29 @@ def main():
     # 2) Aggiorna dal portale FIPAV
     aggiornati = 0
     da_riserva = 0
-    for gid, nome, cid in GIOVANILI:
+    for gid, nome, cid in elenco_campionati():
+        time.sleep(PAUSA)
         url = URL_FIPAV.format(cid=cid)
         print(f"Scarico {nome}...", end=" ", flush=True)
         fresche = fetch_campionato({"id": gid, "nome": nome, "url": url})
+        if not fresche:  # collegamento caduto: si riprova una volta
+            time.sleep(5)
+            fresche = fetch_campionato({"id": gid, "nome": nome, "url": url})
+        fresche = [p for p in fresche if not SQUADRA_DA_DEFINIRE.search(p["casa"] + " | " + p["ospite"])]
         vecchie = partite.get(gid, [])
         if fresche and len(fresche) >= 0.8 * len(vecchie):
             partite[gid] = fresche
             giocate = sum(1 for p in fresche if p.get("risultato"))
             print(f"OK ({len(fresche)} partite, {giocate} con risultato)")
             aggiornati += 1
+        elif not fresche and not vecchie:
+            print("nessuna partita con squadre gia' definite")
         else:
             print(f"ATTENZIONE: dati FIPAV incompleti ({len(fresche)} contro {len(vecchie)}), uso il backup")
             da_riserva += 1
+        if not partite.get(gid):
+            partite.pop(gid, None)
+            continue  # nessuna partita con squadre note: per ora non si mostra
         if gid not in id_esistenti:
             campionati.append({"id": gid, "nome": nome, "url": url})
             id_esistenti.add(gid)
@@ -127,7 +165,7 @@ def main():
 
     # 3) Salva il backup aggiornato
     giovanili_da_salvare = {
-        "campionati": [c for c in campionati if any(cat in c["nome"] for cat in CATEGORIE_GIOVANILI)],
+        "campionati": [c for c in campionati if c["id"].startswith("giov-")],
         "partite": {k: v for k, v in partite.items() if k.startswith("giov-")},
     }
     GIOVANILI_BACKUP_PATH.parent.mkdir(parents=True, exist_ok=True)

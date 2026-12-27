@@ -10,7 +10,7 @@ export function leggiSetPartita(score) {
   if (parts.length !== 2) return null;
   const c = parseInt(parts[0], 10);
   const o = parseInt(parts[1], 10);
-  if (isNaN(c) || isNaN(o) || c === o) return null;
+  if (isNaN(c) || isNaN(o) || (c === 0 && o === 0)) return null;
   return [c, o];
 }
 
@@ -19,10 +19,28 @@ export function numGiornata(m) {
   return isNaN(n) ? null : n;
 }
 
-// Punti FIPAV: 3-0 / 3-1 = 3 punti, 3-2 = 2 punti alla vincente e 1 alla perdente
-export function puntiPartita(vinti, persi) {
-  if (vinti > persi) return persi <= 1 ? 3 : 2;
-  return vinti === 2 ? 1 : 0;
+// Under 12 e Under 13: si giocano tutti i set e ogni set vinto vale un punto (come sul portale FIPAV)
+export const puntiASet = (camp) => /under\s?1[23]\b/i.test(camp || "");
+
+// Punti FIPAV: vittoria 3 punti, ma al set decisivo (3-2, o 2-1) 2 alla vincente e 1 alla perdente
+export function puntiPartita(vinti, persi, camp) {
+  if (puntiASet(camp)) return vinti;
+  if (vinti === persi) return 1;
+  const decisivo = Math.abs(vinti - persi) === 1;
+  if (vinti > persi) return decisivo ? 2 : 3;
+  return decisivo ? 1 : 0;
+}
+
+// Esito di una partita: V vinta, P persa, N pari (possibile solo in Under 12 e 13)
+export const esitoDi = (vinti, persi) => (vinti > persi ? "V" : vinti < persi ? "P" : "N");
+export const classeEsito = (vinti, persi) => "is-" + esitoDi(vinti, persi).toLowerCase();
+export const parolaEsito = (vinti, persi) => ({ V: "Vinta", P: "Persa", N: "Pari" })[esitoDi(vinti, persi)];
+
+// Risultati possibili in un campionato, dal migliore al peggiore
+export function esitiPossibili(camp) {
+  if (/4x4/i.test(camp || "")) return [[2, 0], [1, 1], [0, 2]];
+  if (puntiASet(camp)) return [[3, 0], [2, 1], [1, 2], [0, 3]];
+  return [[3, 0], [3, 1], [3, 2], [2, 3], [1, 3], [0, 3]];
 }
 
 function ordinaPartite(lista) {
@@ -37,6 +55,7 @@ export function calcola(partite, vista = "totale") {
   const sq = {};
   const nuova = (nome) => ({ nome, g: 0, v: 0, p: 0, sv: 0, sp: 0, pts: 0, partite: [] });
   ordinaPartite(partite).forEach((m) => {
+    if (m.fuoriClassifica) return; // squadra "F.C." sul portale FIPAV
     const set = leggiSetPartita(m.score);
     if (!set) return;
     const [c, o] = set;
@@ -49,11 +68,11 @@ export function calcola(partite, vista = "totale") {
     lati.forEach(({ s, vinti, persi, avv, casa }) => {
       if (vista === "casa" && !casa) return;
       if (vista === "trasferta" && casa) return;
-      const pti = puntiPartita(vinti, persi);
+      const pti = puntiPartita(vinti, persi, m.competition);
       s.g++;
       s.sv += vinti; s.sp += persi;
       s.pts += pti;
-      if (vinti > persi) s.v++; else s.p++;
+      if (vinti > persi) s.v++; else if (vinti < persi) s.p++;
       s.partite.push({ avv, casa, vinti, persi, pti, giornata: numGiornata(m), data: m.data || "" });
     });
   });
@@ -186,7 +205,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                       <span className="ci-nome">{nomeSq(s.nome)}</span>
                       <span className="ci-forma ci-forma--mob" aria-hidden="true">
                         {ultime.map((p, i) => (
-                          <span key={i} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}>{p.vinti > p.persi ? "V" : "P"}</span>
+                          <span key={i} className={"ci-pallino " + classeEsito(p.vinti, p.persi)}>{esitoDi(p.vinti, p.persi)}</span>
                         ))}
                       </span>
                     </td>
@@ -203,9 +222,9 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                     <td className="ci-nomob">
                       <span className="ci-forma">
                         {ultime.map((p, i) => (
-                          <span key={i} className={"ci-pallino " + (p.vinti > p.persi ? "is-v" : "is-p")}
-                            title={`${p.vinti > p.persi ? "Vinta" : "Persa"} ${p.vinti}-${p.persi} ${p.casa ? "contro" : "a casa di"} ${nomeSq(p.avv)}`}>
-                            {p.vinti > p.persi ? "V" : "P"}
+                          <span key={i} className={"ci-pallino " + classeEsito(p.vinti, p.persi)}
+                            title={`${parolaEsito(p.vinti, p.persi)} ${p.vinti}-${p.persi} ${p.casa ? "contro" : "a casa di"} ${nomeSq(p.avv)}`}>
+                            {esitoDi(p.vinti, p.persi)}
                           </span>
                         ))}
                       </span>
@@ -214,7 +233,7 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
                   {isOpen && (
                     <tr className="ci-dettaglio">
                       <td colSpan={COLONNE.length + 3}>
-                        <Dettaglio s={s} nomeSq={nomeSq} onApriSquadra={onApriSquadra} vista={vista} />
+                        <Dettaglio s={s} camp={(partite[0] || {}).competition} nomeSq={nomeSq} onApriSquadra={onApriSquadra} vista={vista} />
                       </td>
                     </tr>
                   )}
@@ -229,12 +248,9 @@ export default function ClassificaInterattiva({ partite, nomeSq = (n) => n, onAp
   );
 }
 
-function Dettaglio({ s, nomeSq, onApriSquadra, vista }) {
+function Dettaglio({ s, camp, nomeSq, onApriSquadra, vista }) {
   const conta = (v, p) => s.partite.filter((x) => x.vinti === v && x.persi === p).length;
-  const esiti = [
-    ["3-0", conta(3, 0), "is-v"], ["3-1", conta(3, 1), "is-v"], ["3-2", conta(3, 2), "is-v"],
-    ["2-3", conta(2, 3), "is-p"], ["1-3", conta(1, 3), "is-p"], ["0-3", conta(0, 3), "is-p"],
-  ];
+  const esiti = esitiPossibili(camp).map(([v, p]) => [`${v}-${p}`, conta(v, p), classeEsito(v, p)]);
   const media = s.g ? (s.pts / s.g).toFixed(2).replace(".", ",") : "0";
   return (
     <div className="ci-det">
@@ -249,7 +265,7 @@ function Dettaglio({ s, nomeSq, onApriSquadra, vista }) {
       </div>
       <ul className="ci-det__lista">
         {[...s.partite].reverse().map((p, i) => (
-          <li key={i} className={p.vinti > p.persi ? "is-v" : "is-p"}>
+          <li key={i} className={classeEsito(p.vinti, p.persi)}>
             <span className="ci-det__g">{p.giornata ? `G${p.giornata}` : ""}{fmtData(p.data) ? ` · ${fmtData(p.data)}` : ""}</span>
             <span className="ci-det__avv">{p.casa ? "vs " : "@ "}{nomeSq(p.avv)}</span>
             <span className="ci-det__ris">{p.vinti}-{p.persi}</span>
