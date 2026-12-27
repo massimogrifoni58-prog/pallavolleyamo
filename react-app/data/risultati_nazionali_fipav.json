@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:41:24.895073+00:00",
+  "generatedAt": "2026-12-27T23:27:48.785961+00:00",
   "matches": [
     {
       "id": "lva2-3202",
@@ -386,6 +386,18 @@
       "ora": "18:30"
     },
     {
+      "id": "lva2-3317",
+      "competition": "Serie A2 Femminile Girone Unico",
+      "giornata": "Giornata",
+      "home": "CALDAIE MELGARI VBC CREMONESE",
+      "away": "BARTOCCINI +ENERGIA PERUGIA",
+      "data": "12/12/2026 ore 20:30",
+      "dataIso": "2026-12-12",
+      "ora": "20:30",
+      "score": "2-3",
+      "status": "disputata"
+    },
+    {
       "id": "fp11061",
       "competition": "Serie B2 Girone F",
       "giornata": "Giornata",
@@ -415,8 +427,8 @@
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "AKADEMIA SANT'ANNA MESSINA",
-      "score": "da disputare",
-      "status": "in programma",
+      "score": "3-0",
+      "status": "disputata",
       "data": "16/12/2026 ore 20:30",
       "dataIso": "2026-12-16",
       "ora": "20:30"
@@ -434,13 +446,25 @@
       "ora": "18:30"
     },
     {
+      "id": "lva2-3327",
+      "competition": "Serie A2 Femminile Girone Unico",
+      "giornata": "Giornata",
+      "home": "SIGEL SEAP MARSALA VOLLEY",
+      "away": "BARTOCCINI +ENERGIA PERUGIA",
+      "data": "20/12/2026 ore 17:00",
+      "dataIso": "2026-12-20",
+      "ora": "17:00",
+      "score": "0-3",
+      "status": "disputata"
+    },
+    {
       "id": "fp3341",
       "competition": "Serie A2 Femminile Girone Unico",
       "giornata": "Giornata",
       "home": "BARTOCCINI +ENERGIA PERUGIA",
       "away": "FERRARO SMI ROMA VOLLEY",
-      "score": "da disputare",
-      "status": "in programma",
+      "score": "3-0",
+      "status": "disputata",
       "data": "27/12/2026 ore 17:00",
       "dataIso": "2026-12-27",
       "ora": "17:00"
