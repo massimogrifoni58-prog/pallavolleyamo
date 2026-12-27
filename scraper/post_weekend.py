@@ -44,6 +44,8 @@ def raccogli(da, a):
     out = []
     for lista in carica("calendario_regionali.json").get("partite", {}).values():
         for p in lista:
+            if re.search(r"^torneo|under 1[23]\b", p.get("campionato") or "", re.I):
+                continue  # nel post non entrano i tornei e i piu' piccoli
             if not (da_s <= (p.get("data") or "") <= a_s):
                 continue
             ris = p.get("risultato") or punti.get(norm(p["campionato"]) + "|" + norm(p["casa"]) + "|" + norm(p["ospite"]))

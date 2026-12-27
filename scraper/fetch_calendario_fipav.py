@@ -71,6 +71,13 @@ def fetch_campionato(campionato):
     soup = BeautifulSoup(html, "html.parser")
     partite = []
 
+    # Squadre fuori classifica ("F.C." nella classifica FIPAV): le loro partite non danno punti
+    fuori_classifica = set()
+    for row in soup.find_all("tr"):
+        celle = [c.get_text(strip=True) for c in row.find_all("td")]
+        if len(celle) >= 2 and celle[0].upper() == "F.C.":
+            fuori_classifica.add(celle[1])
+
     rows = soup.find_all("tr")
     for row in rows:
         cells = row.find_all("td")
@@ -121,6 +128,8 @@ def fetch_campionato(campionato):
             "risultato": risultato if risultato and risultato != "-" else None,
             "parziali": parziali,
         })
+        if casa in fuori_classifica or ospite in fuori_classifica:
+            partite[-1]["fuoriClassifica"] = True
 
     return partite
 

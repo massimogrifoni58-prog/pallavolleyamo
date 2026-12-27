@@ -27,7 +27,7 @@ for (const [campId, lista] of Object.entries(campionati.partite || {})) {
   for (const p of lista) {
     if (!p.data) continue;
     const ris = p.risultato || punteggi[norm(p.campionato) + "|" + norm(p.casa) + "|" + norm(p.ospite)] || null;
-    partite.push({ id: p.id, campId, camp: p.campionato, giornata: p.giornata, data: p.data, ora: (p.ora || "").slice(0, 5).replace("00:00", ""), casa: p.casa, ospite: p.ospite, ris });
+    partite.push({ id: p.id, campId, camp: p.campionato, giornata: p.giornata, data: p.data, ora: (p.ora || "").slice(0, 5).replace("00:00", ""), casa: p.casa, ospite: p.ospite, ris, fuoriClassifica: p.fuoriClassifica });
   }
 }
 for (const f of ["risultati_nazionali.json", "risultati_nazionali_fipav.json"]) {
@@ -95,7 +95,7 @@ function tabella(righe, evidenzia) {
 const slugSquadra = {};
 {
   const usatiTmp = new Set();
-  for (const p of partite) for (const n of [p.casa, p.ospite]) {
+  for (const p of partite) if (!/^torneo/i.test(p.camp || "")) for (const n of [p.casa, p.ospite]) {
     if (!n || slugSquadra[norm(n)]) continue;
     const sl = slug(n);
     if (!sl || usatiTmp.has(sl)) continue;
@@ -114,7 +114,8 @@ for (const d of ["public/squadra", "public/campionato"]) fs.rmSync(d, { recursiv
 
 // ---- pagine squadra ----
 const squadre = {};
-for (const p of partite) for (const n of [p.casa, p.ospite]) if (n) (squadre[norm(n)] ||= { nome: n, partite: [] }).partite.push(p);
+// niente pagine squadra per i tornei: ci giocano anche societa' di altre regioni
+for (const p of partite) if (!/^torneo/i.test(p.camp || "")) for (const n of [p.casa, p.ospite]) if (n) (squadre[norm(n)] ||= { nome: n, partite: [] }).partite.push(p);
 let nSq = 0;
 const usati = new Set();
 for (const s of Object.values(squadre)) {

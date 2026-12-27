@@ -5212,6 +5212,7 @@ body.light-mode .bm-card__blocco strong { color: #8a6508; }
 .ci-pallino { width: 1.15rem; height: 1.15rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 0.58rem; font-weight: 800; color: #fff; }
 .ci-pallino.is-v { background: #2e7d32; }
 .ci-pallino.is-p { background: #c62828; }
+.ci-pallino.is-n, .ms-pallino.is-n, .ms-esiti__col.is-n .ms-esiti__bar { background: #757575; }
 .ci-dettaglio td { padding: 0 !important; background: rgba(0,0,0,0.25) !important; text-align: left !important; }
 .ci-det { padding: 0.9rem 1rem 1rem; animation: ciApri .25s ease; }
 @keyframes ciApri { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }

@@ -17,17 +17,19 @@ export function leggiSet(ris) {
 }
 
 // Classifica FIPAV: 3-0 e 3-1 = 3 punti; 3-2 = 2 punti al vincitore e 1 allo sconfitto
+// Under 12 e 13: un punto per ogni set vinto
 function classificaFinoA(partiteCamp, dataLimite) {
   const t = {};
   partiteCamp.forEach((m) => {
-    if (!m.data || m.data > dataLimite) return;
-    const s = leggiSet(m.ris);
+    if (!m.data || m.data > dataLimite || m.fuoriClassifica) return;
+    const s = leggiSet(m.ris) || (/^\s*1\s*-\s*1\s*$/.test(m.ris || "") ? { a: 1, b: 1 } : null); // 1-1: pari, solo Under 13 4x4
     if (!s) return;
     [m.casa, m.ospite].forEach((n) => { t[norm(n)] ||= { nome: n, g: 0, v: 0, sv: 0, sp: 0, pts: 0 }; });
     const c = t[norm(m.casa)], o = t[norm(m.ospite)];
     c.g++; o.g++;
     c.sv += s.a; c.sp += s.b; o.sv += s.b; o.sp += s.a;
-    if (s.a > s.b) { c.v++; if (s.b <= 1) c.pts += 3; else { c.pts += 2; o.pts += 1; } }
+    if (/under 1[23]\b/i.test(m.camp || "")) { c.pts += s.a; o.pts += s.b; if (s.a > s.b) c.v++; else if (s.a < s.b) o.v++; }
+    else if (s.a > s.b) { c.v++; if (s.b <= 1) c.pts += 3; else { c.pts += 2; o.pts += 1; } }
     else { o.v++; if (s.a <= 1) o.pts += 3; else { o.pts += 2; c.pts += 1; } }
   });
   return Object.values(t).sort((x, y) =>
@@ -60,7 +62,7 @@ export function cronaca(p, tutte) {
   } else if (setP === 1) {
     frase = [
       `${V} ha la meglio su ${P} per ${setV}-${setP}.`,
-      `${V} vince ${setV}-${setP} contro ${P} in quattro set.`,
+      `${V} vince ${setV}-${setP} contro ${P}${setV === 3 ? " in quattro set" : ""}.`,
       `Successo per ${V}, che supera ${P} per ${setV}-${setP}.`,
     ][k];
   } else {

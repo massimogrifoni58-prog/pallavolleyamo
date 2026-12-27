@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from "react";
-import ClassificaInterattiva, { calcola, numGiornata, leggiSetPartita, puntiPartita } from "./ClassificaInterattiva.jsx";
+import ClassificaInterattiva, { calcola, numGiornata, leggiSetPartita, puntiPartita, esitoDi, classeEsito, parolaEsito, esitiPossibili } from "./ClassificaInterattiva.jsx";
 
 // Cruscotto interattivo per la pagina "La mia squadra".
 // mie:   partite della squadra scelta (formato tuttePartiteSquadre: camp, giornata, data, ora, casa, ospite, ris, luogo)
@@ -28,7 +28,7 @@ function quando(p) {
   if (g > 1 && g < 7) return `tra ${g} giorni`;
   return new Date(p.data + "T00:00:00").toLocaleDateString("it-IT", { day: "numeric", month: "short" });
 }
-const aCalc = (p) => ({ home: p.casa, away: p.ospite, score: p.ris, giornata: p.giornata, data: p.data });
+const aCalc = (p) => ({ fuoriClassifica: p.fuoriClassifica, competition: p.camp, home: p.casa, away: p.ospite, score: p.ris, giornata: p.giornata, data: p.data });
 
 export default function MiaSquadraInterattiva({ nome, mie, tutte, squadraMia, inCorso, onIcs }) {
   const mio = (n) => squadraMia(n, nome);
@@ -96,7 +96,7 @@ function Cruscotto({ c }) {
     }
   }
   const conta = (v, p) => r.partite.filter((x) => x.vinti === v && x.persi === p).length;
-  const esiti = [["3-0", 3, 0], ["3-1", 3, 1], ["3-2", 3, 2], ["2-3", 2, 3], ["1-3", 1, 3], ["0-3", 0, 3]];
+  const esiti = esitiPossibili(c.camp).map(([v, p]) => [`${v}-${p}`, v, p]);
   const maxEsito = Math.max(1, ...esiti.map(([, v, p]) => conta(v, p)));
   const qs = r.sp ? (r.sv / r.sp).toFixed(2).replace(".", ",") : (r.sv ? "max" : "0");
 
@@ -124,9 +124,9 @@ function Cruscotto({ c }) {
           <div className="ms-etic">Ultime partite</div>
           <div className="ms-forma">
             {r.partite.slice(-5).map((x, i) => (
-              <span key={i} className={"ms-pallino " + (x.vinti > x.persi ? "is-v" : "is-p")}
+              <span key={i} className={"ms-pallino " + classeEsito(x.vinti, x.persi)}
                 title={`${x.vinti}-${x.persi} ${x.casa ? "contro" : "a casa di"} ${bello(x.avv)}`}>
-                {x.vinti > x.persi ? "V" : "P"}
+                {esitoDi(x.vinti, x.persi)}
               </span>
             ))}
           </div>
@@ -137,7 +137,7 @@ function Cruscotto({ c }) {
             {esiti.map(([l, v, p]) => {
               const k = conta(v, p);
               return (
-                <div key={l} className={"ms-esiti__col " + (v > p ? "is-v" : "is-p")} title={`${k} partite finite ${l}`}>
+                <div key={l} className={"ms-esiti__col " + classeEsito(v, p)} title={`${k} partite finite ${l}`}>
                   <span className="ms-esiti__n">{k || ""}</span>
                   <span className="ms-esiti__bar" style={{ height: (k / maxEsito) * 100 + "%" }} />
                   <span className="ms-esiti__l">{l}</span>
@@ -177,7 +177,7 @@ function Andamento({ c }) {
         const [sc, so] = leggiSetPartita(partita.ris);
         const casa = partita.casa === nomeMio;
         const vinti = casa ? sc : so, persi = casa ? so : sc;
-        info = { avv: casa ? partita.ospite : partita.casa, casa, vinti, persi, pti: puntiPartita(vinti, persi) };
+        info = { avv: casa ? partita.ospite : partita.casa, casa, vinti, persi, pti: puntiPartita(vinti, persi, c.camp) };
       }
       out.push({ g, pos: r.pos, pts: r.pts, tot: cl.length, info });
     });
@@ -208,7 +208,7 @@ function Andamento({ c }) {
           <g key={p.g} onClick={() => setSel(i)} className="ms-grafico__punto">
             <circle cx={x(i)} cy={y(p.pos)} r="14" fill="transparent" />
             <circle cx={x(i)} cy={y(p.pos)} r={p === attivo ? 6 : 4}
-              className={p.info ? (p.info.vinti > p.info.persi ? "is-v" : "is-p") : ""} />
+              className={p.info ? classeEsito(p.info.vinti, p.info.persi) : ""} />
             <text x={x(i)} y={H - 2} className="ms-grafico__asse" textAnchor="middle">G{p.g}</text>
           </g>
         ))}
@@ -216,7 +216,7 @@ function Andamento({ c }) {
       <div className="ms-grafico__info">
         <strong>Giornata {attivo.g}</strong> · {attivo.pos}° posto · {attivo.pts} punti
         {attivo.info && (
-          <span className={attivo.info.vinti > attivo.info.persi ? "is-v" : "is-p"}>
+          <span className={classeEsito(attivo.info.vinti, attivo.info.persi)}>
             {" "}— {attivo.info.casa ? "vs" : "@"} {bello(attivo.info.avv)} {attivo.info.vinti}-{attivo.info.persi} (+{attivo.info.pti})
           </span>
         )}
@@ -320,12 +320,12 @@ function Calendario({ mie, mio, campionati, inCorso, onIcs, nome }) {
           const set = p.ris ? leggiSetPartita(p.ris) : null;
           const vinti = set ? (casa ? set[0] : set[1]) : null;
           const persi = set ? (casa ? set[1] : set[0]) : null;
-          const esito = set ? (vinti > persi ? "V" : "P") : null;
+          const esito = set ? esitoDi(vinti, persi) : null;
           const live = !p.ris && inCorso(p);
           const isOpen = aperta === p.id;
           const d = new Date(p.data + "T00:00:00");
           return (
-            <div key={p.id} className={"ms-partita" + (isOpen ? " is-open" : "") + (esito === "V" ? " is-v" : esito === "P" ? " is-p" : "")}>
+            <div key={p.id} className={"ms-partita" + (isOpen ? " is-open" : "") + (esito ? " " + classeEsito(vinti, persi) : "")}>
               <button type="button" className="ms-partita__testa" onClick={() => setAperta(isOpen ? null : p.id)} aria-expanded={isOpen}>
                 <span className="ms-partita__data">
                   <b>{d.getDate()}</b>
@@ -343,7 +343,7 @@ function Calendario({ mie, mio, campionati, inCorso, onIcs, nome }) {
                 </span>
                 <span className="ms-partita__esito">
                   {set ? (
-                    <span className={"ms-ris " + (esito === "V" ? "is-v" : "is-p")}>{vinti}-{persi}</span>
+                    <span className={"ms-ris " + classeEsito(vinti, persi)}>{vinti}-{persi}</span>
                   ) : live ? (
                     <span className="ms-live">in corso</span>
                   ) : (
@@ -380,7 +380,7 @@ function SchedaPartita({ p, casa, avv, vinti, persi, posAvv, ordinate, onIcs, no
       <span>
         {altraIsAndata ? "Andata" : "Ritorno"} {new Date(altra.data + "T00:00:00").toLocaleDateString("it-IT", { day: "numeric", month: "short" })}
         {" "}({cAltra ? "in casa" : "in trasferta"}):{" "}
-        {s ? <b className={v > pr ? "is-v" : "is-p"}>{v > pr ? "vinta" : "persa"} {v}-{pr}</b> : "da giocare"}
+        {s ? <b className={classeEsito(v, pr)}>{parolaEsito(v, pr).toLowerCase()} {v}-{pr}</b> : "da giocare"}
       </span>
     );
   }
@@ -404,7 +404,7 @@ function SchedaPartita({ p, casa, avv, vinti, persi, posAvv, ordinate, onIcs, no
       {vinti !== null && (
         <div className="ms-scheda__riga">
           <span className="ms-etic">Risultato</span>
-          <span><b className={vinti > persi ? "is-v" : "is-p"}>{vinti > persi ? "Vinta" : "Persa"} {vinti}-{persi}</b> · +{puntiPartita(vinti, persi)} {puntiPartita(vinti, persi) === 1 ? "punto" : "punti"} in classifica</span>
+          <span><b className={classeEsito(vinti, persi)}>{parolaEsito(vinti, persi)} {vinti}-{persi}</b> · +{puntiPartita(vinti, persi, p.camp)} {puntiPartita(vinti, persi, p.camp) === 1 ? "punto" : "punti"} in classifica</span>
         </div>
       )}
       {posAvv && (
@@ -414,7 +414,7 @@ function SchedaPartita({ p, casa, avv, vinti, persi, posAvv, ordinate, onIcs, no
             {posAvv.pos}° in classifica, {posAvv.pts} punti
             <span className="ms-forma ms-forma--mini">
               {posAvv.partite.slice(-5).map((x, i) => (
-                <span key={i} className={"ms-pallino " + (x.vinti > x.persi ? "is-v" : "is-p")}>{x.vinti > x.persi ? "V" : "P"}</span>
+                <span key={i} className={"ms-pallino " + classeEsito(x.vinti, x.persi)}>{esitoDi(x.vinti, x.persi)}</span>
               ))}
             </span>
           </span>

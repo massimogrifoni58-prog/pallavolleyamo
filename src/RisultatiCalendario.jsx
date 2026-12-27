@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import ClassificaInterattiva, { calcola, numGiornata, leggiSetPartita, puntiPartita } from "./ClassificaInterattiva.jsx";
+import ClassificaInterattiva, { calcola, numGiornata, leggiSetPartita, puntiPartita, esitoDi, classeEsito } from "./ClassificaInterattiva.jsx";
 
 // Risultati e calendario interattivi di un campionato.
 // partite: [{ id, data, ora, casa, ospite, risultato, giornata, impianto?, categoria? }]
@@ -16,7 +16,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const isoDi = (d) => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
 const oggiISO = () => isoDi(new Date());
 const setDi = (p) => leggiSetPartita(p.risultato);
-const aCalc = (p) => ({ home: p.casa, away: p.ospite, score: p.risultato, giornata: p.giornata, data: p.data });
+const aCalc = (p) => ({ fuoriClassifica: p.fuoriClassifica, competition: p.campionato || p.categoria, home: p.casa, away: p.ospite, score: p.risultato, giornata: p.giornata, data: p.data });
 
 function inizio(p) {
   const t = new Date(p.data + "T" + ((p.ora || "23:59").slice(0, 5)) + ":00").getTime();
@@ -141,6 +141,7 @@ function VistaGiornate({ giornate, gSel, setGSel, lista, scheda }) {
 
   const giocate = gio.partite.filter(setDi);
   const vCasa = giocate.filter((p) => { const s = setDi(p); return s[0] > s[1]; }).length;
+  const vFuori = giocate.filter((p) => { const s = setDi(p); return s[0] < s[1]; }).length;
   const tieBreak = giocate.filter((p) => { const s = setDi(p); return s[0] + s[1] === 5; }).length;
   const date = [...new Set(gio.partite.map((p) => p.data))].sort();
   const periodo = date.length === 1 ? dataCorta(date[0]) : `${dataCorta(date[0])} – ${dataCorta(date[date.length - 1])}`;
@@ -171,7 +172,7 @@ function VistaGiornate({ giornate, gSel, setGSel, lista, scheda }) {
         <div className="rc-testa__dati">
           <span><b>{giocate.length}</b>/{gio.partite.length} giocate</span>
           {giocate.length > 0 && <span><b>{vCasa}</b> vittorie in casa</span>}
-          {giocate.length > 0 && <span><b>{giocate.length - vCasa}</b> in trasferta</span>}
+          {giocate.length > 0 && <span><b>{vFuori}</b> in trasferta</span>}
           {giocate.length > 0 && <span><b>{tieBreak}</b> al tie-break</span>}
         </div>
         <div className="rc-lista">
@@ -313,7 +314,7 @@ function Partita({ p, aperta, toggle, posDi, lista, grafica, onIcs, onApriSquadr
   const s = setDi(p);
   const live = inCorso(p);
   const isOpen = aperta === p.id;
-  const vinceCasa = s && s[0] > s[1];
+  const vinceCasa = s && s[0] > s[1], vinceFuori = s && s[0] < s[1];
   const mia = (n) => evidenzia && evidenzia.has(n);
   return (
     <div className={"rc-p" + (isOpen ? " is-open" : "") + (s ? " is-giocata" : "")}>
@@ -324,11 +325,11 @@ function Partita({ p, aperta, toggle, posDi, lista, grafica, onIcs, onApriSquadr
           {!conData && <b>{(p.ora || "").slice(0, 5) || "—"}</b>}
         </span>
         <span className="rc-p__squadre">
-          <span className={"rc-p__sq" + (s ? (vinceCasa ? " is-vince" : " is-perde") : "") + (mia(p.casa) ? " is-mia" : "")}>
+          <span className={"rc-p__sq" + (s ? (vinceCasa ? " is-vince" : vinceFuori ? " is-perde" : "") : "") + (mia(p.casa) ? " is-mia" : "")}>
             <span className="rc-p__nome">{bello(p.casa)}</span>
             {s && <b className="rc-p__set">{s[0]}</b>}
           </span>
-          <span className={"rc-p__sq" + (s ? (!vinceCasa ? " is-vince" : " is-perde") : "") + (mia(p.ospite) ? " is-mia" : "")}>
+          <span className={"rc-p__sq" + (s ? (vinceFuori ? " is-vince" : vinceCasa ? " is-perde" : "") : "") + (mia(p.ospite) ? " is-mia" : "")}>
             <span className="rc-p__nome">{bello(p.ospite)}</span>
             {s && <b className="rc-p__set">{s[1]}</b>}
           </span>
@@ -354,7 +355,7 @@ function Scheda({ p, s, posDi, lista, grafica, onIcs, onApriSquadra }) {
   const forma = (r) => r && (
     <span className="ms-forma ms-forma--mini">
       {r.partite.slice(-5).map((x, i) => (
-        <span key={i} className={"ms-pallino " + (x.vinti > x.persi ? "is-v" : "is-p")}>{x.vinti > x.persi ? "V" : "P"}</span>
+        <span key={i} className={"ms-pallino " + classeEsito(x.vinti, x.persi)}>{esitoDi(x.vinti, x.persi)}</span>
       ))}
     </span>
   );
@@ -373,7 +374,7 @@ function Scheda({ p, s, posDi, lista, grafica, onIcs, onApriSquadra }) {
       {s && (
         <div className="ms-scheda__riga">
           <span className="ms-etic">Punti</span>
-          <span>{bello(p.casa)} +{puntiPartita(s[0], s[1])} · {bello(p.ospite)} +{puntiPartita(s[1], s[0])}</span>
+          <span>{bello(p.casa)} +{puntiPartita(s[0], s[1], p.campionato || p.categoria)} · {bello(p.ospite)} +{puntiPartita(s[1], s[0], p.campionato || p.categoria)}</span>
         </div>
       )}
       {(pc || po) && (

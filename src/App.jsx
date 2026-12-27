@@ -2227,7 +2227,8 @@ function SquadraSettimanaPage() {
   };
   const dati = React.useMemo(() => {
     const tutte = tuttePartiteSquadre();
-    const giocate = tutte.filter((p) => p.ris && leggiSet(p.ris)).sort((a, b) => a.data.localeCompare(b.data));
+    // fuori i piu' piccoli (Under 12 e 13) e i tornei con squadre di altre regioni
+    const giocate = tutte.filter((p) => p.ris && leggiSet(p.ris) && !/^torneo|under 1[23]\b/i.test(p.camp || "")).sort((a, b) => a.data.localeCompare(b.data));
     if (giocate.length === 0) return null;
     // La squadra si sceglie solo tra le partite dell'ultimo weekend (venerdi-domenica).
     // Da lunedi a giovedi conta il weekend appena finito; da venerdi a domenica quello in corso.
@@ -3027,8 +3028,8 @@ function getMacroCategory(name) {
     .replace(/\bottavi\b.*$/i, "")
     .replace(/\b\d+\^?\s*di finale\b.*$/i, "")
     .replace(/\belite\b.*$/i, "")
-    .replace(/\bgold\b.*$/i, "")
-    .replace(/\bsilver\b.*$/i, "")
+    .replace(/\bgold\d*\b.*$/i, "")
+    .replace(/\bsilver\d*\b.*$/i, "")
     .replace(/\b3x3\b.*$/i, "")
     .trim();
 }
@@ -5061,6 +5062,7 @@ function ClassificaPage() {
           status: "disputata",
           data: p.data,
           giornata: p.giornata,
+          fuoriClassifica: p.fuoriClassifica,
         });
       });
     });
@@ -6791,12 +6793,16 @@ function BannerIscrizione({ onClose }) {
 }
 function chiaveCampionato(nome) {
   const n = nome.toLowerCase();
-  let livello = 9;
+  let livello = 15;
   if (n.includes("serie c")) livello = 0;
   else if (n.includes("serie d")) livello = 1;
   else if (n.includes("1 divisione")) livello = 2;
-  else if (n.includes("under 19")) livello = 3;
-  else if (n.includes("under 17")) livello = 4;
+  else if (n.includes("2 divisione")) livello = 2.5;
+  else {
+    const u = n.match(/under (\d+)/);
+    if (u) livello = 22 - Number(u[1]); // Under 19 = 3, Under 17 = 5 ... Under 12 = 10
+  }
+  if (n.startsWith("torneo")) livello += 20;
   const genere = n.includes("maschile") ? 0 : 1;
   let girone = "0";
   if (!n.includes("elite")) {
@@ -6912,14 +6918,20 @@ function CalendarioCompletoPage({ modo = "risultati" }) {
       {ordinaCampionati(categorie.filter(c => c.id !== "nazionale" && !c.id.startsWith("giov-") && !c.id.startsWith("naz-")))
         .map(c => <option key={c.id} value={c.id}>{c.nome}</option>)}
     </optgroup>
-    <optgroup label="1ª Divisione">
-      {ordinaCampionati(categorie.filter(c => c.id.startsWith("giov-1-divisione")))
+    <optgroup label="1ª e 2ª Divisione">
+      {ordinaCampionati(categorie.filter(c => /^giov-[12]-divisione/.test(c.id)))
         .map(c => <option key={c.id} value={c.id}>{c.nome}</option>)}
     </optgroup>
     <optgroup label="Giovanili">
-      {ordinaCampionati(categorie.filter(c => c.id.startsWith("giov-") && !c.id.startsWith("giov-1-divisione")))
+      {ordinaCampionati(categorie.filter(c => c.id.startsWith("giov-") && !/^giov-([12]-divisione|torneo)/.test(c.id)))
         .map(c => <option key={c.id} value={c.id}>{c.nome}</option>)}
     </optgroup>
+    {categorie.some(c => c.id.startsWith("giov-torneo")) && (
+    <optgroup label="Tornei giovanili">
+      {ordinaCampionati(categorie.filter(c => c.id.startsWith("giov-torneo")))
+        .map(c => <option key={c.id} value={c.id}>{c.nome}</option>)}
+    </optgroup>
+    )}
   </select>
 </div>
 
@@ -7259,7 +7271,7 @@ const normSq = (s) => (s || "").toLowerCase().replace(/\s+/g, " ").trim();
 // "~parola" = segui tutte le squadre della societa' che contengono la parola
 const squadraMia = (n, nome) => nome.startsWith("~") ? normSq(n).includes(normSq(nome.slice(1))) : normSq(n) === normSq(nome);
 const nomeMostrato = (nome) => nome.startsWith("~") ? nome.slice(1) + " (tutte le squadre)" : nome;
-const categoriaBreve = (c) => (c || "").replace(/\s*Girone.*$/i, "").replace(/\s*Femminile/i, " F").replace(/\s*Maschile/i, " M").trim();
+const categoriaBreve = (c) => (c || "").replace(/\s*(Girone|ELITE|GOLD|SILVER).*$/i, "").replace(/\s*Femminile/i, " F").replace(/\s*Maschile/i, " M").trim();
 
 // Tutte le partite note (regionali + nazionali) in un'unica lista
 function ParzialiSet({ parziali, stile }) {
@@ -7287,7 +7299,7 @@ function tuttePartiteSquadre() {
   Object.values(calendarioRegionaliData.partite || {}).flat().forEach((p) => {
     if (!p.data) return;
     const ris = p.risultato || punteggi[normSq(p.campionato) + "|" + normSq(p.casa) + "|" + normSq(p.ospite)] || null;
-    lista.push({ id: p.id, camp: p.campionato, giornata: p.giornata, data: p.data, ora: (p.ora || "").slice(0, 5), casa: p.casa, ospite: p.ospite, ris, parziali: ris ? p.parziali : undefined });
+    lista.push({ id: p.id, camp: p.campionato, giornata: p.giornata, data: p.data, ora: (p.ora || "").slice(0, 5), casa: p.casa, ospite: p.ospite, ris, parziali: ris ? p.parziali : undefined, fuoriClassifica: p.fuoriClassifica });
   });
   [...(risultatiNazionali.matches || []), ...(risultatiNazionaliFipav.matches || [])].forEach((m) => {
     if (!m.dataIso) return;
