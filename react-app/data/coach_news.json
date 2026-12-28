@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:06:48.764730+00:00",
+  "generatedAt": "2026-12-28T13:57:00.621739+00:00",
   "news": {
     "1": [
       {
@@ -153,12 +153,6 @@
     ],
     "7": [
       {
-        "title": "Sfida impegnativa per il Monge Gerbaudo Savigliano, impegnato a Mantova contro la capolista - TargatoCN",
-        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdWp6ODloUlNuWU1ZS0gyN294UUJ2TTRZdlNLc1c4TUdmWnFhTXBZSkxmSjh4UTJSNHlqMENXVWFXM0tucDdGTVVtSzJxSkRsRHZKVlE1OFh2UFRiUGp5M1piRThrcWoyY2RLemdRVmJzdC1MVzJXLVBWRHF3T0NBX2laYXFjd3BDOVVZUDZYWU1Wc0FOUUV4SFpCcHNmN3A3Wk5od01FQ2loX1FheFNBdDFxdTgtZFBhZVo4WXhHODVmU0Nwb2p5Qmx5V2VROHU2MUJ1WDdiMkliQkdmZmlmWjV0VW9odm1SeXhkSmQ1LXJ1Rnl0blg3SlpZQmlGSDQ?oc=5",
-        "pubDate": "Sat, 19 Dec 2026 18:12:00 GMT",
-        "source": "TargatoCN"
-      },
-      {
         "title": "Pallavolo A3M – Andrea Radici si gode il primato di Mantova: «Le vittorie caricano e danno fiducia alla squadra - iVolley Magazine",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWkFIRHZOTUd5MDZDV216TjZWVVFlYkIwemxJanZMdTRSWWU1YnpqS0ZfdkgyRThsQUVsWGFiX2VUWWgxNHQ0VU9iZkg5LVRSU05va19jc1pOamstUFlxS3JuSExoMXI3SEFUMzJTZ09hTHJGUUZWanJIYWhyaTB2NjJzNzRBYmpBZTVBR1FDMjF4WGJmWHBWeWxEOVNzVk9NdWdna3VEclFKYy1RS0Z4QlBmdnQ2R1RLTm9SVlBYMU1FSXRvNlo0ZEpmOXFQeUNENnFCT2xLTkMzZmJrd0FiMFNPM1Q?oc=5",
         "pubDate": "Wed, 16 Dec 2026 16:08:14 GMT",
@@ -171,6 +165,12 @@
         "source": "PerugiaToday"
       },
       {
+        "title": "Pallavolo, impresa Città di Castello: anche il maschile in Serie B - TTV.it",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2RXcDlvTmRQczN1elVzVFJiM19HamswZU56WndzN3JEdDdTQXR1cVFEdUgyQmVBMjhwTC1GX2JkbGVhN0pXbFJyV3FzR1UxaXlheFdFdUZxMFk2aF9tSnlrYlBheldndFQ4cUZMc2pGUldGb3pBblp6Tmduamhvbjl3cTExdlhOZjM2VElaTlY0Y0l6?oc=5",
+        "pubDate": "Sat, 06 Jun 2026 19:05:07 GMT",
+        "source": "TTV.it"
+      },
+      {
         "title": "Andrea Radici ha prolungato il rapporto con Mantova - Pianeta Volley",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BRZjNLMUdoUDhJT3J0ZlBYSzJKN1BtSFJWWkJOMUw2X3VlejUtNHdZQUJtUkN2Y19ock5wLThULUNtQ2Vad2RhWDZNQnY5Y3BCVTl1WmEwbE9zZ1BGOVFfMVJRcEN4QmVsVnhubDFoelNCVkc2ODNmSGJtSkxmc3phcllTbjVnRkJMaXlvY0k1YUpC?oc=5",
         "pubDate": "Mon, 25 May 2026 07:00:00 GMT",
@@ -178,40 +178,8 @@
       }
     ],
     "8": [],
-    "9": [
-      {
-        "title": "Scaccia torna in pista col San Sisto: \"Una realtà molto interessante\" - La Nazione",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmdadU9uUzBsNU1vbXd5bmJVdkE3ZXhFWjJGbEtCUlk2M25RMTNmZllJelNTbkdVSGUxLXZ0TWZYSk1kb1hkVWhKVHpzclozVjFWQWpiS1czamRwNXVtT0x3QWdjdWVCVnoxck9KbU13VUQxVUhrSXQ4WlRWRHh1VA?oc=5",
-        "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
-        "source": "La Nazione"
-      },
-      {
-        "title": "Pallavolo San Sisto piazza il colpo: Roberto Scaccia - Umbria Domani",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbU91SWJKd1Z2N2dMMW9XY2hCT29UMXU3b2wyZmdmcXRTRkRTbFlsdHpwYVVHLUFyQmxDWHlXeEFmOHVpNDVycUF5azVJUHAySDByaTRSQ2FGR2xQTi1JSVEwdlhxVGVXZFR2U0hFR0sxd0x0WUlUNHBvYnFhN1dRak9rQlhSbTdKUDl5dXdvTl9mWHNyMHFjUXNlUQ?oc=5",
-        "pubDate": "Sun, 23 Aug 2026 07:00:00 GMT",
-        "source": "Umbria Domani"
-      }
-    ],
-    "10": [
-      {
-        "title": "Terni Volley, Camardese punta sul gruppo - Lega Volley Serie A",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BbzRhTnVmMVRINjFIZU9FN29iSzQ4RURHdlJEdTlHbjBfb1J6VW5faXYxQ2hqMWdtRnhONHVGS3lkeXZHQzc2UV80dUlqcF9qTXk5MTVuQW13YUV0TUpKd3EtNFdBQ2xIcFQzalNRaFV2eHIxcFp4YzRJaw?oc=5",
-        "pubDate": "Thu, 09 Apr 2026 13:58:00 GMT",
-        "source": "Lega Volley Serie A"
-      },
-      {
-        "title": "Savigliano, buona la prima: Terni superata in gara-1 - Lega Volley Serie A",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1NLMGVjaG1DcHpKQ1dwOUNLMUJET1J4RWZFZ2FrVmtDZDFIRGY2ZnJIQVRaUjV1d0IxYkZJMlZKWUtwSFlmekZPaGFkUWNKQVlETmhYcE8yN3lCdGMyOUVEVDY1RjVZTlZLdW5JLWpmVnB3dHBBSGxjenVtd2YxWGdGb09sMzB0OUE?oc=5",
-        "pubDate": "Sat, 21 Mar 2026 07:00:00 GMT",
-        "source": "Lega Volley Serie A"
-      },
-      {
-        "title": "Pallavolo A3M - Leondino Giombini non è più l'allenatore di Terni, la squadra affidata a Cristiano Camardese - iVolley Magazine",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNa1JCX0lQYjBYZnBPaGNBVVNwTDg0ZUdtTzJLMFk5cTVsWFIyazF3SjFjOUxQZXlMOUliTVVfZHV2dTJlNTlsd2dSUWU3UjVLVEtjTVRwaTJpc0VHbzM0S2wtUElwT3BGcms1bDBHTlZYeWRScWY0TzB4U3dkWXJEYkxtdzVKdU9DRVVqdG5iWXhPbzFtY2FLbWtmVUtBNXFvSGVDUG5vX1lkc1NNN3puZ1NENWFaa0h5YnhrNFNlVDlPclFmbEltWUVRNXR3T01jcFVwdjZnOERMbjZpelhzcQ?oc=5",
-        "pubDate": "Thu, 05 Feb 2026 08:00:00 GMT",
-        "source": "iVolley Magazine"
-      }
-    ],
+    "9": [],
+    "10": [],
     "11": [
       {
         "title": "Il folignate Roberto Farinelli nominato allenatore delle Nazionali della Guinea-Bissau: \"Un onore\" - Corriere dell’Umbria",

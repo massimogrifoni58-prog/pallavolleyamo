@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2026-12-28T06:02:51.544582+00:00",
+  "generatedAt": "2026-12-28T13:53:19.717671+00:00",
   "posts": [
+    {
+      "title": "«Non capisci un c…», consigliere insulta un collega e Bandecchi estende l’offesa alla sua maggioranza",
+      "excerpt": "Si parlava di volley al question time di lunedì mattina in consiglio comunale a Terni, quando, fuori microfono, rivolto al consigliere Verdecchia, il bandecchiano Mirko Presciuttini ha interrotto l&#8",
+      "createdTime": "Mon, 28 Dec 2026 11:58:33 +0000",
+      "image": "https://i0.wp.com/www.umbria24.it/wp-content/uploads/2026/12/IMG_20261228_123056.jpg?fit=1024%2C577&amp;ssl=1",
+      "permalink": "https://www.umbria24.it/politica/non-capisci-un-c-consigliere-insulta-un-collega-e-bandecchi-estende-loffesa-alla-sua-maggioranza/",
+      "id": "1"
+    },
+    {
+      "title": "Presentato il torneo giovanile Città di Bastia",
+      "excerpt": "Trenta squadre da tutta Italia, otto impianti sportivi e quasi mille persone attese sul territorio. La grande pallavolo giovanile torna protagonista a Bastia Umbra, Assisi, Cannara e Spello. Nella cor",
+      "createdTime": "Mon, 28 Dec 2026 06:00:10 +0000",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Citta-di-Bastia-locandina.jpg",
+      "permalink": "https://www.pianetavolley.net/2026/12/presentato-il-torneo-giovanile-citta-di-bastia/",
+      "id": "2"
+    },
     {
       "title": "Altotevere ‘vira’ con una vittoria (3-0) e accorcia in vetta",
       "excerpt": "La squadra di Monaldi liquida il Sassuolo nell’ultima di andata e si porta a -2 dalla capolista Mantova, sconfitta contro Acqui Terme. I piemontesi prossimi avversari della ErmGroup prima in campionat",
       "createdTime": "Sun, 27 Dec 2026 20:19:01 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2026/12/altotevere-fine-gara-sassuolo.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36279",
-      "id": "1"
+      "id": "3"
     },
     {
       "title": "Terni esce sconfitta col Sabaudia",
@@ -15,7 +31,7 @@
       "createdTime": "Sun, 27 Dec 2026 19:30:14 +0000",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Zornetta-Luciano-attacca.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/terni-esce-sconfitta-col-sabaudia/",
-      "id": "2"
+      "id": "4"
     },
     {
       "title": "Le Black Angels domano le lupacchiotte (3-0)",
@@ -23,7 +39,7 @@
       "createdTime": "Sun, 27 Dec 2026 18:18:19 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2026/12/Scharmann.jpeg",
       "permalink": "https://www.volleyumbria.it/?p=36274",
-      "id": "3"
+      "id": "5"
     },
     {
       "title": "Altotevere contro Sassuolo per difendere il secondo posto e tenere d’occhio campionato e Coppa Italia",
@@ -31,7 +47,7 @@
       "createdTime": "Sat, 26 Dec 2026 13:01:39 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2026/12/starting-six-mantova.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36268",
-      "id": "4"
+      "id": "6"
     },
     {
       "title": "Black Angels a difesa del fortino: al PalaBarton Energy arriva Roma",
@@ -39,7 +55,7 @@
       "createdTime": "Sat, 26 Dec 2026 11:21:39 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2026/11/Black-Angels-1.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36267",
-      "id": "5"
+      "id": "7"
     },
     {
       "title": "Terni chiude l’andata sul campo di Sabaudia",
@@ -47,7 +63,7 @@
       "createdTime": "Sat, 26 Dec 2026 10:00:53 +0000",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Zornetta-Luciano-campo.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/terni-chiude-landata-sul-campo-di-sabaudia/",
-      "id": "6"
+      "id": "8"
     },
     {
       "title": "C maschile: School Volley e Marsciano chiudono l’anno al comando, Italchimici resta a -1",
@@ -55,7 +71,7 @@
       "createdTime": "Tue, 22 Dec 2026 23:11:11 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2021/03/Fipav-Umbria-Serie-CM-1.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36256",
-      "id": "7"
+      "id": "9"
     },
     {
       "title": "C femminile: Bastia non si ferma e chiude l’anno in vetta, Deruta resta a -1. Trevi vince la battaglia con la Bartoccini",
@@ -63,7 +79,7 @@
       "createdTime": "Tue, 22 Dec 2026 23:09:40 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2021/03/Fipav-Umbria-Serie-CF-1.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36255",
-      "id": "8"
+      "id": "10"
     },
     {
       "title": "D maschile: Sir Perugia inarrestabile (10 su 10) e campione d’inverno. Chiusi frena a San Marco, ne approfittano Spoleto e Monteluce",
@@ -71,7 +87,7 @@
       "createdTime": "Tue, 22 Dec 2026 23:07:39 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2023/12/campionati-regionali.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36254",
-      "id": "9"
+      "id": "11"
     },
     {
       "title": "D femminile: Ponte Valleceppi cala il nove su nove e comanda nel Girone A, Ponte Felcino resta a -1. Nel girone B Acquasparta inarrestabile, Bastia vince il big match a Cannara",
@@ -79,7 +95,7 @@
       "createdTime": "Tue, 22 Dec 2026 23:06:02 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2023/12/campionati-regionali.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36253",
-      "id": "10"
+      "id": "12"
     },
     {
       "title": "Sir Sicoma Monini Perugia quattro volte campione del mondo",
@@ -87,7 +103,7 @@
       "createdTime": "Mon, 21 Dec 2026 09:00:29 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2026/12/SIR-BENDA-261220-200445-MB6_51163_wqxga.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36235",
-      "id": "11"
+      "id": "13"
     },
     {
       "title": "C maschile: cade l’imbattibilità di Marsciano, School Volley in vetta",
@@ -95,7 +111,7 @@
       "createdTime": "Tue, 15 Dec 2026 14:28:28 +0000",
       "image": "https://www.volleyumbria.it/wp-content/uploads/2021/03/Fipav-Umbria-Serie-CM-1.jpg",
       "permalink": "https://www.volleyumbria.it/?p=36176",
-      "id": "12"
+      "id": "14"
     }
   ]
 }

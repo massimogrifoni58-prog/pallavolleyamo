@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:04:27.854414+00:00",
+  "generatedAt": "2026-12-28T13:54:40.017839+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -7,26 +7,26 @@
       "giornata": "Giornata 1",
       "home": "VIANDER ACTON BASTIA (PG)",
       "away": "LUPI SANTA CROCE (PI)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-1",
+      "status": "disputata"
     },
     {
       "id": "131689856",
       "competition": "Torneo Under 15 Femminile Girone A",
       "giornata": "Giornata 1",
       "home": "VOLLEY 4 STRADE (RI)",
-      "away": "Perdente Gara N° 6001",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "LUPI SANTA CROCE (PI)",
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131689857",
       "competition": "Torneo Under 15 Femminile Girone A",
       "giornata": "Giornata 1",
       "home": "VOLLEY 4 STRADE (RI)",
-      "away": "Vincente Gara N° 6001",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "VIANDER ACTON BASTIA (PG)",
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131689858",
@@ -34,26 +34,26 @@
       "giornata": "Giornata 1",
       "home": "ROMA VOLLEY (RM)",
       "away": "PALLAVOLO VERSILIA (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-2",
+      "status": "disputata"
     },
     {
       "id": "131689859",
       "competition": "Torneo Under 15 Femminile Girone B",
       "giornata": "Giornata 1",
       "home": "PIERALISI JESI (AN)",
-      "away": "Perdente Gara N° 6004",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "ROMA VOLLEY (RM)",
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689860",
       "competition": "Torneo Under 15 Femminile Girone B",
       "giornata": "Giornata 1",
       "home": "PIERALISI JESI (AN)",
-      "away": "Vincente Gara N° 6004",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "PALLAVOLO VERSILIA (LU)",
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689861",
@@ -61,26 +61,26 @@
       "giornata": "Giornata 1",
       "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "BARGA COPPO TEAM (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689862",
       "competition": "Torneo Under 15 Femminile Girone C",
       "giornata": "Giornata 1",
       "home": "ORVIETO V. ACADEMY (TR)",
-      "away": "Perdente Gara N° 6007",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "BARGA COPPO TEAM (LU)",
+      "score": "2-1",
+      "status": "disputata"
     },
     {
       "id": "131689863",
       "competition": "Torneo Under 15 Femminile Girone C",
       "giornata": "Giornata 1",
       "home": "ORVIETO V. ACADEMY (TR)",
-      "away": "Vincente Gara N° 6007",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "SOSUS PALL. SUSEGANA (TV)",
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131689864",
@@ -88,33 +88,33 @@
       "giornata": "Giornata 1",
       "home": "AMBRA CAV. PONTEDERA (PI)",
       "away": "MESAGNE VOLLEY (BR)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689865",
       "competition": "Torneo Under 15 Femminile Girone D",
       "giornata": "Giornata 1",
       "home": "EMPOLI PALLAVOLO (FI)",
-      "away": "Perdente Gara N° 6010",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "MESAGNE VOLLEY (BR)",
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689866",
       "competition": "Torneo Under 15 Femminile Girone D",
       "giornata": "Giornata 1",
       "home": "EMPOLI PALLAVOLO (FI)",
-      "away": "Vincente Gara N° 6010",
-      "score": "da disputare",
-      "status": "in programma"
+      "away": "AMBRA CAV. PONTEDERA (PI)",
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131689867",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 1",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone B",
+      "home": "VOLLEY 4 STRADE (RI)",
+      "away": "ROMA VOLLEY (RM)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -122,8 +122,8 @@
       "id": "131689870",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 1",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone C",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "home": "BARGA COPPO TEAM (LU)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -131,8 +131,8 @@
       "id": "131689873",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 2",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone C",
+      "home": "VOLLEY 4 STRADE (RI)",
+      "away": "BARGA COPPO TEAM (LU)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -140,8 +140,8 @@
       "id": "131689874",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 2",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone B",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "home": "ROMA VOLLEY (RM)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -149,8 +149,8 @@
       "id": "131689875",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 3",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone A",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone D",
+      "home": "VOLLEY 4 STRADE (RI)",
+      "away": "MESAGNE VOLLEY (BR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -158,8 +158,8 @@
       "id": "131689876",
       "competition": "Torneo Under 15 Femminile Girone 9/12",
       "giornata": "Giornata 3",
-      "home": "3^ posizione - Torneo Under 15 Femminile Girone B",
-      "away": "3^ posizione - Torneo Under 15 Femminile Girone C",
+      "home": "ROMA VOLLEY (RM)",
+      "away": "BARGA COPPO TEAM (LU)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -167,8 +167,8 @@
       "id": "131689868",
       "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
       "giornata": "Giornata 1",
-      "home": "1^ posizione - Torneo Under 15 Femminile Girone A",
-      "away": "2^ posizione - Torneo Under 15 Femminile Girone B",
+      "home": "VIANDER ACTON BASTIA (PG)",
+      "away": "PALLAVOLO VERSILIA (LU)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -176,8 +176,8 @@
       "id": "131689871",
       "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
       "giornata": "Giornata 1",
-      "home": "1^ posizione - Torneo Under 15 Femminile Girone C",
-      "away": "2^ posizione - Torneo Under 15 Femminile Girone D",
+      "home": "SOSUS PALL. SUSEGANA (TV)",
+      "away": "AMBRA CAV. PONTEDERA (PI)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -185,8 +185,8 @@
       "id": "131689869",
       "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
       "giornata": "Giornata 1",
-      "home": "1^ posizione - Torneo Under 15 Femminile Girone B",
-      "away": "2^ posizione - Torneo Under 15 Femminile Girone A",
+      "home": "PIERALISI JESI (AN)",
+      "away": "LUPI SANTA CROCE (PI)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -194,8 +194,8 @@
       "id": "131689872",
       "competition": "Torneo Under 15 Femminile QUARTI DI FINALE",
       "giornata": "Giornata 1",
-      "home": "1^ posizione - Torneo Under 15 Femminile Girone D",
-      "away": "2^ posizione - Torneo Under 15 Femminile Girone C",
+      "home": "EMPOLI PALLAVOLO (FI)",
+      "away": "ORVIETO V. ACADEMY (TR)",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -277,8 +277,8 @@
       "giornata": "Giornata 1",
       "home": "PIEVE MONTEBIANCO (PT)",
       "away": "VIANDER ACTON BASTIA (PG)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131690519",
@@ -286,8 +286,8 @@
       "giornata": "Giornata 1",
       "home": "LAGUNA VOLLEY (VE)",
       "away": "ALEMATIC BUGGIANO (PT)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131690522",
@@ -295,8 +295,8 @@
       "giornata": "Giornata 1",
       "home": "LUPI SANTA CROCE (PI)",
       "away": "BORGOROSSO RAVENNA (RA)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131690517",
@@ -304,8 +304,8 @@
       "giornata": "Giornata 1",
       "home": "VIANDER ACTON BASTIA (PG)",
       "away": "SOSUS SUSEGANA VERDE (TV)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131690520",
@@ -313,8 +313,8 @@
       "giornata": "Giornata 1",
       "home": "PALLAVOLO VERSILIA (LU)",
       "away": "ALEMATIC BUGGIANO (PT)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-2",
+      "status": "disputata"
     },
     {
       "id": "131690523",
@@ -322,8 +322,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS SUSEGANA GIALLA (TV)",
       "away": "ACADEMY FIAMMA TORRESE (NA)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131690518",
@@ -331,8 +331,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS SUSEGANA VERDE (TV)",
       "away": "PIEVE MONTEBIANCO (PT)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131690521",
@@ -340,8 +340,8 @@
       "giornata": "Giornata 1",
       "home": "LAGUNA VOLLEY (VE)",
       "away": "PALLAVOLO VERSILIA (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-2",
+      "status": "disputata"
     },
     {
       "id": "131690524",
@@ -349,8 +349,8 @@
       "giornata": "Giornata 1",
       "home": "LUPI SANTA CROCE (PI)",
       "away": "SOSUS SUSEGANA GIALLA (TV)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131690525",
@@ -502,8 +502,8 @@
       "giornata": "Giornata 1",
       "home": "PIERALISI JESI (AN)",
       "away": "PALLAVOLO VERSILIA (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-1",
+      "status": "disputata"
     },
     {
       "id": "131691936",
@@ -511,8 +511,8 @@
       "giornata": "Giornata 1",
       "home": "MESAGNE VOLLEY (BR)",
       "away": "DEIRON POL. MONASTIER (TV)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131691937",
@@ -520,8 +520,8 @@
       "giornata": "Giornata 1",
       "home": "DEIRON POL. MONASTIER (TV)",
       "away": "PALLAVOLO VERSILIA (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131691941",
@@ -556,8 +556,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "PALL. CASTELFERRETTI (AN)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-2",
+      "status": "disputata"
     },
     {
       "id": "131691939",
@@ -565,8 +565,8 @@
       "giornata": "Giornata 1",
       "home": "ICP NOTTOLINI (LU)",
       "away": "VOLLEY CLUB CESENA (FC)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131691940",
@@ -574,8 +574,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "VOLLEY CLUB CESENA (FC)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131691944",

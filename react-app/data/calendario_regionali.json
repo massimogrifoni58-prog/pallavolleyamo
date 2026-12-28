@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:07:13.921738+00:00",
+  "generatedAt": "2026-12-28T13:57:27.702514+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -227,9 +227,24 @@
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95092&SId=&PId=7323&btFiltro=CERCA"
     },
     {
+      "id": "giov-torneo-under-15-femminile-girone-9-12",
+      "nome": "Torneo Under 15 Femminile Girone 9/12",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95093&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-15-femminile-quarti-di-finale",
+      "nome": "Torneo Under 15 Femminile QUARTI DI FINALE",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95094&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
       "id": "giov-torneo-under-17-femminile-girone-lab-round",
       "nome": "Torneo Under 17 Femminile Girone Lab Round",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95197&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-19-femminile-girone-a",
+      "nome": "Torneo Under 19 Femminile Girone A",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95291&SId=&PId=7323&btFiltro=CERCA"
     },
     {
       "id": "giov-torneo-under-19-femminile-girone-b",
@@ -350,11 +365,6 @@
       "id": "giov-under-12-femminile-girone-d",
       "nome": "Under 12 Femminile Girone D",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=94920&SId=&PId=7323&btFiltro=CERCA"
-    },
-    {
-      "id": "giov-torneo-under-19-femminile-girone-a",
-      "nome": "Torneo Under 19 Femminile Girone A",
-      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95291&SId=&PId=7323&btFiltro=CERCA"
     }
   ],
   "partite": {
@@ -14998,7 +15008,7 @@
         "campionato": "Under 19 Femminile ELITE",
         "giornata": "5",
         "data": "2027-01-03",
-        "ora": "18:00",
+        "ora": "17:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO",
         "ospite": "MARCONI MONINI PALLAVOLO",
         "risultato": null,
@@ -29465,8 +29475,40 @@
         "ora": "09:00",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "LUPI SANTA CROCE (PI)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 1",
+        "parziali": [
+          "16-25",
+          "25-22",
+          "16-14"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-a-1",
+        "campionato": "Torneo Under 15 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "10:30",
+        "casa": "VOLLEY 4 STRADE (RI)",
+        "ospite": "LUPI SANTA CROCE (PI)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "9-25",
+          "13-25"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-a-2",
+        "campionato": "Torneo Under 15 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "12:00",
+        "casa": "VOLLEY 4 STRADE (RI)",
+        "ospite": "VIANDER ACTON BASTIA (PG)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "9-25",
+          "13-25"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-girone-b": [
@@ -29478,8 +29520,40 @@
         "ora": "09:00",
         "casa": "ROMA VOLLEY (RM)",
         "ospite": "PALLAVOLO VERSILIA (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-21",
+          "9-25",
+          "9-15"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-b-1",
+        "campionato": "Torneo Under 15 Femminile Girone B",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "10:30",
+        "casa": "PIERALISI JESI (AN)",
+        "ospite": "ROMA VOLLEY (RM)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-10",
+          "25-15"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-b-2",
+        "campionato": "Torneo Under 15 Femminile Girone B",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "12:00",
+        "casa": "PIERALISI JESI (AN)",
+        "ospite": "PALLAVOLO VERSILIA (LU)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-11",
+          "25-19"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-girone-c": [
@@ -29491,8 +29565,40 @@
         "ora": "09:00",
         "casa": "SOSUS PALL. SUSEGANA (TV)",
         "ospite": "BARGA COPPO TEAM (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-21",
+          "25-20"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-c-1",
+        "campionato": "Torneo Under 15 Femminile Girone C",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "10:30",
+        "casa": "ORVIETO V. ACADEMY (TR)",
+        "ospite": "BARGA COPPO TEAM (LU)",
+        "risultato": "2 - 1",
+        "parziali": [
+          "23-25",
+          "28-26",
+          "15-13"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-c-2",
+        "campionato": "Torneo Under 15 Femminile Girone C",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "12:00",
+        "casa": "ORVIETO V. ACADEMY (TR)",
+        "ospite": "SOSUS PALL. SUSEGANA (TV)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "20-25",
+          "7-25"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-girone-d": [
@@ -29504,6 +29610,151 @@
         "ora": "09:00",
         "casa": "AMBRA CAV. PONTEDERA (PI)",
         "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-14",
+          "25-17"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-d-1",
+        "campionato": "Torneo Under 15 Femminile Girone D",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "10:30",
+        "casa": "EMPOLI PALLAVOLO (FI)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-17",
+          "25-9"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-d-2",
+        "campionato": "Torneo Under 15 Femminile Girone D",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "12:00",
+        "casa": "EMPOLI PALLAVOLO (FI)",
+        "ospite": "AMBRA CAV. PONTEDERA (PI)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-18",
+          "25-19"
+        ]
+      }
+    ],
+    "giov-torneo-under-15-femminile-girone-9-12": [
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-0",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "15:30",
+        "casa": "VOLLEY 4 STRADE (RI)",
+        "ospite": "ROMA VOLLEY (RM)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-1",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "15:30",
+        "casa": "BARGA COPPO TEAM (LU)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-2",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "2",
+        "data": "2026-12-29",
+        "ora": "09:00",
+        "casa": "VOLLEY 4 STRADE (RI)",
+        "ospite": "BARGA COPPO TEAM (LU)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-3",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "2",
+        "data": "2026-12-29",
+        "ora": "10:30",
+        "casa": "ROMA VOLLEY (RM)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-4",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "3",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "VOLLEY 4 STRADE (RI)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-girone-9-12-5",
+        "campionato": "Torneo Under 15 Femminile Girone 9/12",
+        "giornata": "3",
+        "data": "2026-12-29",
+        "ora": "14:30",
+        "casa": "ROMA VOLLEY (RM)",
+        "ospite": "BARGA COPPO TEAM (LU)",
+        "risultato": null,
+        "parziali": []
+      }
+    ],
+    "giov-torneo-under-15-femminile-quarti-di-finale": [
+      {
+        "id": "giov-torneo-under-15-femminile-quarti-di-finale-0",
+        "campionato": "Torneo Under 15 Femminile QUARTI DI FINALE",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "17:00",
+        "casa": "VIANDER ACTON BASTIA (PG)",
+        "ospite": "PALLAVOLO VERSILIA (LU)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-quarti-di-finale-1",
+        "campionato": "Torneo Under 15 Femminile QUARTI DI FINALE",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "18:30",
+        "casa": "PIERALISI JESI (AN)",
+        "ospite": "LUPI SANTA CROCE (PI)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-quarti-di-finale-2",
+        "campionato": "Torneo Under 15 Femminile QUARTI DI FINALE",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "17:00",
+        "casa": "SOSUS PALL. SUSEGANA (TV)",
+        "ospite": "AMBRA CAV. PONTEDERA (PI)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-15-femminile-quarti-di-finale-3",
+        "campionato": "Torneo Under 15 Femminile QUARTI DI FINALE",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "18:30",
+        "casa": "EMPOLI PALLAVOLO (FI)",
+        "ospite": "ORVIETO V. ACADEMY (TR)",
         "risultato": null,
         "parziali": []
       }
@@ -29517,8 +29768,11 @@
         "ora": "09:00",
         "casa": "PIEVE MONTEBIANCO (PT)",
         "ospite": "VIANDER ACTON BASTIA (PG)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "10-25",
+          "17-25"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-1",
@@ -29528,8 +29782,11 @@
         "ora": "10:30",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "SOSUS SUSEGANA VERDE (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "16-25",
+          "18-25"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-2",
@@ -29539,8 +29796,11 @@
         "ora": "12:00",
         "casa": "SOSUS SUSEGANA VERDE (TV)",
         "ospite": "PIEVE MONTEBIANCO (PT)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-8",
+          "25-13"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-3",
@@ -29550,8 +29810,11 @@
         "ora": "09:00",
         "casa": "LAGUNA VOLLEY (VE)",
         "ospite": "ALEMATIC BUGGIANO (PT)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "14-25",
+          "23-25"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-4",
@@ -29561,8 +29824,12 @@
         "ora": "10:30",
         "casa": "PALLAVOLO VERSILIA (LU)",
         "ospite": "ALEMATIC BUGGIANO (PT)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-23",
+          "20-25",
+          "4-15"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-5",
@@ -29572,8 +29839,12 @@
         "ora": "12:00",
         "casa": "LAGUNA VOLLEY (VE)",
         "ospite": "PALLAVOLO VERSILIA (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "22-25",
+          "25-13",
+          "9-15"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-6",
@@ -29583,8 +29854,11 @@
         "ora": "09:00",
         "casa": "LUPI SANTA CROCE (PI)",
         "ospite": "BORGOROSSO RAVENNA (RA)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-11",
+          "25-11"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-7",
@@ -29594,8 +29868,11 @@
         "ora": "10:30",
         "casa": "SOSUS SUSEGANA GIALLA (TV)",
         "ospite": "ACADEMY FIAMMA TORRESE (NA)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "18-25",
+          "14-25"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-8",
@@ -29605,8 +29882,11 @@
         "ora": "12:00",
         "casa": "LUPI SANTA CROCE (PI)",
         "ospite": "SOSUS SUSEGANA GIALLA (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "29-27",
+          "25-18"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-girone-lab-round-9",
@@ -29675,6 +29955,84 @@
         "parziali": []
       }
     ],
+    "giov-torneo-under-19-femminile-girone-a": [
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-0",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "09:00",
+        "casa": "PIERALISI JESI (AN)",
+        "ospite": "PALLAVOLO VERSILIA (LU)",
+        "risultato": "2 - 1",
+        "parziali": [
+          "25-22",
+          "18-25",
+          "17-15"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-1",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "10:30",
+        "casa": "MESAGNE VOLLEY (BR)",
+        "ospite": "DEIRON POL. MONASTIER (TV)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-17",
+          "25-22"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-2",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "12:00",
+        "casa": "DEIRON POL. MONASTIER (TV)",
+        "ospite": "PALLAVOLO VERSILIA (LU)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "20-25",
+          "22-25"
+        ]
+      },
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-3",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "15:30",
+        "casa": "PIERALISI JESI (AN)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-4",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "17:00",
+        "casa": "PALLAVOLO VERSILIA (LU)",
+        "ospite": "MESAGNE VOLLEY (BR)",
+        "risultato": null,
+        "parziali": []
+      },
+      {
+        "id": "giov-torneo-under-19-femminile-girone-a-5",
+        "campionato": "Torneo Under 19 Femminile Girone A",
+        "giornata": "1",
+        "data": "2026-12-28",
+        "ora": "18:30",
+        "casa": "DEIRON POL. MONASTIER (TV)",
+        "ospite": "PIERALISI JESI (AN)",
+        "risultato": null,
+        "parziali": []
+      }
+    ],
     "giov-torneo-under-19-femminile-girone-b": [
       {
         "id": "giov-torneo-under-19-femminile-girone-b-0",
@@ -29684,8 +30042,12 @@
         "ora": "09:00",
         "casa": "SOSUS PALL. SUSEGANA (TV)",
         "ospite": "PALL. CASTELFERRETTI (AN)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-14",
+          "20-25",
+          "13-15"
+        ]
       },
       {
         "id": "giov-torneo-under-19-femminile-girone-b-1",
@@ -29695,8 +30057,11 @@
         "ora": "10:30",
         "casa": "ICP NOTTOLINI (LU)",
         "ospite": "VOLLEY CLUB CESENA (FC)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-21",
+          "26-24"
+        ]
       },
       {
         "id": "giov-torneo-under-19-femminile-girone-b-2",
@@ -29706,8 +30071,11 @@
         "ora": "12:00",
         "casa": "SOSUS PALL. SUSEGANA (TV)",
         "ospite": "VOLLEY CLUB CESENA (FC)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-22",
+          "25-20"
+        ]
       },
       {
         "id": "giov-torneo-under-19-femminile-girone-b-3",
@@ -30206,7 +30574,7 @@
         "campionato": "Under 17 Femminile GOLD1",
         "giornata": "3",
         "data": "2027-01-28",
-        "ora": "19:30",
+        "ora": "17:15",
         "casa": "PERUGIA VOLLEY TEAM PALLAVOLO SAN SISTO",
         "ospite": "POLISPORTIVA CLT",
         "risultato": null,
@@ -30563,8 +30931,8 @@
         "id": "giov-under-17-femminile-silver1-1",
         "campionato": "Under 17 Femminile SILVER1",
         "giornata": "1",
-        "data": "2027-01-13",
-        "ora": "18:30",
+        "data": "2027-01-12",
+        "ora": "19:00",
         "casa": "REBELS ASSISI U17",
         "ospite": "NARNI SPORT ACADEMY RUBINO",
         "risultato": null,
@@ -30607,8 +30975,8 @@
         "id": "giov-under-17-femminile-silver1-5",
         "campionato": "Under 17 Femminile SILVER1",
         "giornata": "3",
-        "data": "2027-01-27",
-        "ora": "18:30",
+        "data": "2027-01-26",
+        "ora": "19:00",
         "casa": "REBELS ASSISI U17",
         "ospite": "VOLLEY PONTE FELCINO",
         "risultato": null,
@@ -30831,8 +31199,8 @@
         "id": "giov-under-17-femminile-silver3-5",
         "campionato": "Under 17 Femminile SILVER3",
         "giornata": "3",
-        "data": "2027-01-25",
-        "ora": "00:00",
+        "data": "2027-01-18",
+        "ora": "17:00",
         "casa": "PALLAVOLO CITTA' DI CASTELLO U17 ROSSA",
         "ospite": "SIRIO PALLAVOLO ROSSA",
         "risultato": null,
@@ -35419,74 +35787,6 @@
         "ora": "12:00",
         "casa": "ORVIETO VOLLEY ACADEMY GIALLA",
         "ospite": "MARCONI MONINI PALLAVOLO",
-        "risultato": null,
-        "parziali": []
-      }
-    ],
-    "giov-torneo-under-19-femminile-girone-a": [
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-0",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "09:00",
-        "casa": "PIERALISI JESI (AN)",
-        "ospite": "PALLAVOLO VERSILIA (LU)",
-        "risultato": null,
-        "parziali": []
-      },
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-1",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "10:30",
-        "casa": "MESAGNE VOLLEY (BR)",
-        "ospite": "DEIRON POL. MONASTIER (TV)",
-        "risultato": null,
-        "parziali": []
-      },
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-2",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "12:00",
-        "casa": "DEIRON POL. MONASTIER (TV)",
-        "ospite": "PALLAVOLO VERSILIA (LU)",
-        "risultato": null,
-        "parziali": []
-      },
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-3",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "15:30",
-        "casa": "PIERALISI JESI (AN)",
-        "ospite": "MESAGNE VOLLEY (BR)",
-        "risultato": null,
-        "parziali": []
-      },
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-4",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "17:00",
-        "casa": "PALLAVOLO VERSILIA (LU)",
-        "ospite": "MESAGNE VOLLEY (BR)",
-        "risultato": null,
-        "parziali": []
-      },
-      {
-        "id": "giov-torneo-under-19-femminile-girone-a-5",
-        "campionato": "Torneo Under 19 Femminile Girone A",
-        "giornata": "1",
-        "data": "2026-12-28",
-        "ora": "18:30",
-        "casa": "DEIRON POL. MONASTIER (TV)",
-        "ospite": "PIERALISI JESI (AN)",
         "risultato": null,
         "parziali": []
       }
