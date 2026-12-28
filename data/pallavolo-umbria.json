@@ -1,7 +1,7 @@
 {
-  "aggiornamento": "2026-12-21",
-  "settimana": "21 – 27 dicembre 2026",
-  "commento": "Weekend del 19 e 20 dicembre: 33 gare tra campionati nazionali e Serie C e D, 6 decise al quinto set.",
+  "aggiornamento": "2026-12-28",
+  "settimana": "28 dicembre – 3 gennaio 2027",
+  "commento": "Weekend del 26 e 27 dicembre: 1 gare tra campionati nazionali e Serie C e D.",
   "derby": {
     "titolo": "Derby Città di Castello – Marsciano",
     "nota": "Serie B2 femminile, girone G. All'andata ha vinto Marsciano 3-0.",
@@ -96,6 +96,10 @@
   },
   "archivio": [
     {
+      "settimana": "21 – 27 dicembre 2026",
+      "commento": "Weekend del 19 e 20 dicembre: 33 gare tra campionati nazionali e Serie C e D, 6 decise al quinto set."
+    },
+    {
       "settimana": "14 – 20 dicembre 2026",
       "commento": "Weekend del 12 e 13 dicembre: 31 gare tra campionati nazionali e Serie C e D, 3 decise al quinto set."
     },
@@ -136,63 +140,32 @@
       "commento": "Settimana di avvio per il volley umbro. Tra le donne la Bartoccini ha perso 3-1 a Busto Arsizio e domenica 11 ottobre torna al PalaBarton Energy contro Leonessa Altamura; in B2 si comincia il 17 e 18 ottobre e Città di Castello si è presentata in piazza il 5 ottobre. Tra gli uomini il campionato parte il 18 ottobre, con Sir Susa Scai Perugia a Cuneo e Terni Volley Academy a Sorrento."
     }
   ],
-  "titolo": "Il volley umbro nel weekend del 19 e 20 dicembre: risultati e partite da segnare",
-  "occhiello": "La Settimana Volley · Umbria, 21 – 27 dicembre 2026",
+  "titolo": "Il volley umbro nel weekend del 26 e 27 dicembre: risultati e partite da segnare",
+  "occhiello": "La Settimana Volley · Umbria, 28 dicembre – 3 gennaio 2027",
   "sezioni": [
     {
       "titolo": "",
       "testo": [
-        "Il weekend del 19 e 20 dicembre in breve: 33 gare giocate tra campionati nazionali e Serie C e D, 6 delle quali decise al quinto set.",
-        "La settimana che inizia ha già un appuntamento da segnare: lunedì 21 dicembre, ore 18:00, Amerina Pallavolo – Falasca C.D.A. Narni (Under 14 femminile)."
+        "Il weekend del 26 e 27 dicembre in breve: 1 gare giocate tra campionati nazionali e Serie C e D."
       ]
     },
     {
       "titolo": "A2 femminile, A3 e Serie B",
       "testo": [
-        "Serie A2 femminile: Bartoccini +Energia Perugia ha vinto in trasferta contro Sigel Seap Marsala Volley senza perdere set.",
-        "Serie A3 maschile: Ermgroup Altotevere ha vinto in trasferta contro Bp Termosanitari Ciriè senza perdere set."
+        "Serie A2 femminile: Bartoccini +Energia Perugia ha superato Ferraro Smi Roma Volley senza concedere set."
       ],
       "foto": "/articoli/campionato-nazionale-serie-b-m-gir-e-mvnk58q3.jpg"
     },
     {
-      "titolo": "Serie C",
-      "testo": [
-        "Serie C maschile: 6 gare, 3 vittorie in casa e 5 successi per 3-0. Da ricordare: Italchimici ha vinto in trasferta contro Sir ITS Umbria Academy Assisi senza perdere set; Sir ITS Umbria Academy Perugia ha vinto in trasferta contro Volley Cascia Spoleto senza perdere set.",
-        "Serie C femminile: 6 gare, 4 vittorie in casa e 3 successi per 3-0. Da ricordare: Acqua ai Fiori Spello - Antico Pastificio Umbro ha superato The Galleon Pub Marsciano senza concedere set; Fossato Volley ha avuto la meglio su Amerina Pallavolo per 3-1.",
-        "Tutti i risultati sono nella pagina \"Il weekend in Umbria\"."
-      ],
-      "foto": "/articoli/serie-c-femminile-spello-foligno-conquis-mvnj0m7f.jpg"
-    },
-    {
-      "titolo": "Serie D",
-      "testo": [
-        "Serie D femminile: 12 gare, 7 vittorie in casa e 7 successi per 3-0. Da ricordare: Sirio Perugia ha superato Nuova Pallavolo Gualdo senza concedere set; Rebels Assisi ha avuto la meglio su Narni Sport Academy per 3-1.",
-        "Serie D maschile: 7 gare, 4 vittorie in casa e 3 successi per 3-0. Da ricordare: Sir ITS Umbria Academy Assisi ha vinto in trasferta al tie-break contro Clt Terni (quinto set 15-12); Sir ITS Umbria Academy Perugia ha chiuso i conti con Orvieto Volley Academy in tre set.",
-        "Tutti i risultati sono nella pagina \"Il weekend in Umbria\"."
-      ],
-      "foto": "/news/fb122294509094086532.jpg"
-    },
-    {
       "titolo": "La settimana che inizia",
       "testo": [
-        "Da lunedì 21 a domenica 27 dicembre sono in programma almeno 22 partite tra campionati nazionali e Serie C e D.",
-        "Da tenere d'occhio: lunedì 21 dicembre alle 18:00, Amerina Pallavolo – Falasca C.D.A. Narni (Under 14 femminile); mercoledì 23 dicembre alle 16:30, V. Narni S.A. – Marconi Monini-Terni Va (Under 15 maschile); domenica 27 dicembre alle 17:00, Bartoccini +Energia Perugia – Ferraro Smi Roma Volley (Serie A2 femminile)."
-      ]
-    },
-    {
-      "titolo": "Da segnare in calendario",
-      "elenco": [
-        "Lunedì 21 dicembre, ore 18:00: Amerina Pallavolo – Falasca C.D.A. Narni (Under 14 femminile)",
-        "Mercoledì 23 dicembre, ore 16:30: V. Narni S.A. – Marconi Monini-Terni Va (Under 15 maschile)",
-        "Domenica 27 dicembre, ore 17:00: Bartoccini +Energia Perugia – Ferraro Smi Roma Volley (Serie A2 femminile)",
-        "Domenica 27 dicembre, ore 18:00: Ermgroup Altotevere – Kerakoll Sassuolo (Serie A3 maschile)",
-        "Domenica 27 dicembre, ore 18:00: Viridex Agro Pontino – Terni Volley Academy (Serie A3 maschile)"
+        "Da lunedì 28 a domenica 3 gennaio sono in programma almeno 32 partite tra campionati nazionali e Serie C e D."
       ]
     }
   ],
   "seo": {
-    "metaTitle": "Pallavolo Umbria 21-27 dic 2026: risultati e calendario | PallaVolleyAmo",
-    "metaDescription": "La Settimana Volley in Umbria: com'è andato il weekend del 19 e 20 dicembre e le partite da segnare dal 21 al 27 dicembre.",
+    "metaTitle": "Pallavolo Umbria 28-3 gen 2027: risultati e calendario | PallaVolleyAmo",
+    "metaDescription": "La Settimana Volley in Umbria: com'è andato il weekend del 26 e 27 dicembre e le partite da segnare dal 28 al 3 gennaio.",
     "tag": [
       "pallavolo umbria",
       "serie c pallavolo umbria",
