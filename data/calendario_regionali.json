@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:07:43.414777+00:00",
+  "generatedAt": "2026-12-29T13:21:23.061859+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -247,6 +247,26 @@
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95096&SId=&PId=7323&btFiltro=CERCA"
     },
     {
+      "id": "giov-torneo-under-15-femminile-finale-7-8",
+      "nome": "Torneo Under 15 Femminile FINALE 7/8",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95097&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-15-femminile-finale-5-6",
+      "nome": "Torneo Under 15 Femminile FINALE 5/6",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95098&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-15-femminile-finale-3-4",
+      "nome": "Torneo Under 15 Femminile FINALE 3/4",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95099&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-15-femminile-finale-1-2",
+      "nome": "Torneo Under 15 Femminile FINALE 1/2",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95100&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
       "id": "giov-torneo-under-17-femminile-girone-lab-round",
       "nome": "Torneo Under 17 Femminile Girone Lab Round",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95197&SId=&PId=7323&btFiltro=CERCA"
@@ -257,6 +277,11 @@
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95198&SId=&PId=7323&btFiltro=CERCA"
     },
     {
+      "id": "giov-torneo-under-17-femminile-finale-3-4",
+      "nome": "Torneo Under 17 Femminile FINALE 3/4",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95199&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
       "id": "giov-torneo-under-17-femminile-finale-5-7",
       "nome": "Torneo Under 17 Femminile FINALE 5/7",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95200&SId=&PId=7323&btFiltro=CERCA"
@@ -265,6 +290,11 @@
       "id": "giov-torneo-under-17-femminile-finale-8-10",
       "nome": "Torneo Under 17 Femminile FINALE 8/10",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95201&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-17-femminile-finale-1-2",
+      "nome": "Torneo Under 17 Femminile FINALE 1/2",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95202&SId=&PId=7323&btFiltro=CERCA"
     },
     {
       "id": "giov-torneo-under-19-femminile-girone-a",
@@ -285,6 +315,26 @@
       "id": "giov-torneo-under-19-femminile-semifinali-1-4",
       "nome": "Torneo Under 19 Femminile SEMIFINALI 1/4",
       "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95294&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-19-femminile-finale-7-8",
+      "nome": "Torneo Under 19 Femminile FINALE 7/8",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95295&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-19-femminile-finale-5-6",
+      "nome": "Torneo Under 19 Femminile FINALE 5/6",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95296&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-19-femminile-finale-3-4",
+      "nome": "Torneo Under 19 Femminile FINALE 3/4",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95297&SId=&PId=7323&btFiltro=CERCA"
+    },
+    {
+      "id": "giov-torneo-under-19-femminile-finale-1-2",
+      "nome": "Torneo Under 19 Femminile FINALE 1/2",
+      "url": "https://umbria.portalefipav.net/risultati-classifiche.aspx?ComitatoId=30&StId=2410&DataDa=&StatoGara=&CId=95298&SId=&PId=7323&btFiltro=CERCA"
     },
     {
       "id": "giov-under-19-femminile-gold",
@@ -29718,8 +29768,11 @@
         "ora": "09:00",
         "casa": "VOLLEY 4 STRADE (RI)",
         "ospite": "BARGA COPPO TEAM (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "11-25",
+          "8-25"
+        ]
       },
       {
         "id": "giov-torneo-under-15-femminile-girone-9-12-3",
@@ -29729,8 +29782,12 @@
         "ora": "10:30",
         "casa": "ROMA VOLLEY (RM)",
         "ospite": "MESAGNE VOLLEY (BR)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 1",
+        "parziali": [
+          "14-25",
+          "25-23",
+          "16-14"
+        ]
       },
       {
         "id": "giov-torneo-under-15-femminile-girone-9-12-4",
@@ -29740,8 +29797,12 @@
         "ora": "12:00",
         "casa": "VOLLEY 4 STRADE (RI)",
         "ospite": "MESAGNE VOLLEY (BR)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-23",
+          "23-25",
+          "10-15"
+        ]
       },
       {
         "id": "giov-torneo-under-15-femminile-girone-9-12-5",
@@ -29823,8 +29884,11 @@
         "ora": "09:00",
         "casa": "PALLAVOLO VERSILIA (LU)",
         "ospite": "AMBRA CAV. PONTEDERA (PI)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "6-25",
+          "13-25"
+        ]
       },
       {
         "id": "giov-torneo-under-15-femminile-semifinali-5-8-1",
@@ -29834,8 +29898,11 @@
         "ora": "09:00",
         "casa": "LUPI SANTA CROCE (PI)",
         "ospite": "ORVIETO V. ACADEMY (TR)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "20-25",
+          "13-25"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-semifinali-1-4": [
@@ -29847,8 +29914,11 @@
         "ora": "10:30",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "SOSUS PALL. SUSEGANA (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "12-25",
+          "16-25"
+        ]
       },
       {
         "id": "giov-torneo-under-15-femminile-semifinali-1-4-1",
@@ -29858,6 +29928,67 @@
         "ora": "10:30",
         "casa": "PIERALISI JESI (AN)",
         "ospite": "EMPOLI PALLAVOLO (FI)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-11",
+          "25-20"
+        ]
+      }
+    ],
+    "giov-torneo-under-15-femminile-finale-7-8": [
+      {
+        "id": "giov-torneo-under-15-femminile-finale-7-8-0",
+        "campionato": "Torneo Under 15 Femminile FINALE 7/8",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "PALLAVOLO VERSILIA (LU)",
+        "ospite": "LUPI SANTA CROCE (PI)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-21",
+          "25-13"
+        ]
+      }
+    ],
+    "giov-torneo-under-15-femminile-finale-5-6": [
+      {
+        "id": "giov-torneo-under-15-femminile-finale-5-6-0",
+        "campionato": "Torneo Under 15 Femminile FINALE 5/6",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "AMBRA CAV. PONTEDERA (PI)",
+        "ospite": "ORVIETO V. ACADEMY (TR)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "26-28",
+          "26-28"
+        ]
+      }
+    ],
+    "giov-torneo-under-15-femminile-finale-3-4": [
+      {
+        "id": "giov-torneo-under-15-femminile-finale-3-4-0",
+        "campionato": "Torneo Under 15 Femminile FINALE 3/4",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "14:30",
+        "casa": "VIANDER ACTON BASTIA (PG)",
+        "ospite": "EMPOLI PALLAVOLO (FI)",
+        "risultato": null,
+        "parziali": []
+      }
+    ],
+    "giov-torneo-under-15-femminile-finale-1-2": [
+      {
+        "id": "giov-torneo-under-15-femminile-finale-1-2-0",
+        "campionato": "Torneo Under 15 Femminile FINALE 1/2",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "15:00",
+        "casa": "SOSUS PALL. SUSEGANA (TV)",
+        "ospite": "PIERALISI JESI (AN)",
         "risultato": null,
         "parziali": []
       }
@@ -30087,8 +30218,11 @@
         "ora": "09:00",
         "casa": "ACADEMY FIAMMA TORRESE (NA)",
         "ospite": "LUPI SANTA CROCE (PI)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-13",
+          "25-10"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-semifinali-1-4-1",
@@ -30098,8 +30232,28 @@
         "ora": "10:30",
         "casa": "ALEMATIC BUGGIANO (PT)",
         "ospite": "SOSUS SUSEGANA VERDE (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-20",
+          "11-25",
+          "9-15"
+        ]
+      }
+    ],
+    "giov-torneo-under-17-femminile-finale-3-4": [
+      {
+        "id": "giov-torneo-under-17-femminile-finale-3-4-0",
+        "campionato": "Torneo Under 17 Femminile FINALE 3/4",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "LUPI SANTA CROCE (PI)",
+        "ospite": "ALEMATIC BUGGIANO (PT)",
+        "risultato": "0 - 2",
+        "parziali": [
+          "10-25",
+          "19-25"
+        ]
       }
     ],
     "giov-torneo-under-17-femminile-finale-5-7": [
@@ -30111,8 +30265,11 @@
         "ora": "09:00",
         "casa": "PALLAVOLO VERSILIA (LU)",
         "ospite": "SOSUS SUSEGANA GIALLA (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "22-25",
+          "19-25"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-finale-5-7-1",
@@ -30122,8 +30279,12 @@
         "ora": "10:30",
         "casa": "LAGUNA VOLLEY (VE)",
         "ospite": "SOSUS SUSEGANA GIALLA (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-23",
+          "16-25",
+          "9-15"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-finale-5-7-2",
@@ -30133,8 +30294,12 @@
         "ora": "12:00",
         "casa": "PALLAVOLO VERSILIA (LU)",
         "ospite": "LAGUNA VOLLEY (VE)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "19-25",
+          "27-25",
+          "13-15"
+        ]
       }
     ],
     "giov-torneo-under-17-femminile-finale-8-10": [
@@ -30146,8 +30311,11 @@
         "ora": "09:00",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "BORGOROSSO RAVENNA (RA)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-8",
+          "25-8"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-finale-8-10-1",
@@ -30157,8 +30325,11 @@
         "ora": "10:30",
         "casa": "PIEVE MONTEBIANCO (PT)",
         "ospite": "BORGOROSSO RAVENNA (RA)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-21",
+          "25-8"
+        ]
       },
       {
         "id": "giov-torneo-under-17-femminile-finale-8-10-2",
@@ -30168,6 +30339,22 @@
         "ora": "12:00",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "PIEVE MONTEBIANCO (PT)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-9",
+          "25-11"
+        ]
+      }
+    ],
+    "giov-torneo-under-17-femminile-finale-1-2": [
+      {
+        "id": "giov-torneo-under-17-femminile-finale-1-2-0",
+        "campionato": "Torneo Under 17 Femminile FINALE 1/2",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "16:30",
+        "casa": "ACADEMY FIAMMA TORRESE (NA)",
+        "ospite": "SOSUS SUSEGANA VERDE (TV)",
         "risultato": null,
         "parziali": []
       }
@@ -30356,8 +30543,12 @@
         "ora": "09:00",
         "casa": "MESAGNE VOLLEY (BR)",
         "ospite": "PALL. CASTELFERRETTI (AN)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-14",
+          "20-25",
+          "12-15"
+        ]
       },
       {
         "id": "giov-torneo-under-19-femminile-semifinali-5-8-1",
@@ -30367,8 +30558,11 @@
         "ora": "09:00",
         "casa": "VOLLEY CLUB CESENA (FC)",
         "ospite": "DEIRON POL. MONASTIER (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-15",
+          "25-16"
+        ]
       }
     ],
     "giov-torneo-under-19-femminile-semifinali-1-4": [
@@ -30380,8 +30574,11 @@
         "ora": "10:30",
         "casa": "PIERALISI JESI (AN)",
         "ospite": "SOSUS PALL. SUSEGANA (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-20",
+          "25-20"
+        ]
       },
       {
         "id": "giov-torneo-under-19-femminile-semifinali-1-4-1",
@@ -30390,6 +30587,69 @@
         "data": "2026-12-29",
         "ora": "10:30",
         "casa": "ICP NOTTOLINI (LU)",
+        "ospite": "PALLAVOLO VERSILIA (LU)",
+        "risultato": "1 - 2",
+        "parziali": [
+          "25-20",
+          "19-25",
+          "10-15"
+        ]
+      }
+    ],
+    "giov-torneo-under-19-femminile-finale-7-8": [
+      {
+        "id": "giov-torneo-under-19-femminile-finale-7-8-0",
+        "campionato": "Torneo Under 19 Femminile FINALE 7/8",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "MESAGNE VOLLEY (BR)",
+        "ospite": "DEIRON POL. MONASTIER (TV)",
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-23",
+          "25-13"
+        ]
+      }
+    ],
+    "giov-torneo-under-19-femminile-finale-5-6": [
+      {
+        "id": "giov-torneo-under-19-femminile-finale-5-6-0",
+        "campionato": "Torneo Under 19 Femminile FINALE 5/6",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "12:00",
+        "casa": "PALL. CASTELFERRETTI (AN)",
+        "ospite": "VOLLEY CLUB CESENA (FC)",
+        "risultato": "2 - 1",
+        "parziali": [
+          "21-25",
+          "27-25",
+          "16-14"
+        ]
+      }
+    ],
+    "giov-torneo-under-19-femminile-finale-3-4": [
+      {
+        "id": "giov-torneo-under-19-femminile-finale-3-4-0",
+        "campionato": "Torneo Under 19 Femminile FINALE 3/4",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "15:00",
+        "casa": "SOSUS PALL. SUSEGANA (TV)",
+        "ospite": "ICP NOTTOLINI (LU)",
+        "risultato": null,
+        "parziali": []
+      }
+    ],
+    "giov-torneo-under-19-femminile-finale-1-2": [
+      {
+        "id": "giov-torneo-under-19-femminile-finale-1-2-0",
+        "campionato": "Torneo Under 19 Femminile FINALE 1/2",
+        "giornata": "1",
+        "data": "2026-12-29",
+        "ora": "18:00",
+        "casa": "PIERALISI JESI (AN)",
         "ospite": "PALLAVOLO VERSILIA (LU)",
         "risultato": null,
         "parziali": []
