@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:18:46.829188+00:00",
+  "generatedAt": "2026-12-30T01:52:30.707289+00:00",
   "matches": [
     {
       "id": "131689855",
@@ -160,8 +160,8 @@
       "giornata": "Giornata 3",
       "home": "ROMA VOLLEY (RM)",
       "away": "BARGA COPPO TEAM (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131689868",
@@ -259,8 +259,8 @@
       "giornata": "Giornata 1",
       "home": "VIANDER ACTON BASTIA (PG)",
       "away": "EMPOLI PALLAVOLO (FI)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "1-2",
+      "status": "disputata"
     },
     {
       "id": "131689884",
@@ -268,8 +268,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "PIERALISI JESI (AN)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-1",
+      "status": "disputata"
     },
     {
       "id": "131690516",
@@ -493,8 +493,8 @@
       "giornata": "Giornata 1",
       "home": "ACADEMY FIAMMA TORRESE (NA)",
       "away": "SOSUS SUSEGANA VERDE (TV)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131691935",
@@ -664,8 +664,8 @@
       "giornata": "Giornata 1",
       "home": "SOSUS PALL. SUSEGANA (TV)",
       "away": "ICP NOTTOLINI (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "0-2",
+      "status": "disputata"
     },
     {
       "id": "131691954",
@@ -673,8 +673,8 @@
       "giornata": "Giornata 1",
       "home": "PIERALISI JESI (AN)",
       "away": "PALLAVOLO VERSILIA (LU)",
-      "score": "da disputare",
-      "status": "in programma"
+      "score": "2-0",
+      "status": "disputata"
     },
     {
       "id": "131626791",

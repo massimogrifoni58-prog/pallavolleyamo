@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:21:23.061859+00:00",
+  "generatedAt": "2026-12-30T01:49:12.789466+00:00",
   "campionati": [
     {
       "id": "serie-c-maschile",
@@ -29812,8 +29812,11 @@
         "ora": "14:30",
         "casa": "ROMA VOLLEY (RM)",
         "ospite": "BARGA COPPO TEAM (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "9-25",
+          "18-25"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-quarti-di-finale": [
@@ -29976,8 +29979,12 @@
         "ora": "14:30",
         "casa": "VIANDER ACTON BASTIA (PG)",
         "ospite": "EMPOLI PALLAVOLO (FI)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "1 - 2",
+        "parziali": [
+          "21-25",
+          "25-19",
+          "13-15"
+        ]
       }
     ],
     "giov-torneo-under-15-femminile-finale-1-2": [
@@ -29989,8 +29996,12 @@
         "ora": "15:00",
         "casa": "SOSUS PALL. SUSEGANA (TV)",
         "ospite": "PIERALISI JESI (AN)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 1",
+        "parziali": [
+          "25-10",
+          "20-25",
+          "16-14"
+        ]
       }
     ],
     "giov-torneo-under-17-femminile-girone-lab-round": [
@@ -30355,8 +30366,11 @@
         "ora": "16:30",
         "casa": "ACADEMY FIAMMA TORRESE (NA)",
         "ospite": "SOSUS SUSEGANA VERDE (TV)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-19",
+          "25-20"
+        ]
       }
     ],
     "giov-torneo-under-19-femminile-girone-a": [
@@ -30638,8 +30652,11 @@
         "ora": "15:00",
         "casa": "SOSUS PALL. SUSEGANA (TV)",
         "ospite": "ICP NOTTOLINI (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "0 - 2",
+        "parziali": [
+          "25-27",
+          "23-25"
+        ]
       }
     ],
     "giov-torneo-under-19-femminile-finale-1-2": [
@@ -30651,8 +30668,11 @@
         "ora": "18:00",
         "casa": "PIERALISI JESI (AN)",
         "ospite": "PALLAVOLO VERSILIA (LU)",
-        "risultato": null,
-        "parziali": []
+        "risultato": "2 - 0",
+        "parziali": [
+          "25-16",
+          "25-13"
+        ]
       }
     ],
     "giov-under-19-femminile-gold": [
