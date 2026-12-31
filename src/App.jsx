@@ -1297,7 +1297,7 @@ function HomePage({ latestNews = [] }) {
 
       </div>     
       <InUnClic ultimo={!inPausaEstiva ? risultatiCard[0] : null} tc={tcR} />
-      <AuguriNataleHome />
+      <AuguriAnnoNuovoHome />
       <CaroselloNotizie />
       <AvvisoApp />
       <RiepilogoWeekendHome />
@@ -7671,21 +7671,21 @@ function InvitoIscrizione({ testo }) {
   );
 }
 
-// Auguri di Natale in homepage: visibile fino al 6 gennaio 2027 compreso, poi sparisce da solo
-function AuguriNataleHome() {
+// Auguri di buon 2027 in homepage: visibile fino al 6 gennaio 2027 compreso, poi sparisce da solo
+function AuguriAnnoNuovoHome() {
   const oggi = new Date();
   const iso = oggi.getFullYear() + "-" + String(oggi.getMonth() + 1).padStart(2, "0") + "-" + String(oggi.getDate()).padStart(2, "0");
   if (iso > "2027-01-06") return null;
   return (
-    <section className="auguri-natale" aria-label="Auguri di Natale">
-      <div className="auguri-natale__video">
-        <video src="/natale/auguri-2026.mp4" poster="/natale/auguri-2026.jpg" autoPlay muted loop playsInline controls preload="metadata" />
+    <section className="auguri-anno" aria-label="Auguri di buon 2027">
+      <div className="auguri-anno__video">
+        <video src="/capodanno/auguri-2027.mp4" poster="/capodanno/auguri-2027.jpg" autoPlay muted loop playsInline controls preload="metadata" />
       </div>
-      <div className="auguri-natale__testo">
-        <p className="auguri-natale__kicker">Buone feste</p>
-        <h2 className="auguri-natale__titolo">Buon Natale dalla pallavolo umbra</h2>
-        <p className="auguri-natale__frase">Grazie a squadre, società, allenatori e tifosi che seguono PallaVolleyAmo ogni settimana. Appuntamento in palestra per un 2027 di grande volley.</p>
-        <p className="auguri-natale__firma">PallaVolleyAmo</p>
+      <div className="auguri-anno__testo">
+        <p className="auguri-anno__kicker">Buon anno</p>
+        <h2 className="auguri-anno__titolo">Buon 2027 alla pallavolo umbra</h2>
+        <p className="auguri-anno__frase">Il tabellone segna un anno nuovo: auguri a squadre, società, allenatori, arbitri e tifosi. Appuntamento in palestra per un 2027 di grande volley.</p>
+        <p className="auguri-anno__firma">PallaVolleyAmo</p>
       </div>
     </section>
   );
