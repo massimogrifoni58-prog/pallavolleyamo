@@ -2679,6 +2679,17 @@ main {
   justify-content: center;
 }
 
+/* Logo PVA nell'intestazione delle pagine, sopra il titolo */
+.campionati-hero__overlay::before {
+  content: "";
+  flex: none;
+  width: 84px;
+  aspect-ratio: 1;
+  margin-bottom: 0.6rem;
+  background: url('/logo-pva-nuovo-192.png') center / contain no-repeat;
+}
+.campionati-hero__overlay { text-align: center; }
+
 .campionati-hero__titolo {
   font-family: "Bebas Neue", sans-serif;
   font-size: 2.5rem;
