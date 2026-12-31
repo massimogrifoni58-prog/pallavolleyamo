@@ -2686,9 +2686,13 @@ main {
   width: 84px;
   aspect-ratio: 1;
   margin-bottom: 0.6rem;
+  transform: translateX(1.5%); /* centra il cerchio: la gamba della A esce a destra */
   background: url('/logo-pva-nuovo-192.png') center / contain no-repeat;
 }
 .campionati-hero__overlay { text-align: center; }
+/* Compensano lo spazio dopo l'ultima lettera, che sposta la scritta a sinistra */
+.campionati-hero__overlay .campionati-hero__titolo { padding-left: 0.08em; }
+.campionati-hero__overlay .campionati-hero__sub { padding-left: 0.1em; }
 
 .campionati-hero__titolo {
   font-family: "Bebas Neue", sans-serif;

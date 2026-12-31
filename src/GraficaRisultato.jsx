@@ -123,21 +123,9 @@ async function preparaGrafica(canvas, formato, opz = {}) {
   // Logo e nome del sito
   const lato = opz.lato || (storia ? 170 : 130);
   if (logo) {
-    // Il PNG ha gli angoli bianchi: si ritaglia solo il cerchio del logo
-    const lx = W / 2 - lato / 2;
-    const k = lato / logo.width;
-    const cx = lx + 263 * k, cy = y0 + 256 * k, r = 221 * k;
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, 0, Math.PI * 2);
-    ctx.clip();
-    ctx.drawImage(logo, lx, y0, lato, lato);
-    ctx.restore();
-    ctx.beginPath();
-    ctx.arc(cx, cy, r + 2, 0, Math.PI * 2);
-    ctx.strokeStyle = ORO;
-    ctx.lineWidth = 4;
-    ctx.stroke();
+    // Il cerchio nel PNG sta un filo a sinistra (la gamba della A esce a destra):
+    // si centra il cerchio, cosi' resta allineato alla scritta sotto
+    ctx.drawImage(logo, W / 2 - lato * 0.4873, y0, lato, lato);
   }
   ctx.textBaseline = "middle";
   ctx.font = '50px "Bebas Neue", Impact, sans-serif';
