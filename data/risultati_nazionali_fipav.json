@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:33:20.077956+00:00",
+  "generatedAt": "2026-12-31T01:38:06.722320+00:00",
   "matches": [
     {
       "id": "lva2-3202",
@@ -482,10 +482,22 @@
       "ora": "17:30"
     },
     {
+      "id": "fp11273",
+      "competition": "Serie B2 Girone G",
+      "giornata": "Giornata",
+      "home": "PALLAV. CITTA' DI CASTELLO",
+      "away": "A.COP.LAT. PORCARI VOLLEY",
+      "score": "da disputare",
+      "status": "in programma",
+      "data": "09/01/2027 ore 18:30",
+      "dataIso": "2027-01-09",
+      "ora": "18:30"
+    },
+    {
       "id": "fp11076",
       "competition": "Serie B2 Girone F",
       "giornata": "Giornata",
-      "home": "STARVOLLEY CITTA' DI CAST.",
+      "home": "FEMAC TRESTINA VOLLEY",
       "away": "MY MECH CERVIA VOLLEY",
       "score": "da disputare",
       "status": "in programma",
