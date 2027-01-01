@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:05:49.534913+00:00",
+  "generatedAt": "2027-01-01T13:28:01.949764+00:00",
   "soggetti": [
     {
       "id": "sir-perugia",
@@ -35,16 +35,8 @@
   "news": {
     "sir-perugia": [
       {
-        "title": "Ultimo dell’anno in palestra per i Block Devils. Al lavoro tra gratitudine e orgoglio per i successi del gruppo",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374237fe4541c8900e556dc63a462e&url=https%3a%2f%2flnx.tifogrifo.com%2fultimo-dellanno-in-palestra-per-i-block-devils-al-lavoro-tra-gratitudine-e-orgoglio-per-i-successi-del-gruppo%2f258718%2f&c=13688135368924972888&mkt=it-it",
-        "pubDate": "Thu, 31 Dec 2026 08:49:00 GMT",
-        "source": "lnx.tifogrifo.com",
-        "image": null,
-        "url": "https://lnx.tifogrifo.com/ultimo-dellanno-in-palestra-per-i-block-devils-al-lavoro-tra-gratitudine-e-orgoglio-per-i-successi-del-gruppo/258718/"
-      },
-      {
         "title": "La Sir Perugia punta Roma: Monza ko (3-0) e pass per la Final Four di Coppa Italia",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374237fe4541c8900e556dc63a462e&url=https%3a%2f%2fwww.ilmessaggero.it%2fumbria%2fla_sir_perugia_punta_roma_monza_ko_3_0_pass_la_final_four_di_coppa_italia-9978969.html&c=12870137995197376348&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9db59db4747aaecc6b7f6441ff9&url=https%3a%2f%2fwww.ilmessaggero.it%2fumbria%2fla_sir_perugia_punta_roma_monza_ko_3_0_pass_la_final_four_di_coppa_italia-9978969.html&c=12870137995197376348&mkt=it-it",
         "pubDate": "Thu, 31 Dec 2026 00:57:00 GMT",
         "source": "ilmessaggero.it",
         "image": null,
@@ -52,7 +44,7 @@
       },
       {
         "title": "Volley, superlega. Sir Perugia, altro dominio assoluto. Conquistata la Final Four di Coppa",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374237fe4541c8900e556dc63a462e&url=https%3a%2f%2fsport.quotidiano.net%2flocale%2fvolley%2fvolley-superlega-sir-perugia-altro-985bed42&c=16889198492547009273&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9db59db4747aaecc6b7f6441ff9&url=https%3a%2f%2fsport.quotidiano.net%2flocale%2fvolley%2fvolley-superlega-sir-perugia-altro-985bed42&c=16889198492547009273&mkt=it-it",
         "pubDate": "Thu, 31 Dec 2026 00:21:00 GMT",
         "source": "sport.quotidiano.net",
         "image": null,
@@ -60,7 +52,7 @@
       },
       {
         "title": "La Sir stacca il pass per la final four di Coppa Italia",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374237fe4541c8900e556dc63a462e&url=https%3a%2f%2fwww.rainews.it%2ftgr%2fumbria%2farticoli%2f2026%2f12%2fla-sir-stacca-il-pass-per-la-final-four-di-coppa-italia--9d924be7-007b-4e1a-8b22-66edcab2a3a2.html&c=7299460466139047986&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9db59db4747aaecc6b7f6441ff9&url=https%3a%2f%2fwww.rainews.it%2ftgr%2fumbria%2farticoli%2f2026%2f12%2fla-sir-stacca-il-pass-per-la-final-four-di-coppa-italia--9d924be7-007b-4e1a-8b22-66edcab2a3a2.html&c=7299460466139047986&mkt=it-it",
         "pubDate": "Wed, 30 Dec 2026 14:14:00 GMT",
         "source": "rainews.it",
         "image": null,
@@ -73,6 +65,14 @@
         "source": "PerugiaToday",
         "image": null,
         "url": "https://www.perugiatoday.it/sport/volley/coppa-italia-sir-monza-30-12-2026-curiosita-dove-seguire-sfida-diretta.html"
+      },
+      {
+        "title": "Troppa Sir per Monza, Perugia accede alle final four di Coppa Italia",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9db59db4747aaecc6b7f6441ff9&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2ftroppa-sir-per-monza-perugia-accede-alle-final-four-di-coppa-italia%2f&c=704788140976571635&mkt=it-it",
+        "pubDate": "Tue, 29 Dec 2026 16:00:00 GMT",
+        "source": "umbriatv.com",
+        "image": null,
+        "url": "https://www.umbriatv.com/notizie/sport/volley/troppa-sir-per-monza-perugia-accede-alle-final-four-di-coppa-italia/"
       }
     ],
     "bartoccini": [
@@ -94,6 +94,15 @@
         "url": "https://www.ivolleymagazine.it/2026/12/30/pallavolo-a2f-futura-giovani-busto-arsizio-vs-monviso-volley-foto-di-stefano-moroni/"
       },
       {
+        "title": "Futura Giovani Busto Arsizio - Lega Volley Femminile",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3NBQS1vTkpqR19jc2ZiR00wYmFIYXNUZFRYUmRfV29uTVZBVGdTaldpSlFHcVJCVzdLN2JVb01jM0FNbmFibDB5QUc5MGdQNG5mZXFacVFIUzF6Yk5FUXc0Uktxa1drdGlSbU90d1pQYjg1eWFDX041cU5GUlFIUGEzeVloM3pZdTlUWnRnUGY0YW8?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 15:58:11 GMT",
+        "source": "Lega Volley Femminile",
+        "image": null,
+        "avversaria": "Futuragiovani Busto Arsizio",
+        "url": "https://www.legavolleyfemminile.it/club/erreci-busto-arsizio/710856/photogallery/?lang=en"
+      },
+      {
         "title": "Pallavolo A2F – Busto Arsizio non conosce ostacoli: 7ma vittoria di fila e secondo posto in solitaria - iVolley Magazine",
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZy1iZFVjMlZuTzd4SDRyUzJkX0N0WEdjcnZKQ196OHNyam5MSldoV2kwZ0tWMVljaE9rNlg5ZVVZeWEwWUdaNUlLOXlJRHRPYzZ4U3hueVFaamtJWVdFcnpwTURpUUlvZWVXWURxQWxVdXprQ3RSRGEzZGdyNDFjb2pKekVweGxGT010aXNlaDRNOG5CNHJ1OXlHbHpCRHV5WDBOc0VXblFfSXJCQTVuY0M2dGRsZkFzSElZVlZIUlo0emRoTjRma0dSRTVFMi11bUctaWJxTTI?oc=5",
         "pubDate": "Mon, 28 Dec 2026 08:28:07 GMT",
@@ -111,17 +120,8 @@
         "url": "https://www.perugiatoday.it/sport/volley/serie-a2-bartoccini-sfodera-garra-regola-roma-3-0.html"
       },
       {
-        "title": "Pallavolo: La Erreci Futura Busto Arsizio piega Monviso 3-2",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374238c6624e9397319f6c9edee6d8&url=https%3a%2f%2fwww.rete55.it%2fnotizie%2fsport-r55%2fpallavolo-la-erreci-futura-busto-arsizio-piega-monviso-3-2%2f&c=5915013605999728256&mkt=it-it",
-        "pubDate": "Sun, 27 Dec 2026 16:00:00 GMT",
-        "source": "rete55.it",
-        "image": null,
-        "avversaria": "Futuragiovani Busto Arsizio",
-        "url": "https://www.rete55.it/notizie/sport-r55/pallavolo-la-erreci-futura-busto-arsizio-piega-monviso-3-2/"
-      },
-      {
         "title": "Le Black Angels domano le lupacchiotte (3-0)",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3742386a12436a96f025ec09e37475&url=https%3a%2f%2fwww.legavolleyfemminile.it%2fle-black-angels-domano-le-lupacchiotte-3-0%2f&c=12903800645043892686&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9dcbc684d42832ee98969f9a0ef&url=https%3a%2f%2fwww.legavolleyfemminile.it%2fle-black-angels-domano-le-lupacchiotte-3-0%2f&c=12903800645043892686&mkt=it-it",
         "pubDate": "Sat, 26 Dec 2026 16:00:00 GMT",
         "source": "legavolleyfemminile.it",
         "image": null,
@@ -129,7 +129,7 @@
       },
       {
         "title": "Black Angels Perugia, Antonio Bartoccini: “Il pallino è in mano nostra”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3742386a12436a96f025ec09e37475&url=https%3a%2f%2fwww.umbriadomani.it%2fsport%2fblack-angels-perugia-antonio-bartoccini-il-pallino-e-in-mano-nostra-352709%2f&c=10962883885288747007&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9dcbc684d42832ee98969f9a0ef&url=https%3a%2f%2fwww.umbriadomani.it%2fsport%2fblack-angels-perugia-antonio-bartoccini-il-pallino-e-in-mano-nostra-352709%2f&c=10962883885288747007&mkt=it-it",
         "pubDate": "Thu, 24 Dec 2026 01:44:00 GMT",
         "source": "umbriadomani.it",
         "image": null,
@@ -137,7 +137,7 @@
       },
       {
         "title": "Black Angels, Bartoccini: “Il pallino è in mano nostra”",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3742386a12436a96f025ec09e37475&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2fblack-angels-bartoccini-il-pallino-e-in-mano-nostra%2f&c=6207612327358985532&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9dcbc684d42832ee98969f9a0ef&url=https%3a%2f%2fwww.umbriatv.com%2fnotizie%2fsport%2fvolley%2fblack-angels-bartoccini-il-pallino-e-in-mano-nostra%2f&c=6207612327358985532&mkt=it-it",
         "pubDate": "Wed, 23 Dec 2026 09:58:00 GMT",
         "source": "umbriatv.com",
         "image": null,
@@ -146,24 +146,24 @@
     ],
     "tva": [
       {
-        "title": "Terni Volley Academy, rimonta vincente: Modica battuta 3-1",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374239317c4c73a9c5565f7df933db&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-modica-3-1-rimonta-121536&c=16586061476252352182&mkt=it-it",
-        "pubDate": "Thu, 31 Dec 2026 01:00:00 GMT",
-        "source": "ternananews.it",
-        "image": null,
-        "url": "https://www.ternananews.it/non-solo-calcio/terni-volley-academy-modica-3-1-rimonta-121536"
-      },
-      {
         "title": "Terni Volley Academy, l’appello di Biribanti: «Rischiamo di non finire il campionato. Aiutateci a non perdere la Serie A»",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374239317c4c73a9c5565f7df933db&url=https%3a%2f%2fwww.ternilife.com%2f2026%2f12%2f31%2fterni-volley-academy-lappello-di-biribanti-rischiamo-di-non-finire-il-campionato-aiutateci-a-non-perdere-la-serie-a%2f&c=3809184899843856443&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9de72384d36aa94ad219fd1d7d1&url=https%3a%2f%2fwww.ternilife.com%2f2026%2f12%2f31%2fterni-volley-academy-lappello-di-biribanti-rischiamo-di-non-finire-il-campionato-aiutateci-a-non-perdere-la-serie-a%2f&c=3809184899843856443&mkt=it-it",
         "pubDate": "Wed, 30 Dec 2026 16:00:00 GMT",
         "source": "ternilife.com",
         "image": null,
         "url": "https://www.ternilife.com/2026/12/31/terni-volley-academy-lappello-di-biribanti-rischiamo-di-non-finire-il-campionato-aiutateci-a-non-perdere-la-serie-a/"
       },
       {
+        "title": "Terni Volley Academy contro Plus Volleyball Agro Pontino: Capogrossi «Vogliamo dare continuità alla vittoria»",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9de72384d36aa94ad219fd1d7d1&url=https%3a%2f%2fwww.ternilife.com%2f2026%2f12%2f30%2fterni-volley-academy-contro-plus-volleyball-agro-pontino-capogrossi-vogliamo-dare-continuita-alla-vittoria%2f&c=1461754668712515948&mkt=it-it",
+        "pubDate": "Tue, 29 Dec 2026 16:00:00 GMT",
+        "source": "ternilife.com",
+        "image": null,
+        "url": "https://www.ternilife.com/2026/12/30/terni-volley-academy-contro-plus-volleyball-agro-pontino-capogrossi-vogliamo-dare-continuita-alla-vittoria/"
+      },
+      {
         "title": "Terni Volley Academy sull'orlo del baratro: scatta il crowdfunding per salvare la stagione",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374239317c4c73a9c5565f7df933db&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-orlo-baratro-scatta-crowdfunding-salvare-stagione-121935&c=12460553625102598495&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9de72384d36aa94ad219fd1d7d1&url=https%3a%2f%2fwww.ternananews.it%2fnon-solo-calcio%2fterni-volley-academy-orlo-baratro-scatta-crowdfunding-salvare-stagione-121935&c=12460553625102598495&mkt=it-it",
         "pubDate": "Sun, 27 Dec 2026 10:00:00 GMT",
         "source": "ternananews.it",
         "image": null,
@@ -171,7 +171,7 @@
       },
       {
         "title": "Terni Volley Academy, Biribanti: appello per salvare Serie A",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b374239317c4c73a9c5565f7df933db&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-biribanti-appello-serie-a-661373%2f&c=6527335837423103712&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9de72384d36aa94ad219fd1d7d1&url=https%3a%2f%2fwww.umbriajournal.com%2fsport%2fterni-volley-academy-biribanti-appello-serie-a-661373%2f&c=6527335837423103712&mkt=it-it",
         "pubDate": "Wed, 23 Dec 2026 03:53:00 GMT",
         "source": "umbriajournal.com",
         "image": null,
@@ -189,7 +189,7 @@
       },
       {
         "title": "Pallavolo A3M – La Negrini Acqui Terme, rilanciata dalla vittoria con Mantova affronta 2 volte la ErmGroup Altotevere",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37423a0ac242cc9d863a3329b7c972&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f31%2fpallavolo-a3m-la-negrini-acqui-terme-rilanciata-dalla-vittoria-con-mantova-affronta-2-volte-la-ermgroup-altotevere%2f&c=16676838896179064856&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9dead31495d8d13563cd81cd3d9&url=https%3a%2f%2fwww.ivolleymagazine.it%2f2026%2f12%2f31%2fpallavolo-a3m-la-negrini-acqui-terme-rilanciata-dalla-vittoria-con-mantova-affronta-2-volte-la-ermgroup-altotevere%2f&c=16676838896179064856&mkt=it-it",
         "pubDate": "Thu, 31 Dec 2026 06:31:00 GMT",
         "source": "ivolleymagazine.it",
         "image": null,
@@ -204,16 +204,16 @@
         "url": "https://www.umbriatv.com/notizie/sport/volley/ermgroup-altotevere-con-sassuolo-seconda-vittoria-di-fila-per-3-0/"
       },
       {
-        "title": "Altotevere-Sassuolo, in palio il secondo posto - Alto Tevere Oggi",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaERrX0lWZzl2RVlsQlhzaTEzcDRhUXZLNGtYVDZfYndfbnI3czlIMlFOR2tPSjIzdE05MkRfZ0hBWFEyYUtDMmNjZjZkdWgwSnNMSXAxb1Y5d0J1WjZlLTBaNkU4bkJQQ0JpeFBwUWNVZ0pXLS1sRDZwVGo0VVE5WjV3?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 08:00:00 GMT",
-        "source": "Alto Tevere Oggi",
+        "title": "La ErmGroup Altotevere vince 3-0 e vede la vetta - Teletruria",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEdOanNZUW11WDlLWTVOYUg3UXdQbV80QWJKWkpRNjE4MTVPRHRxS0JsOGJKaDFTTzlvZkNFOGVNZFdMbmoxXzk2M3VPNU5DYnlOcG1TbmtKN2VabnhkYjRBQUp2ZGR3SkFNbFBPN0FvLUtsTURGOHFqV0NqeUlQUjJrRWN5ZTgwVVBVVHpWM2hVbGhnTlRtOWZtVkw?oc=5",
+        "pubDate": "Mon, 28 Dec 2026 13:55:20 GMT",
+        "source": "Teletruria",
         "image": null,
-        "url": "https://www.altotevereoggi.it/altotevere-sassuolo-in-palio-il-secondo-posto/"
+        "url": "https://www.teletruria.it/notizie/sport/volley/la-ermgroup-altotevere-vince-3-0-e-vede-la-vetta/"
       },
       {
         "title": "Volley, Altotevere doma Sassuolo in tre set e accorcia in vetta",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37423a0ac242cc9d863a3329b7c972&url=https%3a%2f%2fwww.umbria24.it%2fcitta-di-castello%2fvolley-altotevere-doma-sassuolo-in-tre-set-e-accorcia-in-vetta%2f&c=7381679200439983885&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9dead31495d8d13563cd81cd3d9&url=https%3a%2f%2fwww.umbria24.it%2fcitta-di-castello%2fvolley-altotevere-doma-sassuolo-in-tre-set-e-accorcia-in-vetta%2f&c=7381679200439983885&mkt=it-it",
         "pubDate": "Mon, 28 Dec 2026 00:19:00 GMT",
         "source": "umbria24.it",
         "image": null,
@@ -223,23 +223,15 @@
     "citta-castello": [
       {
         "title": "Successo a Città di castello per il memorial Francesca Fabbri",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37423bff6340c186f258d02f345357&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2fsuccesso-a-citta-di-castello-per-il-memorial-francesca-fabbri%2f&c=16402001678025520348&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9df8e61478daa3e3510ae1161e0&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2fsuccesso-a-citta-di-castello-per-il-memorial-francesca-fabbri%2f&c=16402001678025520348&mkt=it-it",
         "pubDate": "Wed, 30 Dec 2026 16:00:00 GMT",
         "source": "pianetavolley.net",
         "image": null,
         "url": "https://www.pianetavolley.net/2026/12/successo-a-citta-di-castello-per-il-memorial-francesca-fabbri/"
       },
       {
-        "title": "Castello, pallavolo, Mauro Alcherigi: ”il bilancio del 2026 è positivo” - Umbria Cronaca",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZWhmNFp3MjIyUml4UlJGa1ZjSXQ3aVF6SlJFSTBEWjlkeE00TldFTXdOSXBjQ0owN3FheWpEeWh4LWRQaXFHdzRweUktYWtRZlo4WkxJQ0twY2kweGIyQjlqU28td3h4bzBRQk9Yd3EzMXU2dTE1SjR2YW5MTXptVXJGbVZLYlZyT3BpWU93b3BtNEgta2F2ZmFSdWdvUW5hNGItWms2UHowUGs?oc=5",
-        "pubDate": "Tue, 29 Dec 2026 07:26:33 GMT",
-        "source": "Umbria Cronaca",
-        "image": null,
-        "url": "https://www.umbriacronaca.it/2026/12/29/castello-pallavolo-mauro-alcherigi-il-bilancio-del-2026-e-positivo/"
-      },
-      {
         "title": "Pallavolo: Altotevere seconda e qualificata in Coppa Italia, riscattoCittà di Castello",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37423bff6340c186f258d02f345357&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
+        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37a9df8e61478daa3e3510ae1161e0&url=https%3a%2f%2fwww.ttv.it%2fsport%2fpallavolo-altotevere-seconda-e-qualificata-in-coppa-italia-riscattocitta-di-castello%2f&c=10726533553128887550&mkt=it-it",
         "pubDate": "Mon, 21 Dec 2026 09:16:00 GMT",
         "source": "ttv.it",
         "image": null,
@@ -254,12 +246,20 @@
         "url": "https://www.corrieredelconero.it/sport/pallavolo-serie-b-nova-volley-loreto-battuta-a-citta-di-castello-prima-della-sosta/"
       },
       {
-        "title": "Città di Castello sfida Loreto e pensa al passato",
-        "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37423bff6340c186f258d02f345357&url=https%3a%2f%2fwww.pianetavolley.net%2f2026%2f12%2fcitta-di-castello-sfida-loreto-e-pensa-al-passato%2f&c=13744145361303954519&mkt=it-it",
-        "pubDate": "Fri, 18 Dec 2026 02:00:00 GMT",
-        "source": "pianetavolley.net",
+        "title": "Pallavolo, vittorie per Trestina e Città di Castello femminile - TTV.it",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ1JrdW5xZ0hTS0VVV2wzYmIyVkNMYlA4cFRoMHB2M3lBbFFLem1FbUJQRGVDbGc3MzUzdEZjdlFBMmxIUTZ3eFRWRURLY0VNcVJNcmtMY3hTcDZQZ1pEM1dQQTdjOUxJclM5aGJJb0tNVUxiV1FGbmlhR0toTkpPVUJBcV9RWDdCN0dLWnRkbUM?oc=5",
+        "pubDate": "Mon, 14 Dec 2026 07:09:31 GMT",
+        "source": "TTV.it",
         "image": null,
-        "url": "https://www.pianetavolley.net/2026/12/citta-di-castello-sfida-loreto-e-pensa-al-passato/"
+        "url": "https://www.ttv.it/sport/pallavolo-vittorie-per-trestina-e-citta-di-castello-femminile/"
+      },
+      {
+        "title": "Cuore biancoblu e rimonta da urlo: la Querzoli Volley Forlì piega Città di Castello - ForlìToday",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPanVRNHFBMVRDLWJnWUxGUmxBNFd1eVU1cFV4YnV5S0s5aXhwVGJJX2d4TFdBNFUyanNQYk5VOVNDNjZQNm5mNDBwcXdfUDNOYkRRU2lfWHVZOGZJbVo5WnlxdFRCc0JXSlFhM1BDUktsS3JfajBhSkxQZGt2LThnUC1NYUVtRS10Z1AzV01RbW05X1gtNUpKaTJ1amlzZ05KWUJidlBhaGV5YUZVYUZPMGtUR2JZNnpGSkwxSTZfSkFXTktp?oc=5",
+        "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
+        "source": "ForlìToday",
+        "image": null,
+        "url": "https://www.forlitoday.it/sport/volley/cuore-biancoblu-e-rimonta-da-urlo-la-querzoli-volley-forli-piega-citta-di-castello.html"
       }
     ],
     "marsciano": [
@@ -277,7 +277,7 @@
         "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
         "source": "Pianeta Volley",
         "image": null,
-        "url": "https://www.pianetavolley.net/2026/12/marsciano-supera-al-tie-break-porcari/"
+        "url": null
       }
     ]
   }
