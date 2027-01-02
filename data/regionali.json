@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2027-01-02T06:04:08.792678+00:00",
+  "generatedAt": "2027-01-02T11:57:27.225026+00:00",
   "posts": [
+    {
+      "id": "sangiustinocercailcolpoadacqui",
+      "title": "San Giustino cerca il colpo ad Acqui Termi",
+      "excerpt": "La serie A3 maschile riparte nel 2027 con la prima giornata di ritorno, tutte le gare in calendario sono trasmesse in diretta streaming sul canale youtube della Lega Pallavolo. Il focus è sui confront",
+      "createdTime": "Sat, 02 Jan 2027 06:00:27 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2027/01/Quarta-Augusto-esulta.jpg",
+      "permalink": "https://www.pianetavolley.net/2027/01/san-giustino-cerca-il-colpo-ad-acqui-termi/"
+    },
+    {
+      "id": "news-0",
+      "title": "A Terni di scena la capolista Sorrento",
+      "excerpt": "Fonte: pianetavolley.net",
+      "createdTime": "Sat, 02 Jan 2027 00:00:00 GMT",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2027/01/Canenti-Leonardo-rete.jpg",
+      "permalink": "https://www.pianetavolley.net/2027/01/a-terni-di-scena-la-capolista-sorrento/"
+    },
     {
       "id": "mirkomonaldisangiustinoinforte",
       "title": "Mirko Monaldi: «San Giustino è in forte recupero»",
@@ -8,14 +24,6 @@
       "createdTime": "Fri, 01 Jan 2027 14:00:24 GMT",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2027/01/Monaldi-Mirko-cartellina.jpg",
       "permalink": "https://www.pianetavolley.net/2027/01/mirko-monaldi-san-giustino-e-in-forte-recupero/"
-    },
-    {
-      "id": "news-4",
-      "title": "Perugia-Allianz Milano, esame di alto livello per il primo impegno del 2027",
-      "excerpt": "Fonte: milanosportiva.com",
-      "createdTime": "Fri, 01 Jan 2027 10:30:00 GMT",
-      "image": null,
-      "permalink": "https://www.milanosportiva.com/perugia-allianz-milano-superlega-2-gennaio-2027/"
     },
     {
       "id": "perugiacominiail2027ospitandom",
@@ -26,14 +34,6 @@
       "permalink": "https://www.pianetavolley.net/2027/01/perugia-cominia-il-2027-ospitando-milano/"
     },
     {
-      "id": "news-7",
-      "title": "Pallavolo Padova, tre sfide in calendario a gennaio: Perugia e Civitanova alla Kioene Arena",
-      "excerpt": "Fonte: lapiazzaweb.it",
-      "createdTime": "Fri, 01 Jan 2027 08:45:00 GMT",
-      "image": "https://lapiazzaweb.cdn.m33cloud.com/resizer/600/315/true/2026_12_30/PROGRAMMAZIONE_SUPERLEGA_22_DIC-1798648311731_1798648331.jpg--fonte__pallavolo_padova.jpg?1798648331814",
-      "permalink": "https://www.lapiazzaweb.it/news/attualita/866767/pallavolo-padova-tre-sfide-in-calendario-a-gennaio-perugia-e-civitanova-alla-kioene-arena.html"
-    },
-    {
       "id": "news-0",
       "title": "Pallavolo SuperLega – Perugia insegue una storica 42ma vittoria consecutiva, Milano vuole spezzare la serie dei campioni",
       "excerpt": "Fonte: ivolleymagazine.it",
@@ -42,7 +42,7 @@
       "permalink": "https://www.ivolleymagazine.it/2027/01/01/pallavolo-superlega-perugia-insegue-una-storica-32ma-vittoria-consecutiva-milano-vuole-spezzare-la-serie-dei-campioni/"
     },
     {
-      "id": "news-2",
+      "id": "news-4",
       "title": "Pronostici Pallavolo: 13° giornata Superlega maschile del 2-3 gennaio 2027. Ferma la Serie A1 Femminile",
       "excerpt": "Fonte: betitaliaweb.it",
       "createdTime": "Thu, 31 Dec 2026 16:00:00 GMT",
@@ -58,7 +58,7 @@
       "permalink": "https://www.pianetavolley.net/2026/12/giovanni-sanguinetti-perugia-costante-nel-cambio-palla/"
     },
     {
-      "id": "news-3",
+      "id": "news-2",
       "title": "Volley, il sontuoso 2026 di Perugia: 4 trofei e 50 vittorie (su 51 partite). Ma Lorenzetti e Giannelli hanno ancora fame",
       "excerpt": "Fonte: virgilio.it",
       "createdTime": "Thu, 31 Dec 2026 09:00:00 GMT",
@@ -82,12 +82,36 @@
       "permalink": "https://www.pianetavolley.net/2026/12/successo-a-citta-di-castello-per-il-memorial-francesca-fabbri/"
     },
     {
-      "id": "news-0",
+      "id": "news-6",
+      "title": "Umbria 2026, un anno da ricordare tra San Francesco, la ricostruzione e le sfide del lavoro",
+      "excerpt": "Fonte: quotidianodellumbria.it",
+      "createdTime": "Thu, 31 Dec 2026 02:39:00 GMT",
+      "image": "https://www.quotidianodellumbria.it/wp-content/uploads/2026/03/InvestUmbria_ok.jpg",
+      "permalink": "https://www.quotidianodellumbria.it/attualita/umbria-2026-un-anno-da-ricordare-tra-san-francesco-la-ricostruzione-e-le-sfide-del-lavoro/"
+    },
+    {
+      "id": "news-3",
+      "title": "Allianz Milano a Perugia nell’anticipo di SuperLega del 2 gennaio",
+      "excerpt": "Fonte: milanosportiva.com",
+      "createdTime": "Thu, 31 Dec 2026 02:16:00 GMT",
+      "image": null,
+      "permalink": "https://www.milanosportiva.com/allianz-milano-perugia-superlega-2-gennaio-2027/"
+    },
+    {
+      "id": "news-1",
       "title": "«Non lasciamo morire la pallavolo professionistica a Terni»: l’appello di Francesco Biribanti",
       "excerpt": "Fonte: umbriaon.it",
       "createdTime": "Thu, 31 Dec 2026 02:16:00 GMT",
       "image": null,
       "permalink": "https://www.umbriaon.it/non-lasciamo-morire-la-pallavolo-professionistica-a-terni-lappello-di-francesco-biribanti/"
+    },
+    {
+      "id": "news-6",
+      "title": "Volley. Perugia domina a casa propria. Monza eliminata in soli tre set dalla Coppa Italia",
+      "excerpt": "Fonte: sport.quotidiano.net",
+      "createdTime": "Thu, 31 Dec 2026 00:11:00 GMT",
+      "image": "https://sport.quotidiano.net/image-service/view/acePublic/alias/contentid/MWRmOWQzZmMtYTliMi00/0/perugia-domina-a-casa-propria-monza-eliminata-in-soli-tre-set-dalla-coppa-italia.webp?f=16%3A9&amp;q=0.75&amp;w=1200",
+      "permalink": "https://sport.quotidiano.net/volley/volley-perugia-domina-a-casa-daec9b4b"
     },
     {
       "id": "unaperugiaconcretapiegamonzain",
@@ -98,7 +122,7 @@
       "permalink": "https://www.pianetavolley.net/2026/12/una-perugia-concreta-piega-monza-in-coppa-italia/"
     },
     {
-      "id": "news-1",
+      "id": "news-2",
       "title": "Terni Volley Academy, l’appello di Biribanti: «Rischiamo di non finire il campionato. Aiutateci a non perdere la Serie A»",
       "excerpt": "Fonte: ternilife.com",
       "createdTime": "Wed, 30 Dec 2026 16:00:00 GMT",
@@ -122,15 +146,7 @@
       "permalink": "https://www.pianetavolley.net/2026/12/tutti-i-vincitori-del-citta-di-bastia/"
     },
     {
-      "id": "caterinafantiniallasirioperugi",
-      "title": "Caterina Fantini: «Alla Sirio Perugia il clima sereno»",
-      "excerpt": "Non è stata la chiusura dell’anno ideale quella registrata prima di Natale nel campionato di serie B1 femminile per la Sirio Massinelli Perugia, la sconfitta interna è costata la prima posizione della",
-      "createdTime": "Wed, 30 Dec 2026 06:00:08 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Fantini-Caterina.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/12/caterina-fantini-alla-sirio-perugia-il-clima-sereno/"
-    },
-    {
-      "id": "news-4",
+      "id": "news-5",
       "title": "Terni Volley Academy contro Plus Volleyball Agro Pontino: Capogrossi «Vogliamo dare continuità alla vittoria»",
       "excerpt": "Fonte: ternilife.com",
       "createdTime": "Tue, 29 Dec 2026 16:00:00 GMT",
@@ -146,15 +162,15 @@
       "permalink": "https://www.fipavumbria.it/fipav-regionale/quarta-convocazione-cqr-femminile-allenamento-di-preparazione-al-prossimo-trofeo-delle-regioni/"
     },
     {
-      "id": "riccardocengiagrandeprestazion",
-      "title": "Riccardo Cengia: «Grande prestazione di San Giustino»",
-      "excerpt": "Con l’ultimo turno di andata in serie A3 maschile si è completato il quadro dei quarti di finale della coppa Italia di categoria. Mantova ha chiuso la prima metà della stagione regolare in vetta con 2",
-      "createdTime": "Tue, 29 Dec 2026 14:00:03 GMT",
-      "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Cengia-Riccardo-palla.jpg",
-      "permalink": "https://www.pianetavolley.net/2026/12/riccardo-cengia-grande-prestazione-di-san-giustino/"
+      "id": "news-5",
+      "title": "Perugia top film, Haak miglior attrice, Semeniuk miglior attore e Guidetti-Lorenzetti migliori registi: gli oscar del volley 2026 secondo Eurosport",
+      "excerpt": "Fonte: eurosport.it",
+      "createdTime": "Tue, 29 Dec 2026 10:24:00 GMT",
+      "image": null,
+      "permalink": "https://www.eurosport.it/pallavolo/perugia-top-film-haak-miglior-attrice-semeniuk-miglior-attore-e-guidetti-lorenzetti-migliori-registi-gli-oscar-del-volley-2026-secondo-eurosport_sto23368317/story.shtml"
     },
     {
-      "id": "news-1",
+      "id": "news-0",
       "title": "Castello, pallavolo, Mauro Alcherigi: ”il bilancio del 2026 è positivo”",
       "excerpt": "Fonte: umbriacronaca.it",
       "createdTime": "Mon, 28 Dec 2026 15:59:00 GMT",
@@ -178,7 +194,7 @@
       "permalink": "https://www.orvietonews.it/sport/2026/12/28/orvieto-volley-academy-guarda-a-un-2027-nel-segno-dell-inclusione-con-il-piccolo-principe-125613.html"
     },
     {
-      "id": "news-2",
+      "id": "news-3",
       "title": "Terni Volley Academy sull'orlo del baratro: scatta il crowdfunding per salvare la stagione",
       "excerpt": "Fonte: ternananews.it",
       "createdTime": "Sun, 27 Dec 2026 10:00:00 GMT",
@@ -202,31 +218,15 @@
       "permalink": "https://www.ivolleymagazine.it/2026/12/25/pallavolo-sl-cisterna-sfida-perugia-campione-del-mondo-primo-atto-di-una-settimana-di-fuoco-per-entrambe/"
     },
     {
-      "id": "news-3",
-      "title": "Pallavolo Mercato – Alessandro Finauri rinforzo in attacco del Viridex Agro Pontino",
-      "excerpt": "Fonte: ivolleymagazine.it",
-      "createdTime": "Thu, 24 Dec 2026 13:25:00 GMT",
-      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/12/Finauri-Cisterna.jpg",
-      "permalink": "https://www.ivolleymagazine.it/2026/12/24/pallavolo-mercato-alessandro-finauri-rinforzo-in-attacco-del-viridex-agro-pontino/"
-    },
-    {
-      "id": "news-6",
-      "title": "Terni Volley, la Serie A e un patrimonio da salvare. Birbanti: «Aiutateci»",
-      "excerpt": "Fonte: umbria24.it",
-      "createdTime": "Thu, 24 Dec 2026 01:44:00 GMT",
-      "image": "https://www.umbria24.it/wp-content/uploads/2026/12/899912048_4615235758720153_7056954771607188891_n.avif.jpeg",
-      "permalink": "https://www.umbria24.it/sport24/terni-volley-la-serie-a-e-un-patrimonio-da-salvare-birbanti-aiutateci/"
-    },
-    {
-      "id": "news-7",
-      "title": "Pallavolo maschile Serie A3, il Viridex Agro Pontino chiude il 2026 a Cisterna contro Terni",
-      "excerpt": "Fonte: latinaquotidiano.it",
-      "createdTime": "Thu, 24 Dec 2026 00:35:00 GMT",
-      "image": "https://www.latinaquotidiano.it/wp-content/uploads/2026/12/unnamed-424-scaled-e1798101295572.jpg",
-      "permalink": "https://www.latinaquotidiano.it/pallavolo-maschile-serie-a3-il-viridex-agro-pontino-chiude-il-2026-a-cisterna-contro-terni/"
-    },
-    {
       "id": "news-4",
+      "title": "Pallavolo maschile Serie A3: il Viridex Agro Pontino si rinforza con lo schiacciatore Alessandro Finauri",
+      "excerpt": "Fonte: latinaquotidiano.it",
+      "createdTime": "Fri, 25 Dec 2026 00:23:00 GMT",
+      "image": "https://www.latinaquotidiano.it/wp-content/uploads/2026/12/unnamed-2026-12-25T092229.688.jpg",
+      "permalink": "https://www.latinaquotidiano.it/pallavolo-maschile-serie-a3-il-viridex-agro-pontino-si-rinforza-con-lo-schiacciatore-alessandro-finauri/"
+    },
+    {
+      "id": "news-3",
       "title": "Volley, Sir Sircoma Monini Perugia di nuovo campione del mondo per club. Foto",
       "excerpt": "Fonte: news-umbria.tuttoggi.info",
       "createdTime": "Sun, 20 Dec 2026 13:00:00 GMT",
@@ -242,7 +242,7 @@
       "permalink": "https://www.umbria24.it/perugia/la-gioia-di-sirci-dopo-il-quarto-mondiale-vinto-dalla-sir-siamo-una-volley-machine/"
     },
     {
-      "id": "news-5",
+      "id": "news-7",
       "title": "Per la Perugia della pallavolo 21/o titolo e record di 39 partite vinte di fila",
       "excerpt": "Fonte: ansa.it",
       "createdTime": "Sun, 20 Dec 2026 12:28:00 GMT",
@@ -250,15 +250,7 @@
       "permalink": "https://www.ansa.it/sito/notizie/sport/pallavolo/2026/12/20/per-la-perugia-della-pallavolo-21o-titolo-e-record-di-39-partite-vinte-di-fila_10caa00c-afe1-4bd3-b457-6410681e81bd.html"
     },
     {
-      "id": "news-6",
-      "title": "Perugia ha vinto il Mondiale per club maschile di pallavolo per il secondo anno di fila",
-      "excerpt": "Fonte: ilpost.it",
-      "createdTime": "Sun, 20 Dec 2026 10:39:00 GMT",
-      "image": "https://static-prod.cdnilpost.com/wp-content/uploads/2026/12/20/1797792634-958296925_1167124929409093_8861226395957083742_n.png.jpeg",
-      "permalink": "https://www.ilpost.it/2026/12/20/perugia-pallavolo-mondiale-vittoria/"
-    },
-    {
-      "id": "news-3",
+      "id": "news-4",
       "title": "Volley maschile B / Jesi batte Perugia (3-0) e sale al terzo posto in classifica generale",
       "excerpt": "Fonte: vallesina.tv",
       "createdTime": "Sun, 20 Dec 2026 06:12:00 GMT",
@@ -418,20 +410,20 @@
       "permalink": "https://www.ternilife.com/2026/09/08/umbria-pronta-per-il-trofeo-delle-regioni-di-beach-volley/"
     },
     {
-      "id": "news-0",
+      "id": "news-7",
+      "title": "Pallavolo – Terni ufficializza due novità: da Lecce arrivano Luciano Zornetta e Andrea Santangelo",
+      "excerpt": "Fonte: ivolleymagazine.it",
+      "createdTime": "Wed, 03 Jun 2026 05:47:00 GMT",
+      "image": "https://www.ivolleymagazine.it/wp-content/uploads/2026/06/Zornetta-Santangelo.jpg",
+      "permalink": "https://www.ivolleymagazine.it/2026/06/03/pallavolo-terni-ufficializza-due-novita-da-lecce-arrivano-luciano-zornetta-e-andrea-santangelo/"
+    },
+    {
+      "id": "news-1",
       "title": "Giocatore, arbitro e dirigente Il volley si inchina a Benito Montesi che taglia il traguardo dei 90 anni",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Thu, 28 May 2026 04:45:00 GMT",
       "image": "https://statics.cedscdn.it/photos/MED_HIGH/2026/05/28/9559552_pckg_20260528_23931417.jpg",
       "permalink": "https://www.ilmessaggero.it/umbria/leggenda_pallavolo_benito_montesi_novant_anni-9559552.html"
-    },
-    {
-      "id": "news-6",
-      "title": "Proietti, la Sir di pallavolo è l'Umbria che vince ed emoziona",
-      "excerpt": "Fonte: ansa.it",
-      "createdTime": "Sun, 01 Mar 2026 12:02:00 GMT",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/3/1/efbbdc1b9a471aab0d8f9d1ca1fd7eb3.jpg",
-      "permalink": "https://www.ansa.it/umbria/notizie/2026/03/01/proietti-la-sir-di-pallavolo-e-lumbria-che-vince-ed-emoziona_ecfb8843-8cc8-4aee-8e05-d79b59810abd.html"
     },
     {
       "id": "news-7",
@@ -450,12 +442,20 @@
       "permalink": "https://www.umbria24.it/attualita/volley-fipav-umbria-ce-un-corso-gratuito-per-diventare-arbitri/"
     },
     {
-      "id": "news-5",
+      "id": "news-6",
       "title": "Volley. L'ex azzurro Biribanti: «In quattro anni Terni può tornare in serie A»",
       "excerpt": "Fonte: ilmessaggero.it",
       "createdTime": "Wed, 14 Aug 2024 13:08:00 GMT",
       "image": "https://statics.cedscdn.it/photos/MED_HIGH/69/15/8296915_pckg_20240814_14941798.jpg",
       "permalink": "https://www.ilmessaggero.it/umbria/l_ex_azzurro_biribanti_quattro_anni_terni_serie_a-8296915.html"
+    },
+    {
+      "id": "news-0",
+      "title": "Volley serie B, c’è Foligno-Sansepolcro",
+      "excerpt": "Fonte: sport.quotidiano.net",
+      "createdTime": "Fri, 27 Oct 2023 22:38:00 GMT",
+      "image": "https://sport.quotidiano.net/brand/qs-og.png",
+      "permalink": "https://sport.quotidiano.net/volley/volley-serie-b-ce-foligno-sansepolcro-4fb3de06"
     },
     {
       "id": "news-7",
@@ -480,14 +480,6 @@
       "createdTime": "Tue, 20 Jun 2023 22:36:00 GMT",
       "image": "https://sport.quotidiano.net/brand/qs-og.png",
       "permalink": "https://sport.quotidiano.net/locale/volley/fipav-umbria-convocate-atlete-e-atleti-per-il-trofeo-delle-regioni-di-pallavolo-c850d25d"
-    },
-    {
-      "id": "news-0",
-      "title": "Volley femminile, Bastia domina Foligno e stacca il passa per la semifinale",
-      "excerpt": "Fonte: assisisport.it",
-      "createdTime": "Sun, 21 May 2023 11:13:00 GMT",
-      "image": null,
-      "permalink": "https://www.assisisport.it/volley/volley-femminile-bastia-domina-foligno-e-stacca-il-passa-per-la-semifinale/"
     },
     {
       "id": "news-2",

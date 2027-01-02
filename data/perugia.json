@@ -1,13 +1,29 @@
 {
-  "generatedAt": "2027-01-02T06:05:12.682107+00:00",
+  "generatedAt": "2027-01-02T11:58:32.238002+00:00",
   "posts": [
+    {
+      "title": "A Terni di scena la capolista Sorrento",
+      "excerpt": "La sfida di serie A3 maschile di domenica 3 gennaio inaugura un nuovo anno carico di speranze per la Terni Volley Academy che attende risposte dal mondo imprenditoriale per sapere se potrà proseguire ",
+      "createdTime": "Sat, 02 Jan 2027 08:00:22 +0000",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2027/01/Canenti-Leonardo-rete.jpg",
+      "permalink": "https://www.pianetavolley.net/2027/01/a-terni-di-scena-la-capolista-sorrento/",
+      "id": "1"
+    },
+    {
+      "title": "San Giustino cerca il colpo ad Acqui Termi",
+      "excerpt": "La serie A3 maschile riparte nel 2027 con la prima giornata di ritorno, tutte le gare in calendario sono trasmesse in diretta streaming sul canale youtube della Lega Pallavolo. Il focus è sui confront",
+      "createdTime": "Sat, 02 Jan 2027 06:00:27 +0000",
+      "image": "https://www.pianetavolley.net/wp-content/uploads/2027/01/Quarta-Augusto-esulta.jpg",
+      "permalink": "https://www.pianetavolley.net/2027/01/san-giustino-cerca-il-colpo-ad-acqui-termi/",
+      "id": "2"
+    },
     {
       "title": "Ciro Iacone: «A Perugia ora arriva il bello»",
       "excerpt": "Con la fine dell’anno solare la pallavolo si guarda alle spalle e anche la Bartoccini +energia Perugia analizza il campionato di serie A2 femminile. Le magliette nere sono in cima alla classifica e il",
       "createdTime": "Wed, 30 Dec 2026 14:00:26 +0000",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Iacone-Ciro.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/ciro-iacone-a-perugia-ora-arriva-il-bello/",
-      "id": "1"
+      "id": "3"
     },
     {
       "title": "Tutti i vincitori del Città di Bastia",
@@ -15,7 +31,7 @@
       "createdTime": "Wed, 30 Dec 2026 08:00:43 +0000",
       "image": "https://www.pianetavolley.net/wp-content/uploads/2026/12/Citta-di-Bastia-premiazioni.jpg",
       "permalink": "https://www.pianetavolley.net/2026/12/tutti-i-vincitori-del-citta-di-bastia/",
-      "id": "2"
+      "id": "4"
     }
   ]
 }
