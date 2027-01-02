@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:25:23.320603+00:00",
+  "generatedAt": "2027-01-02T01:56:42.365610+00:00",
   "matches": [
     {
       "id": "131626791",
@@ -15878,20 +15878,20 @@
       "status": "in programma"
     },
     {
-      "id": "131693152",
-      "competition": "Under 17 Femminile GOLD2",
-      "giornata": "Giornata 1",
-      "home": "REBELS MARCONI MONINI ASSISI",
-      "away": "SIRIO PALLAVOLO ARANCIO",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131693151",
       "competition": "Under 17 Femminile GOLD2",
       "giornata": "Giornata 1",
       "home": "FOLIGNO VOLLEY ASD",
       "away": "TRESTINA VOLLEY",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131693152",
+      "competition": "Under 17 Femminile GOLD2",
+      "giornata": "Giornata 1",
+      "home": "REBELS MARCONI MONINI ASSISI",
+      "away": "SIRIO PALLAVOLO ARANCIO",
       "score": "da disputare",
       "status": "in programma"
     },
@@ -16400,20 +16400,20 @@
       "status": "in programma"
     },
     {
-      "id": "131696088",
-      "competition": "Under 17 Femminile SILVER4",
-      "giornata": "Giornata 3",
-      "home": "FOLIGNO VOLLEY GIALLA",
-      "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
-      "score": "da disputare",
-      "status": "in programma"
-    },
-    {
       "id": "131696089",
       "competition": "Under 17 Femminile SILVER4",
       "giornata": "Giornata 3",
       "home": "STRIKE TEAM MONTELUCE U17",
       "away": "UMBRIA VOLLEY ACADEMY DERUTA 17",
+      "score": "da disputare",
+      "status": "in programma"
+    },
+    {
+      "id": "131696088",
+      "competition": "Under 17 Femminile SILVER4",
+      "giornata": "Giornata 3",
+      "home": "FOLIGNO VOLLEY GIALLA",
+      "away": "ASD PGS BOSICO VOLLEY GREEN BARTOCCINI GIOIELLERIE",
       "score": "da disputare",
       "status": "in programma"
     },
